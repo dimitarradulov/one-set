@@ -57,17 +57,31 @@
       .diagram-container { overflow-x: visible; }
       svg { min-width: 0; }
     }
+
+    .superseded {
+      border: 1px solid var(--color-accent);
+      border-radius: 6px;
+      background: rgba(217, 119, 6, 0.10);
+      color: var(--color-ink);
+      font-size: 0.85rem;
+      line-height: 1.5;
+      padding: 0.75rem 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .superseded strong { color: var(--color-accent); }
+    .superseded a { color: var(--color-ink); }
   </style>
 </head>
 <body>
   <div class="frame">
     <p class="eyebrow">Architecture · Superseded by ADR 0003</p>
     <h1>Protected exercise video delivery</h1>
+    <p class="superseded" role="note"><strong>Superseded by ADR 0003.</strong> This proposal is kept for history only. Exercise videos are now public, content-addressed files; see <a href="../adr/0003-public-content-addressed-exercise-videos.md">ADR 0003</a> for the current design.</p>
 
     <div class="diagram-container">
     <svg viewBox="0 96 1280 624" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="video-delivery-overview-title video-delivery-overview-desc">
       <title id="video-delivery-overview-title">Protected exercise video delivery</title>
-      <desc id="video-delivery-overview-desc">The founder uploads immutable clips to a private R2 bucket and publishes their keys to the catalog; the OneSet app requests a clip from the Worker media route, which checks the Clerk token and entitlement before the edge cache or R2 serve bytes that the app verifies and keeps on the device.</desc>
+      <desc id="video-delivery-overview-desc">The founder uploads immutable exercise videos to a private R2 bucket and publishes their keys to the catalog; the OneSet app requests an exercise video from the Worker media route, which checks the Clerk token and entitlement before the edge cache or R2 serve bytes that the app verifies and keeps on the device.</desc>
       <defs>
         <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
           <circle cx="1" cy="1" r="0.9" fill="rgba(229,229,229,0.08)"/>
@@ -92,11 +106,11 @@
       <!-- Arrows (behind nodes) -->
       <!-- Founder publishes key to catalog -->
       <line x1="1024" y1="168" x2="256" y2="168" stroke="#a3a3a3" stroke-width="1.2" marker-end="url(#arrow)"/>
-      <!-- Founder uploads clip to R2 -->
+      <!-- Founder uploads exercise video to R2 -->
       <line x1="1112" y1="200" x2="1112" y2="328" stroke="#a3a3a3" stroke-width="1.2" marker-end="url(#arrow)"/>
       <!-- Catalog gives app the key -->
       <line x1="168" y1="200" x2="168" y2="328" stroke="#a3a3a3" stroke-width="1.2" marker-end="url(#arrow)"/>
-      <!-- App requests clip -->
+      <!-- App requests exercise video -->
       <line x1="256" y1="348" x2="400" y2="348" stroke="#7aa2e3" stroke-width="1.2" marker-end="url(#arrow-link)"/>
       <!-- Worker returns bytes -->
       <line x1="400" y1="372" x2="256" y2="372" stroke="#a3a3a3" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
@@ -138,7 +152,7 @@
       <rect x="1032" y="144" width="32" height="12" rx="2" fill="transparent" stroke="rgba(140,140,140,0.50)" stroke-width="0.8"/>
       <text x="1048" y="153" fill="#8c8c8c" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">USER</text>
       <text x="1112" y="172" fill="#e5e5e5" font-size="12" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">Founder</text>
-      <text x="1112" y="188" fill="#a3a3a3" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">clips · checksum · MIME</text>
+      <text x="1112" y="188" fill="#a3a3a3" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">videos · checksum · MIME</text>
 
       <!-- Node: Neon catalog (store) -->
       <rect x="80" y="136" width="176" height="64" rx="6" fill="#1a1a1a"/>
@@ -194,7 +208,7 @@
       <path d="M 600,472 Q 520,464 504,396" fill="none" stroke="rgba(217,119,6,0.50)" stroke-width="1" stroke-dasharray="4,3"/>
       <circle cx="504" cy="396" r="2" fill="#d97706"/>
 
-      <text x="304" y="532" fill="#e5e5e5" font-size="14" font-style="italic" font-family="'Instrument Serif', serif">A missing clip never blocks logging.</text>
+      <text x="304" y="532" fill="#e5e5e5" font-size="14" font-style="italic" font-family="'Instrument Serif', serif">A missing exercise video never blocks logging.</text>
       <path d="M 300,528 Q 280,524 260,520" fill="none" stroke="rgba(229,229,229,0.40)" stroke-width="1" stroke-dasharray="4,3"/>
       <circle cx="260" cy="520" r="2" fill="#e5e5e5"/>
 

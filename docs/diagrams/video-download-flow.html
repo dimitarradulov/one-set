@@ -57,17 +57,31 @@
       .diagram-container { overflow-x: visible; }
       svg { min-width: 0; }
     }
+
+    .superseded {
+      border: 1px solid var(--color-accent);
+      border-radius: 6px;
+      background: rgba(217, 119, 6, 0.10);
+      color: var(--color-ink);
+      font-size: 0.85rem;
+      line-height: 1.5;
+      padding: 0.75rem 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .superseded strong { color: var(--color-accent); }
+    .superseded a { color: var(--color-ink); }
   </style>
 </head>
 <body>
   <div class="frame">
     <p class="eyebrow">Flowchart · Superseded by ADR 0003</p>
     <h1>On-device video download</h1>
+    <p class="superseded" role="note"><strong>Superseded by ADR 0003.</strong> This proposal is kept for history only. Exercise videos are now public, content-addressed files; see <a href="../adr/0003-public-content-addressed-exercise-videos.md">ADR 0003</a> for the current design.</p>
 
     <div class="diagram-container">
     <svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="video-download-flow-title video-download-flow-desc">
       <title id="video-download-flow-title">On-device video download</title>
-      <desc id="video-download-flow-desc">When a workout is opened, the app downloads missing exercise clips only on Wi-Fi, writes each to a temporary file, and marks it ready only after the checksum and size match; otherwise the clip shows as unavailable while logging continues.</desc>
+      <desc id="video-download-flow-desc">When a workout is opened, the app downloads missing exercise videos only on Wi-Fi, writes each to a temporary file, and marks it ready only after the checksum and size match; otherwise the exercise video shows as unavailable while logging continues.</desc>
       <defs>
         <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
           <circle cx="1" cy="1" r="0.9" fill="rgba(229,229,229,0.08)"/>
@@ -125,9 +139,9 @@
       <text x="560" y="153" fill="#e5e5e5" font-size="12" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">Stream on request</text>
       <text x="560" y="168" fill="#a3a3a3" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">no automatic download</text>
 
-      <!-- Decision: Clip on disk? -->
+      <!-- Decision: Video on disk? -->
       <polygon points="200,252 284,292 200,332 116,292" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
-      <text x="200" y="296" fill="#e5e5e5" font-size="11" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">Clip on disk?</text>
+      <text x="200" y="296" fill="#e5e5e5" font-size="11" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">Video on disk?</text>
 
       <!-- End: Play offline -->
       <rect x="460" y="268" width="200" height="48" rx="20" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
