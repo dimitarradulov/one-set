@@ -173,7 +173,7 @@ workouts:
     const machineProgram = result.catalog.programs.find(program => program.key === 'machine-full-body');
     assert.equal(machineProgram?.recommended_weeks, 8);
     assert.equal(machineProgram?.workouts.length, 3);
-    assert.equal(result.catalog.exercises.length, 52);
+    assert.equal(result.catalog.exercises.length, 439);
     const hackSquat = result.catalog.exercises.find(exercise => exercise.key === 'hack-squat-machine');
     assert.equal(typeof hackSquat?.instructions, 'string');
     assert.equal(typeof hackSquat?.stopping_guidance, 'string');

@@ -26,6 +26,12 @@ struct AppLaunchConfiguration {
     "--ui-account-deletion-unsynced", "--ui-account-deletion-failure"
   ]
 
+  /// Opens the hack squat's exercise detail with a seeded cached video, an unavailable video, or a
+  /// download that never finishes. See `ExerciseVideoPreview`.
+  static let exerciseVideoRoutes: Set<String> = [
+    "--ui-exercise-video", "--ui-exercise-video-unavailable", "--ui-exercise-video-loading"
+  ]
+
   private static func paywallPreview(arguments: [String]) -> PaywallPreviewState? {
     let routes: [String: PaywallPreviewState] = [
       "--ui-paywall": .ready,
@@ -181,7 +187,8 @@ struct AppLaunchConfiguration {
   private static func workoutRoutePreview(arguments: [String]) -> OnboardingPreview? {
     let machine = "machine-full-body"
     let machineWorkout = "machine-full-body-workout-a"
-    if arguments.containsAny("--ui-exercise-detail", "--ui-exercise-detail-expanded", "--ui-exercise-history") {
+    if arguments.containsAny("--ui-exercise-detail", "--ui-exercise-detail-expanded", "--ui-exercise-history")
+      || arguments.containsAny(Self.exerciseVideoRoutes) {
       let path = overviewPath(programID: machine) + [
         .workoutPreview(programID: machine, workoutID: machineWorkout),
         .exerciseDetail(

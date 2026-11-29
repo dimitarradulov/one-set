@@ -46,9 +46,31 @@ Run `npm run dev` to use the development environment locally. Regenerate binding
 
 Debug builds set the Xcode user-defined build setting `ONESET_API_BASE_URL` to the deployed development API, and Release builds set it to the production API, `https://oneset-api.dimitarradulovv.workers.dev`. For another environment, set it to `https://YOUR_API_HOST` in the intended configuration, or pass it to `xcodebuild`. `Config/Info.plist` exposes that public base URL to the HTTP adapter. Missing configuration shows Retry rather than treating an account as new. The app requires HTTPS; local Wrangler testing uses the API tests or an HTTPS development endpoint.
 
+The required build setting `ONESET_MEDIA_BASE_URL` is the public HTTPS host that serves [exercise videos](#exercise-videos). Debug and Release builds both set it to `https://media.oneset.dev`. For another host, set it to `https://YOUR_MEDIA_HOST` in the intended configuration, or pass it to `xcodebuild`. `Config/Info.plist` exposes it as `OneSetMediaBaseURL`, and the app downloads `<base URL>/<video_key>`. When the value is missing or not HTTPS, the app makes no video requests and shows the exercise video placeholder.
+
 A returning-account fixture may be inserted on an isolated branch: create a `users` row with a development Clerk user ID and preferences, create an owned `user_programs` cycle referencing a mapped program, then set `users.active_user_program_id` to that cycle UUID. Do not seed or modify production training records. A user with no row or no cycles/active selection returns `setup: null`; broken existing cycle links return an error.
 
 The JWT adapter follows [Clerk verification](https://clerk.com/docs/reference/backend/verify-token); the query uses [Neon's HTTP serverless driver](https://neon.com/docs/serverless/serverless-driver). Before deploying a migration-aware version, verify the development issuer/key and stable authoring keys with an actual app session. Automated tests establish the API contract, not the configuration of a live environment.
+
+## Exercise videos
+
+Exercise videos are public, content-addressed objects in the `oneset-videos` R2 bucket (see [ADR 0003](../docs/adr/0003-public-content-addressed-exercise-videos.md)). From `worker/`, upload a folder of `<exercise-key>.mp4` files and link them from the catalog source:
+
+```sh
+npx --no-install wrangler whoami
+npm run catalog -- upload-videos --videos /path/to/encoded-videos --dry-run
+# Review the planned uploads and video_key changes, then:
+npm run catalog -- upload-videos --videos /path/to/encoded-videos
+npm run catalog -- generate-bundled
+npm run catalog -- preview --environment development --source catalog
+npm run catalog -- publish --environment development --source catalog
+```
+
+The command first validates the catalog. Before any upload, it refuses the whole folder if any file is not named after a catalog exercise key. Hidden files such as `.DS_Store` are ignored. For each video it computes the SHA-256 and checks for `exercise-videos/<exercise-key>/<sha256>.mp4` with a remote `wrangler r2 object get`. It uploads only missing objects, using `wrangler r2 object put --remote` with `Content-Type: video/mp4` and `Cache-Control: public, max-age=31536000, immutable`. Existing objects are never overwritten or deleted.
+
+Uploads finish before the command writes each exercise's `video_key` into `catalog/exercises.yaml`, and it edits only those lines. A dry run still checks which objects exist, but it uploads nothing and leaves the source unchanged. Rerunning after a failure or with the same folder is safe: a run with nothing new uploads nothing and changes nothing. A re-encoded video gets a new hash, so only that exercise's `video_key` changes.
+
+After keys change, regenerate the bundled catalog with `generate-bundled`, because the catalog source tests compare it with the checked-in Swift fallback. Commit both files, then preview and publish as usual.
 
 ## Production environment
 

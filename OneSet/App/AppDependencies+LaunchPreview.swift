@@ -54,7 +54,7 @@ struct PreviewLaunchFlags {
         "--ui-apple-auth-error", "--ui-google-auth-error", "--ui-catalog-seed", "--ui-catalog-seed-edited",
         "--ui-catalog-offline", "--ui-workout-banner-fallback", "--ui-workout-banner-legacy",
         "--ui-workout-preview-superset"
-      ])
+      ] + AppLaunchConfiguration.exerciseVideoRoutes)
   }
 
   /// True when the preview workout database must start empty.
@@ -112,8 +112,9 @@ extension AppDependencies {
     let arguments = flags.arguments
     let switchSync = PreviewSwitchSyncService(online: flags.has("--ui-switch-online"))
     let restoresDevice = flags.has("--ui-replacement-device") || flags.programChange
+    let videos = ExerciseVideoPreview(arguments: arguments, directory: storage.exerciseVideoDirectory)
     return AppDependencies(
-      catalog: previewCatalog(flags: flags, storage: storage),
+      catalog: previewCatalog(flags: flags, storage: storage, videos: videos),
       authentication: previewAuthentication(flags: flags, storage: storage),
       onboardingProgress: progress,
       accountSetup: PreviewAccountSetupService(
@@ -137,7 +138,8 @@ extension AppDependencies {
           fileURL: storage.directory.appending(path: "Preview/saved-access.json")),
         pendingSubscriptionOperations: FilePendingSubscriptionOperationStore(
           fileURL: storage.directory.appending(path: "Preview/pending-operations.json"))
-      )
+      ),
+      exerciseVideos: videos.store
     )
   }
 
@@ -170,7 +172,9 @@ extension AppDependencies {
     }
   }
 
-  private static func previewCatalog(flags: PreviewLaunchFlags, storage: AppStorage) -> ProgramCatalog {
+  private static func previewCatalog(
+    flags: PreviewLaunchFlags, storage: AppStorage, videos: ExerciseVideoPreview
+  ) -> ProgramCatalog {
     let catalogURL = storage.directory
       .appending(path: "Catalog", directoryHint: .isDirectory)
       .appending(path: "preview-catalog.json")
@@ -181,7 +185,7 @@ extension AppDependencies {
     let catalogService: (any ProgramCatalogService)? = catalogSeed
       ? PreviewProgramCatalogService(editedProgram: flags.has("--ui-catalog-seed-edited")) : nil
     return ProgramCatalog(
-      programs: ProgramCatalog.bundled.programs.map { previewProgram($0, flags: flags) },
+      programs: ProgramCatalog.bundled.programs.map { videos.applying(to: previewProgram($0, flags: flags)) },
       bundledExercises: ProgramCatalog.unassignedBundledExercises,
       service: catalogService,
       persistence: catalogSeed || flags.has("--ui-catalog-offline")

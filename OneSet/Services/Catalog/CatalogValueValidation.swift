@@ -5,6 +5,11 @@ enum CatalogValueValidation {
     !value.isEmpty && value.range(of: #"^[a-z0-9][a-z0-9_-]*$"#, options: .regularExpression) != nil
   }
 
+  /// ADR 0003: a well-formed exercise video key that names the same exercise.
+  static func isExerciseVideoKey(_ value: String, forExercise exerciseKey: String) -> Bool {
+    ExerciseVideoKey(value)?.exerciseKey == exerciseKey
+  }
+
   static func isValidRepRange(minimum: Int, maximum: Int) -> Bool {
     minimum > 0 && maximum >= minimum && maximum <= 100
   }

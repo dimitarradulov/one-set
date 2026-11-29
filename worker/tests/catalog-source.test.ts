@@ -52,14 +52,16 @@ test('the authored programs generate the bundled catalog without losing prescrip
     const exerciseDocument = parse(await readFile('catalog/exercises.yaml', 'utf8')) as {
       exercises: Array<Record<string, unknown>>;
     };
-    assert.equal(exerciseDocument.exercises.length, 52);
+    assert.equal(exerciseDocument.exercises.length, 439);
     for (const exercise of exerciseDocument.exercises) {
       assert.equal(typeof exercise.instructions, 'string');
       assert.equal(typeof exercise.stopping_guidance, 'string');
       assert.equal(typeof exercise.warmup_guidance, 'string');
       assert.equal(typeof exercise.rest_seconds, 'number');
       assert.ok(exercise.default_reps);
-      assert.equal(exercise.video_key, undefined);
+      if (exercise.video_key !== undefined) {
+        assert.match(String(exercise.video_key), new RegExp(`^exercise-videos/${exercise.key}/[0-9a-f]{64}\\.mp4$`));
+      }
     }
     const source = await readFile('catalog/programs/10-machine-full-body.yaml', 'utf8');
     const generated = await readFile(generatedSwift, 'utf8');
@@ -215,4 +217,46 @@ test('catalog supersets require two adjacent active slots in workout order', asy
   workout.supersets = [pair(first.key, second.key)];
   second.removed = true;
   assert.ok(validateCatalogSource(source).errors.some(error => error.includes('superset')));
+});
+
+test('exercise video keys must name the same exercise and a content hash', async () => {
+  const exercises = parse(await readFile('catalog/exercises.yaml', 'utf8')).exercises;
+  const program = parse(await readFile('catalog/programs/01-full-body.yaml', 'utf8'));
+  const source = { exercises, programs: [program] };
+  const [exercise, other] = exercises;
+  const hash = 'a'.repeat(32) + '0123456789abcdef'.repeat(2);
+
+  exercise.video_key = `exercise-videos/${exercise.key}/${hash}.mp4`;
+  const validation = validateCatalogSource(source);
+  assert.deepEqual(validation.errors, []);
+  assert.ok(generateBundledSwift(validation.catalog!).includes(`videoKey: "exercise-videos/${exercise.key}/${hash}.mp4"`));
+
+  for (const invalid of [
+    '',
+    `videos/${exercise.key}/${hash}.mp4`,
+    `/exercise-videos/${exercise.key}/${hash}.mp4`,
+    `https://media.oneset.dev/exercise-videos/${exercise.key}/${hash}.mp4`,
+    `exercise-videos/${other.key}/${hash}.mp4`,
+    `exercise-videos/${exercise.key}/${hash.toUpperCase()}.mp4`,
+    `exercise-videos/${exercise.key}/${'g'.repeat(64)}.mp4`,
+    `exercise-videos/${exercise.key}/${hash.slice(1)}.mp4`,
+    `exercise-videos/${exercise.key}/${hash}0.mp4`,
+    `exercise-videos/${exercise.key}/${hash}.mov`,
+    `exercise-videos/${exercise.key}/${hash}.mp4 `,
+    `exercise-videos/${exercise.key}/extra/${hash}.mp4`,
+    42,
+  ]) {
+    exercise.video_key = invalid;
+    const errors = validateCatalogSource(source).errors;
+    assert.ok(
+      errors.some(error => error.startsWith(`exercise ${exercise.key} video_key`)),
+      `expected ${JSON.stringify(invalid)} to be rejected, got ${JSON.stringify(errors)}`,
+    );
+  }
+
+  exercise.video_key = `exercise-videos/${other.key}/${hash}.mp4`;
+  assert.ok(validateCatalogSource(source).errors.some(error => error.includes(`belongs to exercise ${other.key}`)));
+
+  delete exercise.video_key;
+  assert.deepEqual(validateCatalogSource(source).errors, []);
 });

@@ -15,7 +15,8 @@ struct ExerciseDetailRouteView: View {
           exercise: exercise,
           initiallyExpanded: initiallyExpanded,
           initiallyShowingHistory: initiallyShowingHistory,
-          performance: authentication.flatMap { model?.exercisePerformance(for: exercise.exerciseKey, using: $0) }
+          performance: authentication.flatMap { model?.exercisePerformance(for: exercise.exerciseKey, using: $0) },
+          video: model?.exerciseVideo(for: exercise.videoKey)
         )
       } else {
         ContentUnavailableView("Exercise unavailable", systemImage: "dumbbell")

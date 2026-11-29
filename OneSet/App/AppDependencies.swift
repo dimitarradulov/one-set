@@ -14,6 +14,7 @@ struct AppDependencies {
   let subscriptionAccess: any SubscriptionAccessService
   let workoutRepositoryFactory: @MainActor () throws -> WorkoutRepository
   let accountDeletion: AccountDeletionServices
+  let exerciseVideos: any ExerciseVideoStore
 
   /// RevenueCat's paywall for the live service. Previews and UI tests use the fake host.
   var paywallHost: any PaywallHost {
@@ -71,7 +72,8 @@ struct AppDependencies {
           fileURL: storage.directory.appending(path: "Development/saved-access.json")),
         pendingSubscriptionOperations: FilePendingSubscriptionOperationStore(
           fileURL: storage.directory.appending(path: "Development/pending-operations.json"))
-      )
+      ),
+      exerciseVideos: Self.exerciseVideoStore(storage: storage, arguments: arguments, environment: environment)
     )
   }
   #endif
@@ -129,7 +131,8 @@ struct AppDependencies {
         onboardingProgress: progress,
         savedSubscriptionAccess: savedSubscriptionAccess,
         pendingSubscriptionOperations: pendingSubscriptionOperations
-      )
+      ),
+      exerciseVideos: Self.exerciseVideoStore(storage: storage, arguments: arguments, environment: environment)
     )
   }
 

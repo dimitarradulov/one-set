@@ -20,6 +20,7 @@ struct OneSetApp: App {
       Clerk.configure(publishableKey: publishableKey)
     }
 
+    ExerciseVideoAudioSession.configure()
     let arguments = ProcessInfo.processInfo.arguments
     let dependencies = AppDependencies.live(arguments: arguments)
     let launch = AppLaunchConfiguration(arguments: arguments)
@@ -47,6 +48,7 @@ struct OneSetApp: App {
     )
     model.trainingDays = launch.trainingDays
     model.accountDeletion = dependencies.accountDeletion
+    model.exerciseVideos = dependencies.exerciseVideos
     #if DEBUG
     if arguments.contains("--ui-welcome-account-deleted") { model.noteAccountDeleted() }
     #endif
@@ -105,6 +107,7 @@ struct OneSetApp: App {
         restAlerts: restAlerts
       )
       onboarding.accountDeletion = dependencies.accountDeletion
+      onboarding.exerciseVideos = dependencies.exerciseVideos
       authentication = AuthenticationModel(service: dependencies.authentication)
       subscriptionSettings = Self.subscriptionSettings(for: dependencies)
       let accounts = dependencies.subscriptionAccess as? any SubscriptionAccountSelecting
@@ -130,6 +133,7 @@ struct OneSetApp: App {
         restAlerts: restAlerts
       )
       onboarding.accountDeletion = dependencies.accountDeletion
+      onboarding.exerciseVideos = dependencies.exerciseVideos
       authentication = AuthenticationModel(service: dependencies.authentication)
       subscriptionSettings = Self.subscriptionSettings(for: dependencies)
       let accounts = dependencies.subscriptionAccess as? any SubscriptionAccountSelecting

@@ -57,8 +57,9 @@ const source: CatalogSource = {
   programs: await Promise.all(programFiles.map(async name => parse(await readFile(
     join(new URL('../../worker/catalog/programs/', import.meta.url).pathname, name), 'utf8')) as CatalogSource['programs'][number])),
 };
+const fixtureVideoKey = (key: string | undefined) => `exercise-videos/${key}/${'a'.repeat(64)}.mp4`;
 for (const exercise of source.exercises) {
-  exercise.video_key = `integration/${exercise.key}.mp4`;
+  exercise.video_key = fixtureVideoKey(exercise.key);
   exercise.future_editor_metadata = { retained_for: exercise.key };
 }
 source.release_note = 'Metadata from a future authoring tool';
@@ -397,7 +398,7 @@ test('historical correction keeps later identities, rejects stale review, retrie
 
   const accessToken = await token();
   const currentBefore = await readCurrentSource();
-  assert.equal(currentBefore.source.exercises[0]?.video_key, `integration/${currentBefore.source.exercises[0]?.key}.mp4`, 'current source still has future exercise metadata before correction');
+  assert.equal(currentBefore.source.exercises[0]?.video_key, fixtureVideoKey(currentBefore.source.exercises[0]?.key), 'current source still has future exercise metadata before correction');
   const historyResponse = await handleCatalogRequest(new Request(`${apiOrigin}/v1/maintenance/catalog/publications`, {
     headers: { 'Cf-Access-Jwt-Assertion': accessToken },
   }), apiEnvironment, database, accessKeySource);
@@ -410,7 +411,7 @@ test('historical correction keeps later identities, rejects stale review, retrie
   assert.equal((await readCurrentSource()).source_fingerprint, currentBefore.source_fingerprint,
     'history inspection reads must not change the published catalog');
   const candidateResult = reconcileHistoricalSource(oldSource, currentBefore.source);
-  assert.equal(candidateResult.source.exercises[0]?.video_key, `integration/${candidateResult.source.exercises[0]?.key}.mp4`, 'reconciled source retains future exercise metadata');
+  assert.equal(candidateResult.source.exercises[0]?.video_key, fixtureVideoKey(candidateResult.source.exercises[0]?.key), 'reconciled source retains future exercise metadata');
   assert.equal(candidateResult.retained.programs, 1);
   assert.ok(candidateResult.retained.workouts >= 1);
   assert.ok(candidateResult.retained.slots >= 1);
@@ -495,7 +496,7 @@ test('historical correction keeps later identities, rejects stale review, retrie
   assert.ok(correctedProgram?.workouts.some(workout => workout.exercises.some(slot => slot.key === laterSlotKey)));
   assert.deepEqual(await trainingSnapshot(), trainingBefore, 'catalog correction must leave user, enrollment, preferences, sessions, sets, and completion marks unchanged');
   const correctedSource = await readCurrentSource();
-  assert.equal(correctedSource.source.exercises[0]?.video_key, `integration/${correctedSource.source.exercises[0]?.key}.mp4`, 'historical correction retains unknown exercise metadata');
+  assert.equal(correctedSource.source.exercises[0]?.video_key, fixtureVideoKey(correctedSource.source.exercises[0]?.key), 'historical correction retains unknown exercise metadata');
 
   const browserSource = structuredClone(oldSource);
   browserSource.programs[1]!.name = 'Upper / Lower Browser Historical';
@@ -507,7 +508,7 @@ test('historical correction keeps later identities, rejects stale review, retrie
 test('shared exercise edit and creation publish through the complete-source review while preserving slot prescriptions', async () => {
   const accessToken = await token();
   const baseline = await readCurrentSource();
-  assert.equal(baseline.source.exercises[0]?.video_key, `integration/${baseline.source.exercises[0]?.key}.mp4`, `fixture metadata survives the preceding history and publication workflows: ${JSON.stringify(baseline.source.exercises.slice(0, 3).map(exercise => [exercise.key, exercise.video_key]))}`);
+  assert.equal(baseline.source.exercises[0]?.video_key, fixtureVideoKey(baseline.source.exercises[0]?.key), `fixture metadata survives the preceding history and publication workflows: ${JSON.stringify(baseline.source.exercises.slice(0, 3).map(exercise => [exercise.key, exercise.video_key]))}`);
   const usage = (catalog: CatalogSource, exerciseKey: string) => catalog.programs.flatMap(program =>
     program.removed === true ? [] : program.workouts.flatMap(workout => workout.removed === true ? [] :
       workout.exercises.filter(slot => slot.removed !== true && slot.exercise === exerciseKey).map(slot => ({ program, workout, slot }))));
@@ -563,7 +564,7 @@ test('shared exercise edit and creation publish through the complete-source revi
   assert.equal(updated.instructions, 'Use the updated controlled range.');
   assert.equal(updated.rest_seconds, 210);
   assert.deepEqual(updated.default_reps, { minimum: 7, maximum: 11 });
-  assert.equal(updated.video_key, `integration/${selected.key}.mp4`);
+  assert.equal(updated.video_key, fixtureVideoKey(selected.key));
   assert.deepEqual(updated.future_editor_metadata, { retained_for: selected.key },
     'shared exercise edits retain media identifiers and metadata added by other authoring versions');
   assert.deepEqual(afterEdit.source.programs.map(program => ({ key: program.key, workouts: program.workouts.map(workout => ({
