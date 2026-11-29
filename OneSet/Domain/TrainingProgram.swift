@@ -15,6 +15,15 @@ struct TrainingProgram: Codable, Hashable, Identifiable, Sendable {
     workouts.filter { $0.weekParity?.includes(week) ?? true }
   }
 
+  /// The same program with `videoKey` given to the exercise in slot `exerciseID`.
+  func replacingVideoKey(_ videoKey: String?, forExercise exerciseID: WorkoutExercise.ID) -> TrainingProgram {
+    TrainingProgram(
+      id: id, name: name, format: format, emphasis: emphasis,
+      workouts: workouts.map { $0.replacingVideoKey(videoKey, forExercise: exerciseID) },
+      recommendedWeeks: recommendedWeeks, isOffered: isOffered
+    )
+  }
+
   func trainingDay(for workout: WorkoutTemplate) -> Int {
     let week = workout.weekParity == .even ? 2 : 1
     return (workouts(inWeek: week).firstIndex { $0.id == workout.id } ?? 0) + 1

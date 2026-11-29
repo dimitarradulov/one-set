@@ -1,5 +1,4 @@
 #if DEBUG
-import CryptoKit
 import Foundation
 
 /// Exercise video states for the `AppLaunchConfiguration.exerciseVideoRoutes`, served without network access.
@@ -19,27 +18,26 @@ struct ExerciseVideoPreview {
 
   init(arguments: [String], directory: URL) {
     let fixture = Bundle.main.url(forResource: "exercise-video-preview", withExtension: "mp4")
-    let missingKey = "exercise-videos/\(Self.exerciseKey)/\(String(repeating: "0", count: 64)).mp4"
-    if arguments.contains("--ui-exercise-video"), let fixture, let hash = Self.sha256Hex(of: fixture) {
+    let missingKey = ExerciseVideoKey(
+      exerciseKey: Self.exerciseKey, contentHash: String(repeating: "0", count: 64)
+    )?.path
+    if arguments.contains("--ui-exercise-video"), let fixture,
+       let hash = try? ExerciseVideoKey.contentHash(ofFileAt: fixture),
+       let key = ExerciseVideoKey(exerciseKey: Self.exerciseKey, contentHash: hash)?.path {
       // Start each launch from an empty cache, then seed it from the bundle instead of the network.
       try? FileManager.default.removeItem(at: directory)
-      let key = "exercise-videos/\(Self.exerciseKey)/\(hash).mp4"
-      let store = CachedExerciseVideoStore(
-        baseURL: URL(string: "https://media.invalid"), directory: directory,
-        download: { request in try Self.serve(fixture, for: request) }
-      )
+      let store = AppDependencies.offlineExerciseVideoStore(directory: directory) { request, _ in
+        try Self.serve(fixture, for: request)
+      }
       Task { _ = await store.localVideo(for: key) }
       videoKey = key
       self.store = store
     } else if arguments.contains("--ui-exercise-video-loading") {
       videoKey = missingKey
-      store = CachedExerciseVideoStore(
-        baseURL: URL(string: "https://media.invalid"), directory: directory,
-        download: { _ in
-          try await Task.sleep(for: .seconds(3_600))
-          throw URLError(.timedOut)
-        }
-      )
+      store = AppDependencies.offlineExerciseVideoStore(directory: directory) { _, _ in
+        try await Task.sleep(for: .seconds(3_600))
+        throw URLError(.timedOut)
+      }
     } else {
       videoKey = arguments.contains("--ui-exercise-video-unavailable") ? missingKey : nil
       store = AppDependencies.offlineExerciseVideoStore(directory: directory)
@@ -49,22 +47,7 @@ struct ExerciseVideoPreview {
   /// Gives the previewed exercise this route's video key.
   func applying(to program: TrainingProgram) -> TrainingProgram {
     guard let videoKey, program.id == Self.programID else { return program }
-    return program.replacingWorkouts(program.workouts.map { workout in
-      guard workout.id == Self.workoutID else { return workout }
-      let exercises = workout.exercises.map { exercise in
-        guard exercise.id == Self.exerciseID else { return exercise }
-        return WorkoutExercise(
-          id: exercise.id, exerciseKey: exercise.exerciseKey, name: exercise.name, repTarget: exercise.repTarget,
-          instructions: exercise.instructions, stoppingGuidance: exercise.stoppingGuidance,
-          warmupGuidance: exercise.warmupGuidance, restSeconds: exercise.restSeconds,
-          defaultRepTarget: exercise.defaultRepTarget, videoKey: videoKey
-        )
-      }
-      return WorkoutTemplate(
-        id: workout.id, name: workout.name, banner: workout.banner, weekParity: workout.weekParity,
-        exercises: exercises, supersets: workout.supersets
-      )
-    })
+    return program.replacingVideoKey(videoKey, forExercise: Self.exerciseID)
   }
 
   private static func serve(_ fixture: URL, for request: URLRequest) throws -> (URL, URLResponse) {
@@ -75,11 +58,6 @@ struct ExerciseVideoPreview {
       throw URLError(.badURL)
     }
     return (copy, response)
-  }
-
-  private static func sha256Hex(of file: URL) -> String? {
-    guard let data = try? Data(contentsOf: file) else { return nil }
-    return SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined()
   }
 }
 #endif

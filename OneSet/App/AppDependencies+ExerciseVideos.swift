@@ -20,13 +20,13 @@ extension AppDependencies {
     environment["ONESET_UI_TEST_ID"] != nil || arguments.contains { $0.hasPrefix("--ui-") }
   }
 
-  /// Serves videos already verified in `directory` and reports every other key as unavailable
-  /// without making a network request.
-  nonisolated static func offlineExerciseVideoStore(directory: URL) -> CachedExerciseVideoStore {
-    CachedExerciseVideoStore(
-      baseURL: URL(string: "https://media.invalid"), directory: directory,
-      download: { _ in throw URLError(.notConnectedToInternet) }
-    )
+  /// A store that never reaches the media domain. It serves videos already verified in `directory`
+  /// and fetches every other key with `download`, which by default fails as if offline.
+  nonisolated static func offlineExerciseVideoStore(
+    directory: URL,
+    download: @escaping CachedExerciseVideoStore.Download = { _, _ in throw URLError(.notConnectedToInternet) }
+  ) -> CachedExerciseVideoStore {
+    CachedExerciseVideoStore(baseURL: URL(string: "https://media.invalid"), directory: directory, download: download)
   }
   #endif
 }

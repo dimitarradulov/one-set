@@ -167,6 +167,50 @@ struct CachedExerciseVideoStoreTests {
     #expect(network.requests.count == 1)
   }
 
+  @Test func prefetchDownloadsAtLowURLSessionPriority() async {
+    let network = StubVideoNetwork(.body(Data("abc".utf8)))
+
+    await makeStore(network).prefetch([Self.videoKey]).value
+
+    #expect(network.priorities == [URLSessionTask.lowPriority])
+  }
+
+  @Test func detailLookupDownloadsAtDefaultURLSessionPriority() async {
+    let network = StubVideoNetwork(.body(Data("abc".utf8)))
+
+    _ = await makeStore(network).localVideo(for: Self.videoKey)
+
+    #expect(network.priorities == [URLSessionTask.defaultPriority])
+  }
+
+  @Test func detailLookupDuringPrefetchRaisesItsDownloadPriority() async {
+    let network = StubVideoNetwork(.body(Data("abc".utf8)), delay: .milliseconds(100))
+    let store = makeStore(network)
+
+    let prefetch = store.prefetch([Self.videoKey])
+    while network.requests.isEmpty { await Task.yield() }
+    #expect(network.priorities == [URLSessionTask.lowPriority])
+    _ = await store.localVideo(for: Self.videoKey)
+    await prefetch.value
+
+    #expect(network.priorities == [URLSessionTask.defaultPriority])
+  }
+
+  @Test func downloadPriorityAppliesToTheSessionTaskAndFollowsARaise() throws {
+    let url = try #require(URL(string: "https://media.example.com/video.mp4"))
+    let task = URLSession(configuration: .ephemeral).downloadTask(with: url)
+    defer { task.cancel() }
+    let priority = ExerciseVideoDownloadPriority(URLSessionTask.lowPriority)
+
+    priority.urlSession(URLSession.shared, didCreateTask: task)
+    #expect(task.priority == URLSessionTask.lowPriority)
+
+    priority.raise(to: URLSessionTask.defaultPriority)
+    #expect(task.priority == URLSessionTask.defaultPriority)
+    priority.raise(to: URLSessionTask.lowPriority)
+    #expect(task.priority == URLSessionTask.defaultPriority)
+  }
+
   @Test(arguments: [
     "exercise-videos/bear-crawl/not-a-hash.mp4",
     "exercise-videos/bear-crawl/\(String(repeating: "A", count: 64)).mp4",
@@ -307,11 +351,11 @@ private final class StubVideoNetwork: Sendable {
     case library([String: Data])
   }
 
-  private let state: Mutex<(reply: Reply, requests: [URLRequest])>
+  private let state: Mutex<(reply: Reply, requests: [URLRequest], priorities: [ExerciseVideoDownloadPriority])>
   private let delay: Duration
 
   init(_ reply: Reply, delay: Duration = .zero) {
-    state = Mutex((reply, []))
+    state = Mutex((reply, [], []))
     self.delay = delay
   }
 
@@ -320,10 +364,13 @@ private final class StubVideoNetwork: Sendable {
   }
 
   var requests: [URLRequest] { state.withLock { $0.requests } }
+  /// The current URLSession priority of each download, in request order.
+  var priorities: [Float] { state.withLock { $0.priorities.map(\.value) } }
 
-  func download(_ request: URLRequest) async throws -> (URL, URLResponse) {
+  func download(_ request: URLRequest, priority: ExerciseVideoDownloadPriority) async throws -> (URL, URLResponse) {
     let reply = state.withLock { state in
       state.requests.append(request)
+      state.priorities.append(priority)
       return state.reply
     }
     if delay > .zero { try await Task.sleep(for: delay) }

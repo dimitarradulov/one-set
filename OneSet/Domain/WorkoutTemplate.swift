@@ -27,6 +27,16 @@ struct WorkoutTemplate: Codable, Hashable, Identifiable, Sendable {
     self.supersets = supersets
   }
 
+  /// The same workout with `videoKey` given to the exercise in slot `exerciseID`.
+  func replacingVideoKey(_ videoKey: String?, forExercise exerciseID: WorkoutExercise.ID) -> WorkoutTemplate {
+    guard exercises.contains(where: { $0.id == exerciseID }) else { return self }
+    return WorkoutTemplate(
+      id: id, name: name, banner: banner, weekParity: weekParity,
+      exercises: exercises.map { $0.id == exerciseID ? $0.replacingVideoKey(videoKey) : $0 },
+      supersets: supersets
+    )
+  }
+
   var movements: [String] {
     exercises.map(\.name)
   }
@@ -74,6 +84,15 @@ struct WorkoutExercise: Codable, Hashable, Identifiable, Sendable {
     self.restSeconds = restSeconds
     self.defaultRepTarget = defaultRepTarget
     self.videoKey = videoKey
+  }
+
+  /// The same exercise with a different exercise video.
+  func replacingVideoKey(_ videoKey: String?) -> Self {
+    Self(
+      id: id, exerciseKey: exerciseKey, name: name, repTarget: repTarget,
+      instructions: instructions, stoppingGuidance: stoppingGuidance, warmupGuidance: warmupGuidance,
+      restSeconds: restSeconds, defaultRepTarget: defaultRepTarget, videoKey: videoKey
+    )
   }
 
   func replacementOption(authoredScope: RepTarget.Scope?) -> Self {

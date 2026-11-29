@@ -1,4 +1,3 @@
-import CryptoKit
 import Foundation
 import os
 
@@ -12,8 +11,9 @@ import os
 /// evicts the least recently used files until the total fits `byteLimit`. The file being returned is
 /// never evicted, and eviction problems never change the result of a lookup.
 actor CachedExerciseVideoStore: ExerciseVideoStore {
-  /// Downloads a request to a temporary file, like `URLSession.download(for:)`.
-  typealias Download = @Sendable (URLRequest) async throws -> (URL, URLResponse)
+  /// Downloads a request to a temporary file, like `URLSession.download(for:delegate:)`, at the given
+  /// priority. The priority can rise while the download runs.
+  typealias Download = @Sendable (URLRequest, ExerciseVideoDownloadPriority) async throws -> (URL, URLResponse)
 
   /// The production storage bound for cached exercise videos: 200 MB.
   static let defaultByteLimit = 200 * 1024 * 1024
@@ -23,7 +23,8 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
   private let byteLimit: Int
   private let now: @Sendable () -> Date
   private let download: Download
-  private var downloads: [String: Task<ExerciseVideoAvailability, Never>] = [:]
+  private typealias InFlightDownload = (task: Task<ExerciseVideoAvailability, Never>, priority: ExerciseVideoDownloadPriority)
+  private var downloads: [String: InFlightDownload] = [:]
 
   init(
     baseURL: URL?,
@@ -42,20 +43,33 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
   }
 
   func localVideo(for videoKey: String) async -> ExerciseVideoAvailability {
-    guard let hash = Self.contentHash(of: videoKey), let baseURL else { return .unavailable }
+    await localVideo(for: videoKey, priority: URLSessionTask.defaultPriority)
+  }
+
+  /// Looks up a video, downloading a miss at `priority`. Joining a download in flight raises it to
+  /// `priority` when that is higher, so a prefetch never slows a lookup that shares its download.
+  private func localVideo(for videoKey: String, priority: Float) async -> ExerciseVideoAvailability {
+    guard let key = ExerciseVideoKey(videoKey), let baseURL else { return .unavailable }
+    let hash = key.contentHash
     let destination = Self.cachedFile(hash: hash, in: directory)
     if FileManager.default.fileExists(atPath: destination.path) {
       markUsed(destination)
       return .ready(destination)
     }
-    if let inFlight = downloads[hash] { return await inFlight.value }
-
-    var request = URLRequest(url: baseURL.appending(path: videoKey))
-    request.cachePolicy = .reloadIgnoringLocalCacheData
-    let task = Task { [download, directory] in
-      await Self.fetch(request, hash: hash, into: destination, directory: directory, using: download)
+    if let inFlight = downloads[hash] {
+      inFlight.priority.raise(to: priority)
+      return await inFlight.task.value
     }
-    downloads[hash] = task
+
+    var request = URLRequest(url: baseURL.appending(path: key.path))
+    request.cachePolicy = .reloadIgnoringLocalCacheData
+    let downloadPriority = ExerciseVideoDownloadPriority(priority)
+    let task = Task { [download, directory] in
+      await Self.fetch(
+        request, priority: downloadPriority, hash: hash, into: destination, directory: directory, using: download
+      )
+    }
+    downloads[hash] = (task, downloadPriority)
     let result = await task.value
     downloads[hash] = nil
     if case .ready(let inserted) = result {
@@ -110,13 +124,14 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
   // MARK: - Download and verification (runs off the actor)
 
   private static func fetch(
-    _ request: URLRequest, hash: String, into destination: URL, directory: URL, using download: Download
+    _ request: URLRequest, priority: ExerciseVideoDownloadPriority, hash: String, into destination: URL,
+    directory: URL, using download: Download
   ) async -> ExerciseVideoAvailability {
     let fileManager = FileManager.default
     let partial = partialDirectory(in: directory).appending(path: "\(UUID().uuidString).mp4")
     defer { try? fileManager.removeItem(at: partial) }
     do {
-      let (temporary, response) = try await download(request)
+      let (temporary, response) = try await download(request, priority)
       defer { try? fileManager.removeItem(at: temporary) }
       guard let status = (response as? HTTPURLResponse)?.statusCode, status == 200 else {
         logger.error("Exercise video download failed with an unexpected response")
@@ -124,7 +139,7 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
       }
       try fileManager.createDirectory(at: partial.deletingLastPathComponent(), withIntermediateDirectories: true)
       try fileManager.moveItem(at: temporary, to: partial)
-      guard try sha256Hex(of: partial) == hash else {
+      guard try ExerciseVideoKey.contentHash(ofFileAt: partial) == hash else {
         logger.error("Exercise video \(hash, privacy: .public) failed its SHA-256 check")
         return .unavailable
       }
@@ -139,25 +154,7 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
     }
   }
 
-  private static func sha256Hex(of file: URL) throws -> String {
-    let handle = try FileHandle(forReadingFrom: file)
-    defer { try? handle.close() }
-    var hasher = SHA256()
-    while let chunk = try handle.read(upToCount: 256 * 1024), !chunk.isEmpty {
-      hasher.update(data: chunk)
-    }
-    return hasher.finalize().map { String(format: "%02x", $0) }.joined()
-  }
-
   // MARK: - Layout
-
-  /// The lowercase hex SHA-256 in `exercise-videos/<exercise-key>/<sha256>.mp4`, or nil when malformed.
-  private static func contentHash(of videoKey: String) -> String? {
-    let parts = videoKey.split(separator: "/", omittingEmptySubsequences: false)
-    guard parts.count == 3, parts[0] == "exercise-videos",
-          CatalogValueValidation.isExerciseVideoKey(videoKey, forExercise: String(parts[1])) else { return nil }
-    return String(parts[2].dropLast(".mp4".count))
-  }
 
   private static func cachedFile(hash: String, in directory: URL) -> URL {
     directory.appending(path: "\(hash).mp4")
@@ -173,15 +170,16 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
 // MARK: - Prefetch
 
 extension CachedExerciseVideoStore {
-  /// Fetches one video at a time, so a workout's prefetch stays gentle on cellular data. Failures are
-  /// already logged by the download path and leave the key unavailable until a later lookup.
+  /// Fetches one video at a time at low task and `URLSession` priority, so a workout's prefetch stays
+  /// gentle on cellular data. Failures are already logged by the download path and leave the key
+  /// unavailable until a later lookup.
   @discardableResult
   nonisolated func prefetch(_ videoKeys: [String?]) -> Task<Void, Never> {
     var seen = Set<String>()
     let keys = videoKeys.compactMap { $0 }.filter { seen.insert($0).inserted }
     return Task(priority: .low) {
       for key in keys {
-        _ = await localVideo(for: key)
+        _ = await localVideo(for: key, priority: URLSessionTask.lowPriority)
       }
     }
   }
@@ -199,8 +197,8 @@ extension CachedExerciseVideoStore {
     return URLSession(configuration: configuration)
   }()
 
-  static let liveDownload: Download = { request in
-    try await liveSession.download(for: request)
+  static let liveDownload: Download = { request, priority in
+    try await liveSession.download(for: request, delegate: priority)
   }
 
   /// The HTTPS media host from the `OneSetMediaBaseURL` Info.plist value, or nil when it is not configured.

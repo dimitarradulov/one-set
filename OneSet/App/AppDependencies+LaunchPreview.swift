@@ -303,8 +303,7 @@ extension AppDependencies {
   }
 }
 
-extension TrainingProgram {
-  /// The same program with different workouts, for preview variants.
+private extension TrainingProgram {
   func replacingWorkouts(_ workouts: [WorkoutTemplate]) -> TrainingProgram {
     TrainingProgram(
       id: id, name: name, format: format, emphasis: emphasis,
