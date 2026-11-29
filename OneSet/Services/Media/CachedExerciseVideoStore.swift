@@ -7,18 +7,35 @@ import os
 /// A miss downloads to a partial file, verifies its SHA-256 against the key, and renames it into
 /// the cache only on a match, so a file under its final name is always complete and verified.
 /// Concurrent requests for the same key share one download.
+///
+/// Storage stays bounded: each successful read refreshes the file's last-used time, and each insert
+/// evicts the least recently used files until the total fits `byteLimit`. The file being returned is
+/// never evicted, and eviction problems never change the result of a lookup.
 actor CachedExerciseVideoStore: ExerciseVideoStore {
   /// Downloads a request to a temporary file, like `URLSession.download(for:)`.
   typealias Download = @Sendable (URLRequest) async throws -> (URL, URLResponse)
 
+  /// The production storage bound for cached exercise videos: 200 MB.
+  static let defaultByteLimit = 200 * 1024 * 1024
+
   private let baseURL: URL?
   private let directory: URL
+  private let byteLimit: Int
+  private let now: @Sendable () -> Date
   private let download: Download
   private var downloads: [String: Task<ExerciseVideoAvailability, Never>] = [:]
 
-  init(baseURL: URL?, directory: URL, download: @escaping Download = CachedExerciseVideoStore.liveDownload) {
+  init(
+    baseURL: URL?,
+    directory: URL,
+    byteLimit: Int = CachedExerciseVideoStore.defaultByteLimit,
+    now: @escaping @Sendable () -> Date = Date.init,
+    download: @escaping Download = CachedExerciseVideoStore.liveDownload
+  ) {
     self.baseURL = baseURL
     self.directory = directory
+    self.byteLimit = byteLimit
+    self.now = now
     self.download = download
     // A partial file left by an earlier run can never become ready, so discard it.
     try? FileManager.default.removeItem(at: Self.partialDirectory(in: directory))
@@ -27,7 +44,10 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
   func localVideo(for videoKey: String) async -> ExerciseVideoAvailability {
     guard let hash = Self.contentHash(of: videoKey), let baseURL else { return .unavailable }
     let destination = Self.cachedFile(hash: hash, in: directory)
-    if FileManager.default.fileExists(atPath: destination.path) { return .ready(destination) }
+    if FileManager.default.fileExists(atPath: destination.path) {
+      markUsed(destination)
+      return .ready(destination)
+    }
     if let inFlight = downloads[hash] { return await inFlight.value }
 
     var request = URLRequest(url: baseURL.appending(path: videoKey))
@@ -38,7 +58,53 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
     downloads[hash] = task
     let result = await task.value
     downloads[hash] = nil
+    if case .ready(let inserted) = result {
+      markUsed(inserted)
+      evictLeastRecentlyUsed(keeping: inserted)
+    }
     return result
+  }
+
+  // MARK: - Least-recently-used eviction
+
+  /// Records a read by setting the file's modification date, which eviction treats as its last-used time.
+  private func markUsed(_ file: URL) {
+    do {
+      try FileManager.default.setAttributes([.modificationDate: now()], ofItemAtPath: file.path)
+    } catch {
+      Self.logger.error("Could not refresh exercise video last-used time: \(error.localizedDescription)")
+    }
+  }
+
+  /// Deletes the least recently used cached videos, other than `kept`, until the total fits the limit.
+  private func evictLeastRecentlyUsed(keeping kept: URL) {
+    let keys: Set<URLResourceKey> = [.fileSizeKey, .contentModificationDateKey]
+    let contents: [URL]
+    do {
+      contents = try FileManager.default.contentsOfDirectory(
+        at: directory, includingPropertiesForKeys: Array(keys), options: .skipsHiddenFiles
+      )
+    } catch {
+      Self.logger.error("Could not list cached exercise videos: \(error.localizedDescription)")
+      return
+    }
+    let videos = contents.filter { $0.pathExtension == "mp4" }.map { file in
+      let values = try? file.resourceValues(forKeys: keys)
+      return (file: file, size: values?.fileSize ?? 0, lastUsed: values?.contentModificationDate ?? .distantPast)
+    }
+    var total = videos.reduce(0) { $0 + $1.size }
+    let keptName = kept.lastPathComponent
+    let candidates = videos
+      .filter { $0.file.lastPathComponent != keptName }
+      .sorted { $0.lastUsed < $1.lastUsed }
+    for candidate in candidates where total > byteLimit {
+      do {
+        try FileManager.default.removeItem(at: candidate.file)
+        total -= candidate.size
+      } catch {
+        Self.logger.error("Could not evict an exercise video: \(error.localizedDescription)")
+      }
+    }
   }
 
   // MARK: - Download and verification (runs off the actor)
@@ -102,6 +168,23 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
   }
 
   private static let logger = Logger(subsystem: "com.oneset.OneSet", category: "ExerciseVideos")
+}
+
+// MARK: - Prefetch
+
+extension CachedExerciseVideoStore {
+  /// Fetches one video at a time, so a workout's prefetch stays gentle on cellular data. Failures are
+  /// already logged by the download path and leave the key unavailable until a later lookup.
+  @discardableResult
+  nonisolated func prefetch(_ videoKeys: [String?]) -> Task<Void, Never> {
+    var seen = Set<String>()
+    let keys = videoKeys.compactMap { $0 }.filter { seen.insert($0).inserted }
+    return Task(priority: .low) {
+      for key in keys {
+        _ = await localVideo(for: key)
+      }
+    }
+  }
 }
 
 // MARK: - Live configuration
