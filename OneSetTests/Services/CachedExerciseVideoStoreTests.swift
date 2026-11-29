@@ -351,11 +351,17 @@ private final class StubVideoNetwork: Sendable {
     case library([String: Data])
   }
 
-  private let state: Mutex<(reply: Reply, requests: [URLRequest], priorities: [ExerciseVideoDownloadPriority])>
+  private struct State {
+    var reply: Reply
+    var requests: [URLRequest] = []
+    var priorities: [ExerciseVideoDownloadPriority] = []
+  }
+
+  private let state: Mutex<State>
   private let delay: Duration
 
   init(_ reply: Reply, delay: Duration = .zero) {
-    state = Mutex((reply, [], []))
+    state = Mutex(State(reply: reply))
     self.delay = delay
   }
 

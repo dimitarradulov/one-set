@@ -64,10 +64,8 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
     var request = URLRequest(url: baseURL.appending(path: key.path))
     request.cachePolicy = .reloadIgnoringLocalCacheData
     let downloadPriority = ExerciseVideoDownloadPriority(priority)
-    let task = Task { [download, directory] in
-      await Self.fetch(
-        request, priority: downloadPriority, hash: hash, into: destination, directory: directory, using: download
-      )
+    let task = Task { [download] in
+      await Self.fetch(request, priority: downloadPriority, hash: hash, into: destination, using: download)
     }
     downloads[hash] = (task, downloadPriority)
     let result = await task.value
@@ -125,10 +123,10 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
 
   private static func fetch(
     _ request: URLRequest, priority: ExerciseVideoDownloadPriority, hash: String, into destination: URL,
-    directory: URL, using download: Download
+    using download: Download
   ) async -> ExerciseVideoAvailability {
     let fileManager = FileManager.default
-    let partial = partialDirectory(in: directory).appending(path: "\(UUID().uuidString).mp4")
+    let partial = partialDirectory(in: destination.deletingLastPathComponent()).appending(path: "\(UUID().uuidString).mp4")
     defer { try? fileManager.removeItem(at: partial) }
     do {
       let (temporary, response) = try await download(request, priority)
