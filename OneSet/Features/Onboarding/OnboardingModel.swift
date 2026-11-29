@@ -4,8 +4,8 @@ import Observation
 @MainActor
 @Observable
 final class OnboardingModel {
-  var path: [OnboardingRoute]
-  var programPath: [OnboardingRoute]
+  var path: [OnboardingRoute] { didSet { prefetchExerciseVideos(openedBy: path, previously: oldValue) } }
+  var programPath: [OnboardingRoute] { didSet { prefetchExerciseVideos(openedBy: programPath, previously: oldValue) } }
   var settingsPath: [SettingsDestination]
   var selectedMainTab: MainTab
   var weightUnit: WeightUnit = .kilograms

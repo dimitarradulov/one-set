@@ -1,0 +1,28 @@
+import Foundation
+
+// MARK: - Exercise video prefetch
+
+extension OnboardingModel {
+  /// Prefetches the exercise videos of each workout preview or recording screen that `path` opens.
+  /// A screen already open in `previous` stays open, so returning to it from exercise detail fetches nothing.
+  /// Neither the screen nor logging waits on the prefetch, and its failures stay silent.
+  func prefetchExerciseVideos(openedBy path: [OnboardingRoute], previously previous: [OnboardingRoute]) {
+    guard let exerciseVideos else { return }
+    for route in path where !previous.contains(route) {
+      if let videoKeys = exerciseVideoKeys(on: route) { exerciseVideos.prefetch(videoKeys) }
+    }
+  }
+
+  /// The video keys of the exercises a workout screen shows, in order. A recording screen shows its
+  /// session's exercises, which already include session and remembered replacements.
+  private func exerciseVideoKeys(on route: OnboardingRoute) -> [String?]? {
+    switch route {
+    case .workoutPreview(let programID, let workoutID, _), .switchingWorkoutPreview(let programID, let workoutID):
+      catalog.program(id: programID)?.workouts.first { $0.id == workoutID }?.exercises.map(\.videoKey)
+    case .workoutRecording(let sessionID):
+      activeWorkoutSession.flatMap { $0.id == sessionID ? $0.exercises.map(\.videoKey) : nil }
+    default:
+      nil
+    }
+  }
+}

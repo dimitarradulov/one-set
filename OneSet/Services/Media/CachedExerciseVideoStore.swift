@@ -104,6 +104,23 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
   private static let logger = Logger(subsystem: "com.oneset.OneSet", category: "ExerciseVideos")
 }
 
+// MARK: - Prefetch
+
+extension CachedExerciseVideoStore {
+  /// Fetches one video at a time, so a workout's prefetch stays gentle on cellular data. Failures are
+  /// already logged by the download path and leave the key unavailable until a later lookup.
+  @discardableResult
+  nonisolated func prefetch(_ videoKeys: [String?]) -> Task<Void, Never> {
+    var seen = Set<String>()
+    let keys = videoKeys.compactMap { $0 }.filter { seen.insert($0).inserted }
+    return Task(priority: .low) {
+      for key in keys {
+        _ = await localVideo(for: key)
+      }
+    }
+  }
+}
+
 // MARK: - Live configuration
 
 extension CachedExerciseVideoStore {

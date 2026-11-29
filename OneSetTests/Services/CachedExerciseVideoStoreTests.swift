@@ -7,6 +7,8 @@ struct CachedExerciseVideoStoreTests {
   /// SHA-256 of the ASCII bytes "abc" (FIPS 180-2 test vector).
   private static let abcHash = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
   private static let videoKey = "exercise-videos/bear-crawl/\(abcHash).mp4"
+  /// SHA-256 of the ASCII bytes "abd", which a reply of "abc" never matches.
+  private static let mismatchedHash = "a52d159f262b2c6ddb724a61840befc36eb30c88877a4030b65cbe86298449c9"
   private static let baseURL = URL(string: "https://media.example.com")!
 
   private let directory: URL
@@ -94,6 +96,55 @@ struct CachedExerciseVideoStoreTests {
     for result in results {
       #expect(try bytes(of: result) == Data("abc".utf8))
     }
+    #expect(network.requests.count == 1)
+  }
+
+  @Test func prefetchFillsTheCacheSoALaterLookupMakesNoRequest() async throws {
+    let network = StubVideoNetwork(.body(Data("abc".utf8)))
+    let store = makeStore(network)
+
+    await store.prefetch([nil, Self.videoKey, nil, Self.videoKey]).value
+
+    #expect(network.requests.count == 1)
+    let result = await store.localVideo(for: Self.videoKey)
+    #expect(try bytes(of: result) == Data("abc".utf8))
+    #expect(network.requests.count == 1)
+  }
+
+  @Test func prefetchToleratesFailuresAndKeepsTheVideosThatVerify() async throws {
+    // Every request answers "abc", so the second key fails its SHA-256 check.
+    let mismatchedKey = "exercise-videos/box-jump/\(Self.mismatchedHash).mp4"
+    let store = makeStore(StubVideoNetwork(.body(Data("abc".utf8))))
+
+    await store.prefetch([mismatchedKey, "not-a-video-key", Self.videoKey]).value
+
+    let offline = StubVideoNetwork(.offline)
+    let reopened = makeStore(offline)
+    #expect(try bytes(of: await reopened.localVideo(for: Self.videoKey)) == Data("abc".utf8))
+    #expect(await reopened.localVideo(for: mismatchedKey) == .unavailable)
+    #expect(offline.requests.count == 1)
+  }
+
+  @Test func prefetchWhileOfflineCachesNothing() async {
+    let store = makeStore(StubVideoNetwork(.offline))
+
+    await store.prefetch([Self.videoKey]).value
+
+    let offline = StubVideoNetwork(.offline)
+    #expect(await makeStore(offline).localVideo(for: Self.videoKey) == .unavailable)
+    #expect(offline.requests.count == 1)
+  }
+
+  @Test func detailLookupDuringPrefetchSharesItsDownload() async throws {
+    let network = StubVideoNetwork(.body(Data("abc".utf8)), delay: .milliseconds(100))
+    let store = makeStore(network)
+
+    let prefetch = store.prefetch([Self.videoKey])
+    while network.requests.isEmpty { await Task.yield() }
+    let result = await store.localVideo(for: Self.videoKey)
+    await prefetch.value
+
+    #expect(try bytes(of: result) == Data("abc".utf8))
     #expect(network.requests.count == 1)
   }
 
