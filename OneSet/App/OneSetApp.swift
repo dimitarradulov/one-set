@@ -20,6 +20,7 @@ struct OneSetApp: App {
       Clerk.configure(publishableKey: publishableKey)
     }
 
+    ExerciseVideoAudioSession.configure()
     let arguments = ProcessInfo.processInfo.arguments
     let dependencies = AppDependencies.live(arguments: arguments)
     let launch = AppLaunchConfiguration(arguments: arguments)

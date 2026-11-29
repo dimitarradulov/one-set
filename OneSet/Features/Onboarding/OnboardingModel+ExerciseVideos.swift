@@ -1,8 +1,15 @@
 import Foundation
 
-// MARK: - Exercise video prefetch
+// MARK: - Exercise videos
 
 extension OnboardingModel {
+  /// The exercise video shown on an exercise detail screen, loaded from the app's video store.
+  func exerciseVideo(for videoKey: String?) -> ExerciseVideoModel {
+    ExerciseVideoModel(videoKey: videoKey, store: exerciseVideos)
+  }
+
+  // MARK: Prefetch
+
   /// Prefetches the exercise videos of each workout preview or recording screen that `path` opens.
   /// A screen already open in `previous` stays open, so returning to it from exercise detail fetches nothing.
   /// Neither the screen nor logging waits on the prefetch, and its failures stay silent.

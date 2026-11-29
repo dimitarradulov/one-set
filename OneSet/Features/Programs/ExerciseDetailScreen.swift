@@ -5,17 +5,17 @@ struct ExerciseDetailScreen: View {
   var initiallyExpanded = false
   var initiallyShowingHistory = false
   var performance: ExercisePerformanceModel?
-  var videos: (any ExerciseVideoStore)?
+  var video: ExerciseVideoModel?
 
   @State private var guidanceExpanded: Bool
 
   init(
     exercise: WorkoutExercise, initiallyExpanded: Bool = false, initiallyShowingHistory: Bool = false,
-    performance: ExercisePerformanceModel? = nil, videos: (any ExerciseVideoStore)? = nil
+    performance: ExercisePerformanceModel? = nil, video: ExerciseVideoModel? = nil
   ) {
     self.exercise = exercise
     self.performance = performance
-    self.videos = videos
+    self.video = video
     self.initiallyExpanded = initiallyExpanded
     self.initiallyShowingHistory = initiallyShowingHistory
     _guidanceExpanded = State(initialValue: initiallyExpanded)
@@ -31,7 +31,7 @@ struct ExerciseDetailScreen: View {
           .accessibilityAddTraits(.isHeader)
           .accessibilityIdentifier("exerciseDetail.title")
 
-        ExerciseVideoArea(exerciseName: exercise.name, videoKey: exercise.videoKey, store: videos)
+        ExerciseVideoArea(exerciseName: exercise.name, videoKey: exercise.videoKey, model: video)
 
         VStack(alignment: .leading, spacing: 12) {
           DisclosureGroup(isExpanded: $guidanceExpanded) {

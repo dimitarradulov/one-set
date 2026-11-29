@@ -8,7 +8,6 @@ struct LoopingVideoPlayer: UIViewRepresentable {
   let isPlaying: Bool
 
   func makeUIView(context: Context) -> LoopingPlayerView {
-    ExerciseVideoAudioSession.configure()
     let view = LoopingPlayerView()
     view.load(url)
     view.setPlaying(isPlaying)
@@ -68,16 +67,5 @@ final class LoopingPlayerView: UIView {
     looper?.disableLooping()
     looper = nil
     player.removeAllItems()
-  }
-}
-
-/// Exercise videos are silent, so they must never pause or duck the lifter's own audio.
-enum ExerciseVideoAudioSession {
-  @MainActor private static var isConfigured = false
-
-  @MainActor static func configure() {
-    guard !isConfigured else { return }
-    isConfigured = true
-    try? AVAudioSession.sharedInstance().setCategory(.ambient, mode: .default, options: [.mixWithOthers])
   }
 }
