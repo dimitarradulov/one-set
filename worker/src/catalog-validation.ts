@@ -50,7 +50,7 @@ export function workoutsInWeek(workouts: CatalogWorkout[], parity: 'odd' | 'even
   return workouts.filter(workout => !workout.removed && (workout.week_parity === undefined || workout.week_parity === parity));
 }
 
-function isObject(value: unknown): value is JsonObject {
+export function isObject(value: unknown): value is JsonObject {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
@@ -68,10 +68,15 @@ function isKey(value: unknown): value is string {
 
 const exerciseVideoKeyPattern = /^exercise-videos\/([a-z0-9][a-z0-9_-]*)\/[0-9a-f]{64}\.mp4$/;
 
+/** ADR 0003: the content-addressed key of an exercise video, from its exercise key and SHA-256 hex. */
+export function exerciseVideoKey(exerciseKey: string, sha256: string): string {
+  return `exercise-videos/${exerciseKey}/${sha256}.mp4`;
+}
+
 /** ADR 0003: an exercise video key is `exercise-videos/<exercise key>/<sha256 hex>.mp4`, or absent. */
 function exerciseVideoKeyError(value: unknown, exerciseKey: unknown): string | undefined {
   if (value === undefined || value === null) return undefined;
-  const expected = `video_key must be exercise-videos/${String(exerciseKey)}/<64 lowercase hex>.mp4 when supplied`;
+  const expected = `video_key must be ${exerciseVideoKey(String(exerciseKey), '<64 lowercase hex>')} when supplied`;
   if (typeof value !== 'string') return expected;
   const match = exerciseVideoKeyPattern.exec(value);
   if (!match) return expected;

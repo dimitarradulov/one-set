@@ -4,8 +4,8 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
-import { validateCatalogSource, type JsonObject } from '../src/catalog-validation.js';
-import { isObject, parseExercises, readPrograms } from './catalog-source.js';
+import { exerciseVideoKey, isObject, validateCatalogSource, type JsonObject } from '../src/catalog-validation.js';
+import { parseExercises, readPrograms } from './catalog-source.js';
 
 /** The single public R2 bucket that serves exercise videos (ADR 0003). */
 export const exerciseVideoBucket = 'oneset-videos';
@@ -47,10 +47,6 @@ export interface UploadVideosOptions {
   dryRun: boolean;
   uploader: ExerciseVideoUploader;
   log?: (line: string) => void;
-}
-
-export function exerciseVideoKey(exerciseKey: string, sha256: string): string {
-  return `exercise-videos/${exerciseKey}/${sha256}.mp4`;
 }
 
 function validationFailure(errors: string[]): Error {
@@ -215,9 +211,9 @@ export const runWrangler: WranglerRunner = args => new Promise((resolve, reject)
 
 /** Production uploader using remote Wrangler R2 object commands. */
 export function wranglerVideoUploader(
-  options: { bucket?: string; run?: WranglerRunner } = {},
+  options: { run?: WranglerRunner } = {},
 ): ExerciseVideoUploader {
-  const bucket = options.bucket ?? exerciseVideoBucket;
+  const bucket = exerciseVideoBucket;
   const run = options.run ?? runWrangler;
   return {
     async exists(key) {
