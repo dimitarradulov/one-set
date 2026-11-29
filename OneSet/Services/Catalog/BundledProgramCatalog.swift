@@ -2220,5 +2220,3101 @@ extension ProgramCatalog {
   ], bundledExercises: unassignedBundledExercises) }
 
   static let unassignedBundledExercises: [WorkoutExercise] = [
+    WorkoutExercise(
+      id: "alternating-dumbbell-hammer-curl", name: "Alternating Dumbbell Hammer Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Hold the dumbbells with a neutral grip. Curl one up, lower it, then curl the other.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "archer-push-up", name: "Archer Push-Up",
+      repTarget: RepTarget(minimum: 5, maximum: 10, scope: .reps),
+      instructions: "Set your hands wide. Lower toward one hand while the other arm stays long, press back up, and alternate sides. Log zero added weight.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "arm-circles", name: "Arm Circles",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand tall and trace slow, full circles with your arms, first forward, then backward. Count each circle as one rep.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "arnold-press", name: "Arnold Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit tall with the dumbbells in front of your shoulders, palms facing you. Press up while turning your palms forward, then reverse the rotation as you lower.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "assisted-pistol-squat", name: "Assisted Pistol Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Hold a pole lightly for balance. Squat to depth on one leg with the other held forward, then stand. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "b-stance-hip-thrust", name: "B-Stance Hip Thrust",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Rest your upper back on a bench with one foot slightly forward as a kickstand. Drive through the rear working leg to raise your hips.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "backstroke-swim", name: "Backstroke",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Swim on your back with alternating arm strokes and a steady flutter kick, rolling your body with each pull. Log each timed swim or set distance as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-assisted-pull-up", name: "Band-Assisted Pull-Up",
+      repTarget: RepTarget(minimum: 5, maximum: 10, scope: .reps),
+      instructions: "Loop a band over the bar and under your knee or foot. Pull your chin over the bar, then lower to a full hang.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-curl", name: "Band Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Stand on a band holding the handles. Curl them up with your elbows at your sides, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-external-rotation", name: "Band External Rotation",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Hold a band with your elbows bent at your sides. Rotate your forearms outward without moving your elbows, then return slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-glute-bridge", name: "Banded Glute Bridge",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Place a loop band above your knees and lie on your back. Press your knees out against the band and drive your hips up, then lower under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-good-morning", name: "Band Good Morning",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Loop a band under your feet and behind your neck. Hinge forward with a flat back, then stand tall against the band.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-high-face-pull", name: "Band High Face Pull",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Anchor a band above head height. Pull it toward your face with your elbows high, then return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-hip-abduction", name: "Band Hip Abduction",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Place a band around your legs and stand tall. Move one leg out to the side against the band, then return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-kneeling-pulldown", name: "Band Kneeling Pulldown",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Kneel facing a high band anchor. Pull the band down toward your upper chest by driving your elbows down, then return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-lateral-raise", name: "Band Lateral Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Stand on the band and hold the ends at your sides. Raise your arms out to shoulder height, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-leg-curl", name: "Band Leg Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie face down with a band around your ankles anchored in front of you. Curl your heels toward your glutes, then straighten under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-overhead-press", name: "Band Overhead Press",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Stand on the band and hold the handles at your shoulders. Press overhead until your arms are straight, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-pallof-press", name: "Band Pallof Press",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Stand side-on to a band anchor holding it at your chest. Press it straight out without letting your torso turn, then return.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-pull-through", name: "Band Pull-Through",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Face away from a low band anchor holding the band between your legs. Hinge back, then drive your hips forward to stand.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-pullover", name: "Band Pullover",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Face a high band anchor with straight arms. Pull the band down in an arc toward your thighs, then let it rise under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-romanian-deadlift", name: "Band Romanian Deadlift",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Stand on a band holding the ends. Hinge with soft knees until you feel your hamstrings, then stand tall against the band.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-row", name: "Band Row",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Anchor a band at chest height. Row the handles toward your ribs by driving your elbows back, then return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-seated-pulldown", name: "Band Seated Pulldown",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Sit under a high band anchor. Pull the band toward your upper chest, then let your arms rise under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-shoulder-dislocate", name: "Band Shoulder Dislocate",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a light band wide in front of your thighs. Raise it overhead and behind you with straight arms, then return.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-shrug", name: "Band Shrug",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Stand on a band holding the ends. Shrug your shoulders straight up, pause, then lower.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-single-arm-lateral-raise", name: "Single-Arm Band Lateral Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Stand on a band and hold one handle. Raise your arm out to shoulder height, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-squat", name: "Banded Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Place a loop band above your knees. Squat while pressing your knees out against the band, then stand. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-straight-arm-pulldown", name: "Band Straight-Arm Pulldown",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Face a high band anchor with nearly straight arms. Pull the band down to your hips, then let it rise under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-triceps-kickback", name: "Band Triceps Kickback",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Stand on a band and hinge forward with your elbows at your sides. Extend your elbows fully, then return slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "band-wood-chopper", name: "Band Woodchopper",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Stand side-on to a band anchor. Rotate through your torso to pull the band across your body, then return under control. Count each side as one rep.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "banded-ankle-dorsiflexion-mobilization", name: "Banded Ankle Mobilization",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "With a band pulling back on the front of your ankle, drive your front knee forward over your toes while the heel stays down.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "banded-clamshell", name: "Banded Clamshell",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Lie on your side with a band above your knees and knees bent. Open your top knee while your feet stay together, then close.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "banded-eccentric-tibialis-raise", name: "Banded Eccentric Tibialis Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Sit with a band over the top of your foot. Lift your toes toward your shin, then lower slowly against the band.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "banded-monster-walk", name: "Banded Monster Walk",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Place a mini band at your ankles and sit into a quarter squat. Step forward and slightly out while keeping tension on the band. Count each step as one rep.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "barbell-back-squat", name: "Barbell Back Squat",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Set the safeties before starting. Brace, sit down between your hips with your knees tracking over your feet, and stand without bouncing out of the bottom.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 180, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "barbell-behind-the-back-shrug", name: "Barbell Behind-the-Back Shrug",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Hold a barbell behind your thighs. Shrug your shoulders straight up toward your ears, pause, then lower.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "barbell-bench-press", name: "Barbell Bench Press",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Set your shoulder blades back and keep your feet planted. Lower the bar to your mid-chest under control, then press back over your shoulders without bouncing.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 180, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "barbell-landmine-row", name: "Single-Arm Landmine Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Straddle a landmine bar and grip it behind the plates. Hinge forward and row it toward your chest, then lower.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "barbell-overhead-press", name: "Barbell Overhead Press",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Stand with the bar on your front shoulders and squeeze your glutes. Press straight up, moving your head back slightly to clear the bar, then lower to your shoulders under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 180, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "barbell-rack-pull", name: "Barbell Rack Pull",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Set the bar on pins at about knee height. Brace, grip, and stand tall, then lower the bar to the pins under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 180, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "bear-crawl", name: "Bear Crawl",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Start on hands and feet with your knees just off the floor. Crawl forward by moving opposite hand and foot together. Count each step as one rep.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "belt-squat", name: "Belt Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Attach the belt around your hips and stand on the platform. Squat to a comfortable depth with your knees tracking your feet, then stand.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "bench-dip", name: "Bench Dip",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Place your hands on a bench behind you with your legs out. Lower by bending your elbows, then press back up. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "bench-standing-barbell-row", name: "Bench-Standing Barbell Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand on the end of a flat bench holding a barbell. Hinge forward and row it to your mid-torso, then lower.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "bent-knee-soleus-raise", name: "Bent-Knee Soleus Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Stand on a low platform with your knees slightly bent. Raise your heels while keeping that bend, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "bicycle-crunch", name: "Bicycle Crunch",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie on your back with your hands behind your head. Bring one elbow toward the opposite knee as the other leg extends, then switch.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "bird-dog", name: "Bird Dog",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Start on hands and knees. Reach one arm and the opposite leg long without rotating your hips, pause, then return and switch sides.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "bodyweight-box-squat", name: "Bodyweight Box Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Stand in front of a box. Sit back until you lightly touch it, keep tension, then stand back up. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "bodyweight-jefferson-curl", name: "Bodyweight Jefferson Curl",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand tall and slowly roll your spine down, one segment at a time, toward your toes. Roll back up the same way.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "bodyweight-russian-twist", name: "Russian Twist",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Sit with your knees bent and lean back slightly with a long spine. Rotate your shoulders from side to side under control. Count each side as one rep.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "bodyweight-squat", name: "Bodyweight Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Stand with your feet about shoulder width apart. Sit down between your hips with your heels down and chest up, then stand tall. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "bounds", name: "Bounds",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Leap forward from one foot to the other in a zigzag, driving your arms. Land softly before each next bound.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "box-jump", name: "Box Jump",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Stand in front of a sturdy box. Swing your arms and jump onto it, landing softly with both feet. Step down rather than jumping back.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "breaststroke-swim", name: "Breaststroke",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Sweep both arms out and back together, then glide as you finish with a whip kick. Log each timed swim or set distance as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "broad-jump", name: "Broad Jump",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Swing your arms and jump forward as far as you can with both feet. Land softly and stick the landing before resetting.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "burpee", name: "Burpee",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Squat down, place your hands, and jump your feet back to a plank. Do a push-up, jump your feet back in, and stand with an overhead reach.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "butterfly-swim", name: "Butterfly Swim",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Pull both arms through the water together and recover them over the surface, timing a dolphin kick with each stroke. Log each timed swim or set distance as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cable-bar-face-pull", name: "Cable Bar Face Pull",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Hold a bar attachment set at head height. Pull it toward your face with your elbows high, then return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cable-bench-press", name: "Cable Bench Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lie on a bench between two low pulleys. Press the handles up over your chest, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cable-high-to-low-fly", name: "Cable High-to-Low Fly",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Set both pulleys high and step forward into a split stance. Sweep the handles down and together in front of your hips, then return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cable-hip-abduction", name: "Cable Hip Abduction",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Attach an ankle strap to a low pulley and stand side-on. Lift the outside leg out to the side without leaning, then return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cable-pallof-press", name: "Cable Pallof Press",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Stand side-on to a cable at chest height. Press the handle straight out without letting your torso turn, then return.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cable-pull-through", name: "Cable Pull-Through",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Face away from a low pulley holding a rope between your legs. Hinge back, then drive your hips forward to stand tall.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cable-rope-face-pull", name: "Cable Rope Face Pull",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Set a rope at upper-chest height. Pull the rope toward your face while spreading the ends apart, pause, and return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cable-rope-pullover", name: "Cable Rope Pullover",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Face a high pulley holding a rope with straight arms. Hinge slightly and pull the rope down to your thighs, then let it rise under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cable-side-bend", name: "Cable Side Bend",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Stand side-on to a low pulley holding the handle. Bend away from the cable, then return to upright. Switch sides after each set.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cable-single-arm-neutral-grip-row", name: "Single-Arm Neutral-Grip Cable Row",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Hold a single handle with your palm facing in. Row it to your side, then return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cable-single-arm-underhand-row", name: "Single-Arm Underhand Cable Row",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Grip a single handle with your palm up. Row it to your side with your elbow tucked, then return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cable-supinating-row", name: "Cable Supinating Row",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Row a single handle toward your side, turning your palm up as you finish. Return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "captains-chair-knee-raise", name: "Captain's Chair Knee Raise",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Support yourself on the forearm pads with your back against the backrest. Raise your knees toward your chest, then lower under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cat-camel", name: "Cat-Camel",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "On hands and knees, slowly round your back toward the ceiling, then let it sink into a gentle arch.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "chest-supported-dumbbell-press", name: "Chest-Supported Dumbbell Press",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Lie face down on an incline bench holding dumbbells under your shoulders. Press them forward until your arms are straight, then return.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "chest-supported-dumbbell-rear-delt-row", name: "Chest-Supported Dumbbell Rear-Delt Row",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie face down on an incline bench. Row the dumbbells with your elbows flared wide, squeeze your upper back, and lower under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "chest-supported-dumbbell-row", name: "Chest-Supported Dumbbell Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lie face down on an incline bench. Row the dumbbells toward your hips, pause, and lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "chest-supported-t-bar-row", name: "Chest-Supported T-Bar Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lie on the chest pad and grip the handles. Row by driving your elbows back, pause briefly, and lower without lifting your chest off the pad.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "chin-up", name: "Chin-Up",
+      repTarget: RepTarget(minimum: 5, maximum: 10, scope: .reps),
+      instructions: "Hang with your palms facing you. Pull your chin over the bar, then lower to a full hang under control. Log zero added weight for bodyweight reps.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "close-grip-incline-push-up", name: "Close-Grip Incline Push-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Place your hands just inside shoulder width on a bench. Lower your chest to the edge, then press away. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "close-grip-lat-pulldown", name: "Close-Grip Lat Pulldown",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Use a narrow grip and keep your torso steady. Pull the handle to your upper chest, then let it rise under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "close-grip-push-up", name: "Close-Grip Push-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Place your hands close together under your chest and keep your elbows tucked. Lower your chest to your hands, then press away. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cossack-squat", name: "Cossack Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Stand wide and shift into a deep squat on one leg while the other leg stays straight. Return to center and alternate. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cross-body-hammer-curl", name: "Cross-Body Hammer Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Hold the dumbbells with a neutral grip. Curl one across your body toward the opposite shoulder, lower, and alternate.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "crunch", name: "Crunch",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie on your back with your knees bent. Curl your shoulder blades off the floor, pause, then lower.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cuban-press", name: "Cuban Press",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Raise light dumbbells into an upright row, rotate your forearms up, then press overhead. Reverse the sequence to lower.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "cycling", name: "Cycling",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Ride at a steady cadence with relaxed shoulders. Use easy efforts for warm-ups and cool-downs and harder efforts for training. Log each timed ride as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dead-bug", name: "Dead Bug",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie on your back with your arms up and knees over your hips. Lower one arm and the opposite leg while your lower back stays down, then switch sides.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dead-hang", name: "Dead Hang",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Hang from a pull-up bar with straight arms and relaxed shoulders. Hold for 20 to 60 seconds. Log the hold as one rep.",
+      stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "decline-crunch", name: "Decline Crunch",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Secure your feet on a decline bench. Curl your upper back off the pad, pause, and lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "decline-machine-chest-press", name: "Decline Machine Chest Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Set the seat so the handles line up with your lower chest. Press forward and down, then return under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "decline-push-up", name: "Decline Push-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Rest your feet on a box with your hands on the floor. Lower your chest, then press away. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "decline-sit-up", name: "Decline Sit-Up",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Secure your feet on a decline bench. Curl your head and shoulders up toward your knees, then lower under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "deficit-dumbbell-romanian-deadlift", name: "Deficit Dumbbell Romanian Deadlift",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand on a low platform. Hinge to lower the dumbbells toward foot level, then stand tall.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "deficit-push-up", name: "Deficit Push-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Place your hands on low boxes or plates. Lower your chest below hand level, then press away. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "deficit-reverse-lunge", name: "Deficit Reverse Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Stand on a low platform. Step back off it into a deep lunge, then return to the platform. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "deficit-single-leg-kettlebell-romanian-deadlift", name: "Deficit Single-Leg Kettlebell Romanian Deadlift",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand on a low platform on one leg with two kettlebells. Hinge forward while the free leg reaches back, then stand.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "donkey-calf-raise", name: "Donkey Calf Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Bend forward with your hands on a support and the balls of your feet on a step. Raise your heels high, then lower into a stretch.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "double-kettlebell-clean-and-press", name: "Double Kettlebell Clean and Press",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Hike two kettlebells back between your legs, clean them to the rack position, then press both overhead. Lower to the rack before the next rep.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-alternating-forward-lunge", name: "Dumbbell Alternating Forward Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold dumbbells at your sides. Step forward into a lunge, push back to the start, and alternate legs.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-back-extension", name: "Dumbbell Back Extension",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Set up on a 45-degree bench holding dumbbells. Lower your torso with a neutral spine, then rise until your body is straight.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-bench-press", name: "Dumbbell Bench Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Keep your shoulder blades set and feet planted. Lower the dumbbells beside your chest through a comfortable range, then press them back over your shoulders.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-bent-over-row", name: "Dumbbell Bent-Over Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a dumbbell in each hand and hinge forward with a flat back. Row the dumbbells toward your hips, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-chest-fly", name: "Dumbbell Chest Fly",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie on a flat bench with the dumbbells over your chest. Open your arms in a wide arc with soft elbows, then bring them back together.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-close-grip-push-up", name: "Dumbbell Close-Grip Push-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Place both hands on one upright dumbbell under your chest. Lower your chest to your hands, then press away. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-concentration-curl", name: "Dumbbell Concentration Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Sit and brace your elbow against your inner thigh. Curl the dumbbell up, then lower it fully.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-cossack-squat", name: "Dumbbell Cossack Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand wide holding dumbbells between your legs. Shift into a deep squat on one leg, return, and alternate.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-cross-body-romanian-deadlift", name: "Dumbbell Cross-Body Romanian Deadlift",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold one dumbbell and hinge while lowering it toward the opposite foot. Stand tall and repeat. Switch sides after each set.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-curl", name: "Dumbbell Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Stand tall with your elbows by your sides. Curl the dumbbells without swinging, then lower them fully under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-deadlift", name: "Dumbbell Deadlift",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a dumbbell beside each leg. Hinge and bend your knees to lower the weights along your legs, then stand tall.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-decline-bench-press", name: "Dumbbell Decline Bench Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Secure your legs on a decline bench. Lower the dumbbells beside your lower chest, then press them up.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-decline-chest-fly", name: "Dumbbell Decline Chest Fly",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie on a decline bench with the dumbbells over your chest. Open your arms in a wide arc, then bring them together.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-decline-crunch", name: "Dumbbell Decline Crunch",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Secure your feet on a decline bench and hold a dumbbell behind your head. Curl your upper back up, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-decline-skull-crusher", name: "Dumbbell Decline Skull Crusher",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie on a decline bench with the dumbbells over your shoulders. Bend at the elbows to lower them beside your head, then extend.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-farmers-carry", name: "Dumbbell Farmer's Carry",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Hold a heavy dumbbell in each hand. Walk tall with short, steady steps for the planned distance or time. Log each trip as one rep.",
+      stoppingGuidance: "Set the weights down when your grip or posture starts to slip, before you lose control.",
+      warmupGuidance: "Start with one shorter trip at a lighter weight, then build to your working load.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-feet-elevated-glute-bridge", name: "Dumbbell Feet-Elevated Glute Bridge",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lie on your back with your heels on a raised surface and a dumbbell on your hips. Drive your hips up, pause, then lower.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-feet-elevated-hip-thrust", name: "Dumbbell Feet-Elevated Hip Thrust",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Rest your upper back on a bench, feet on a raised surface, and a dumbbell on your hips. Drive your hips up, then lower.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-figure-four-hip-thrust", name: "Dumbbell Figure-Four Hip Thrust",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Rest your upper back on a bench, heels elevated, and cross one ankle over the working knee. Drive your hips up, then lower.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-floor-press", name: "Dumbbell Floor Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lie on the floor with your knees bent. Lower the dumbbells until your upper arms touch the floor, pause briefly, then press back up.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-front-raise", name: "Dumbbell Front Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Stand tall and raise the dumbbells in front of you to about shoulder height, then lower under control without swinging.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-front-squat", name: "Dumbbell Front Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a dumbbell at each shoulder. Squat with your torso upright, then stand.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-goblet-bulgarian-split-squat", name: "Dumbbell Goblet Bulgarian Split Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Rest your rear foot on a bench and hold a dumbbell at your chest. Lower straight down, then drive up.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-goblet-curtsy-lunge", name: "Dumbbell Goblet Curtsy Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a dumbbell at your chest. Step one leg back and across behind the other, lower, and alternate sides.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-goblet-forward-lunge", name: "Dumbbell Goblet Forward Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a dumbbell at your chest. Step forward into a lunge, then push back to the start and alternate.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-goblet-reverse-lunge", name: "Dumbbell Goblet Reverse Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a dumbbell at your chest. Step back into a lunge, then drive through the front foot to stand.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-good-morning", name: "Dumbbell Good Morning",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Hold a dumbbell across your upper back. Hinge forward with a flat back and soft knees, then stand tall.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-halo", name: "Dumbbell Halo",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold one light dumbbell at your chest. Circle it around your head, keeping your ribs down, then reverse direction.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-hammer-preacher-curl", name: "Dumbbell Hammer Preacher Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Rest your upper arms on the preacher pad with a neutral grip. Curl the dumbbells up, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-high-step-up", name: "Dumbbell High Step-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold dumbbells and step onto a knee-height box. Drive the trailing knee up to hip height, then step down under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-incline-chest-fly", name: "Incline Dumbbell Chest Fly",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie on an incline bench with the dumbbells over your chest. Open your arms in a wide arc, then bring them back together.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-incline-front-raise", name: "Incline Dumbbell Front Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Sit back on an incline bench. Raise the dumbbells in front of you to shoulder height, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-incline-hammer-curl", name: "Incline Dumbbell Hammer Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Sit back on an incline bench with a neutral grip. Curl the dumbbells up, then lower without fully locking your elbows.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-incline-row", name: "Incline Dumbbell Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lie face down on an incline bench with the dumbbells hanging. Row them toward your hips, then lower to full arm extension.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-jefferson-curl", name: "Dumbbell Jefferson Curl",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand on a box holding light dumbbells. Roll your spine down slowly, one segment at a time, then roll back up. Use a light load.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-lateral-lunge", name: "Dumbbell Lateral Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold dumbbells at your sides. Step wide and sit back over one leg while the other stays straight, then push back.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-low-step-up", name: "Dumbbell Low Step-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold dumbbells at your sides. Step onto a low box and drive through the top foot to stand, then step down under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-lying-leg-curl", name: "Dumbbell Lying Leg Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie face down with a dumbbell held securely between your feet. Curl your heels toward your glutes, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-neutral-grip-high-incline-press", name: "Neutral-Grip High-Incline Dumbbell Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Set a steep incline and hold the dumbbells with your palms facing in. Press them overhead, then lower beside your upper chest.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-overhead-squat", name: "Dumbbell Overhead Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lock the dumbbells overhead. Squat while keeping your arms straight and stacked, then stand. Use a light load.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-preacher-curl", name: "Dumbbell Preacher Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Rest your upper arms on the preacher pad. Curl the dumbbells up, then lower them until your arms are nearly straight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-pullover", name: "Dumbbell Pullover",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie on a bench holding one dumbbell over your chest. Lower it behind your head with slightly bent arms, then pull it back over.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-push-press", name: "Dumbbell Push Press",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Hold the dumbbells at your shoulders. Dip your knees slightly, drive up, and press overhead. Lower to your shoulders.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-reverse-lunge", name: "Dumbbell Reverse Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold dumbbells at your sides. Step back into a lunge, then drive through the front foot to stand.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-russian-twist", name: "Dumbbell Russian Twist",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Sit leaning back slightly holding a dumbbell. Rotate it from side to side under control. Count each side as one rep.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-seated-calf-raise", name: "Dumbbell Seated Calf Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Sit with the balls of your feet on a plate and a dumbbell on your knees. Raise your heels as high as you can, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-seated-full-lateral-raise", name: "Seated Dumbbell Full Lateral Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Sit on a bench and raise the dumbbells out to your sides and overhead with soft elbows. Lower under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-seated-rear-delt-fly", name: "Seated Dumbbell Rear-Delt Fly",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Sit on the end of a bench and lean forward. Raise the dumbbells out to the sides with soft elbows, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-seated-shrug", name: "Seated Dumbbell Shrug",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Sit tall holding dumbbells at your sides. Shrug your shoulders straight up, pause, then lower.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-side-bend", name: "Dumbbell Side Bend",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Hold dumbbells at your sides. Bend directly sideways, return to upright, and alternate sides.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-side-plank", name: "Dumbbell Side Plank",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Hold a straight-arm side plank with a dumbbell in your top hand. Hold for 20 to 45 seconds per side. Log each side as one rep.",
+      stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-single-arm-bench-press", name: "Single-Arm Dumbbell Bench Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold one dumbbell and keep your torso square on the bench. Lower beside your chest, then press up without twisting.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-single-arm-clean-and-press", name: "Single-Arm Dumbbell Clean and Press",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Start with a dumbbell between your feet. Drive your hips to bring it to your shoulder, then press overhead and lower under control.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-single-arm-curl", name: "Single-Arm Dumbbell Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Hold one dumbbell with your elbow at your side. Curl it up without swinging, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-single-arm-hammer-curl", name: "Single-Arm Dumbbell Hammer Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Hold one dumbbell with a neutral grip and your elbow at your side. Curl it up without swinging, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-single-arm-upright-row", name: "Single-Arm Dumbbell Upright Row",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Hold one dumbbell in front of your thigh. Lead with your elbow to raise it to chest height, then lower.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-single-leg-calf-raise", name: "Dumbbell Single-Leg Calf Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Hold a dumbbell on the working side and stand on one foot, using a support for balance. Rise onto the ball of your foot, pause, and lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-single-leg-hip-thrust", name: "Dumbbell Single-Leg Hip Thrust",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Rest your upper back on a bench with a dumbbell on your hips and one foot lifted. Drive up through the planted leg.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-sit-up", name: "Dumbbell Sit-Up",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie on your back holding a dumbbell above your chest. Sit up while keeping the weight over you, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-skull-crusher", name: "Dumbbell Skull Crusher",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie on a bench with the dumbbells over your shoulders. Bend only at the elbows to lower the weights beside your head, then extend back up.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-speed-romanian-deadlift", name: "Dumbbell Speed Romanian Deadlift",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Hinge with soft knees until you feel a hamstring stretch, then snap your hips forward quickly to stand. Keep the lowering controlled.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-split-squat", name: "Dumbbell Split Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a dumbbell at your chest in a split stance. Lower your back knee toward the floor, then press through the front foot to rise.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-squat", name: "Dumbbell Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a dumbbell at each side. Squat to a comfortable depth, then stand.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-stiff-leg-deadlift", name: "Dumbbell Stiff-Leg Deadlift",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold dumbbells with nearly straight knees. Hinge to lower them along your legs, then stand tall.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-suitcase-carry", name: "Dumbbell Suitcase Carry",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Hold one heavy dumbbell at your side. Walk tall without leaning toward the weight. Switch hands each trip and log each trip as one rep.",
+      stoppingGuidance: "Set the weights down when your grip or posture starts to slip, before you lose control.",
+      warmupGuidance: "Start with one shorter trip at a lighter weight, then build to your working load.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-sumo-squat", name: "Dumbbell Sumo Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand wide holding one dumbbell between your legs. Squat down with your knees tracking out, then stand.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-superman", name: "Dumbbell Superman",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie face down holding light dumbbells overhead. Lift your chest, arms, and legs, pause, then lower.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-tempo-front-squat", name: "Dumbbell Tempo Front Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a dumbbell at each shoulder. Lower for three to four seconds, then stand at a normal speed.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-thruster", name: "Dumbbell Thruster",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Hold the dumbbells at your shoulders and squat. Drive up and press the weights overhead in one motion, then lower to your shoulders.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-tibialis-raise", name: "Dumbbell Tibialis Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Sit with a dumbbell held between your feet. Lift your toes toward your shins, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-triceps-kickback", name: "Dumbbell Triceps Kickback",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Hinge forward with your upper arms by your sides. Extend your elbows until your arms are straight, then return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-turkish-get-up", name: "Dumbbell Turkish Get-Up",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Lie down holding a dumbbell overhead with a straight arm. Move step by step to standing while keeping it stacked, then reverse. Count each side as one rep.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-upright-row", name: "Dumbbell Upright Row",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Hold the dumbbells in front of your thighs. Lead with your elbows to raise them to about chest height, then lower under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-walking-lunge", name: "Dumbbell Walking Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold dumbbells at your sides. Step forward into a lunge and bring the back foot through into the next step.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-windmill", name: "Dumbbell Windmill",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a dumbbell overhead. Push your hips out and reach the free hand down your leg while keeping the weight stacked, then stand.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "dumbbell-wrist-extension", name: "Dumbbell Wrist Extension",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Rest your forearms on your thighs or a bench with your palms down. Lift the backs of your hands toward you, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "eccentric-calf-lower", name: "Eccentric Calf Lower",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Rise onto both toes on a step, then shift to one foot and lower that heel slowly. Rise again on both feet.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "fire-hydrant", name: "Fire Hydrant",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "On hands and knees, lift one bent knee out to the side without rotating your hips, then lower.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "forearm-plank", name: "Forearm Plank",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Rest on your forearms and toes with your body in a straight line. Brace your abs and glutes and hold for 20 to 60 seconds. Log the completed hold as one rep.",
+      stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "forearm-pronation-supination", name: "Forearm Pronation and Supination",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Hold a light dumbbell at one end with your elbow fixed. Rotate your forearm slowly from palm up to palm down.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "forearm-side-plank", name: "Forearm Side Plank",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Lie on your side with your elbow under your shoulder. Lift your hips so your body forms a straight line and hold for 20 to 45 seconds per side. Log each side as one rep.",
+      stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "forward-lunge", name: "Forward Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Step forward and lower until both knees are bent, keeping your torso upright. Push through the front foot to return and alternate legs. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "freestyle-swim", name: "Freestyle Swim",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Swim face down with alternating arm strokes, a steady flutter kick, and rhythmic breathing to the side. Log each timed swim or set distance as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "frog-pump", name: "Frog Pump",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie on your back with the soles of your feet together and knees out. Drive your hips up by squeezing your glutes, then lower under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "frog-rock-back", name: "Frog Rock-Back",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Kneel with your knees wide and hands on the floor. Rock your hips back toward your heels, then forward.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "front-foot-elevated-split-squat", name: "Front-Foot-Elevated Split Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold dumbbells with your front foot on a low riser. Lower your back knee toward the floor, then drive up through the front foot.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "front-raise-to-pullover", name: "Front Raise to Pullover",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie on your back holding dumbbells at your thighs. Raise them in a long arc over your chest and overhead, then return.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "glute-bridge", name: "Glute Bridge",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie on your back with your knees bent. Drive your hips up until they line up with your knees and shoulders, pause, then lower.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "goblet-squat-prying-hold", name: "Goblet Squat Prying Hold",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a weight at your chest in a deep squat. Use your elbows to press your knees out and shift your hips side to side.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "good-morning", name: "Bodyweight Good Morning",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Place your hands behind your head. Push your hips back with soft knees and a flat back until you feel your hamstrings, then stand. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "half-kneeling-cable-face-pull", name: "Half-Kneeling Cable Face Pull",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Kneel on one knee facing a rope set at head height. Pull the rope toward your face while spreading the ends, then return.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "half-kneeling-hip-flexor-rock", name: "Half-Kneeling Hip Flexor Rock",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Kneel on one knee with the other foot forward. Squeeze the rear glute and rock your hips forward and back. Switch sides after each set.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "heel-and-toe-walk", name: "Heel and Toe Walk",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Walk on the balls of your feet for a set distance, then walk on your heels with your toes lifted.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "heel-elevated-dumbbell-front-squat", name: "Heel-Elevated Dumbbell Front Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold dumbbells at your shoulders with your heels on a plate. Squat deeply with your torso upright, then stand.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "high-plank", name: "High Plank",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Hold a push-up position on straight arms with your body in a straight line from head to heels. Brace your abs and glutes and hold for 20 to 60 seconds. Log the hold as one rep.",
+      stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "hiking", name: "Hiking",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Walk at a steady pace over trails or inclines, using poles if helpful. Log each timed hike as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "hip-circles", name: "Hip Circles",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand with your hands on your hips. Draw slow, large circles with your pelvis in each direction. Count each circle as one rep.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "hip-hinge-bodyweight-deadlift", name: "Bodyweight Deadlift",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand tall with your arms in front of you. Push your hips back and bend your knees slightly while keeping a flat back, then stand.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "hip-hinge-drill", name: "Hip Hinge Drill",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Place your hands on your hips. Push your hips back with a long spine and soft knees, then stand tall.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "hip-switch-90-90", name: "90/90 Hip Switch",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit with both knees bent at 90 degrees. Rotate your knees from one side to the other while staying tall. Count each switch as one rep.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "horizontal-leg-press", name: "Horizontal Leg Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit with your back against the pad and feet on the platform. Lower under control through a comfortable range, then press without locking your knees hard.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "incline-bench-single-arm-preacher-curl", name: "Single-Arm Incline Bench Preacher Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Stand behind an incline bench and drape your upper arm over the backrest. Curl the dumbbell up, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "incline-dumbbell-fly-with-twist", name: "Incline Dumbbell Fly With Twist",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie on an incline bench. Lower the dumbbells in a wide arc while turning your palms, then reverse to bring them together.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "incline-push-up", name: "Incline Push-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Place your hands on a box or bench and keep your body straight. Lower your chest to the edge, then press away. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "inverted-row", name: "Inverted Row",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Hang under a fixed bar with your body straight. Pull your chest to the bar, then lower until your arms are straight. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "jump-rope", name: "Jump Rope",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Keep your elbows close and turn the rope with your wrists. Jump just high enough to clear the rope, landing softly on the balls of your feet. Log each timed round as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "jump-squat", name: "Jump Squat",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Squat to a comfortable depth, then jump straight up. Land softly with bent knees and reset briefly before the next rep.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "jumping-jack", name: "Jumping Jack",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Jump your feet out while sweeping your arms overhead, then jump back to the start. Keep a steady rhythm for the planned time. Log each round as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-bench-press", name: "Kettlebell Bench Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lie on a flat bench with two kettlebells. Lower them beside your chest, then press up.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-bench-supported-row", name: "Kettlebell Bench-Supported Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Brace one hand on a bench and hold a kettlebell in the other. Row it to your hip, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-bent-over-row", name: "Kettlebell Bent-Over Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a kettlebell in each hand and hinge forward. Row both bells toward your hips, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-calf-raise", name: "Kettlebell Calf Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Hold a kettlebell in each hand. Rise as high as you can onto the balls of your feet, pause, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-curl", name: "Kettlebell Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Hold a kettlebell in each hand. Curl them up with your elbows at your sides, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-curtsy-lunge", name: "Kettlebell Curtsy Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a kettlebell and step one leg back and across behind the other. Lower, then return and alternate sides.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-farmers-carry", name: "Kettlebell Farmer's Carry",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Hold a heavy kettlebell in each hand. Walk tall with short, steady steps for the planned distance or time. Log each trip as one rep.",
+      stoppingGuidance: "Set the weights down when your grip or posture starts to slip, before you lose control.",
+      warmupGuidance: "Start with one shorter trip at a lighter weight, then build to your working load.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-front-raise", name: "Kettlebell Front Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Hold a kettlebell with both hands in front of your thighs. Raise it to shoulder height, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-goblet-curl", name: "Kettlebell Goblet Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Hold one kettlebell by the horns with both hands. Curl it toward your chest with your elbows by your sides, then lower under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-goblet-squat", name: "Kettlebell Goblet Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a kettlebell by the horns at your chest. Squat between your hips, then stand.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-gorilla-row", name: "Kettlebell Gorilla Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand wide with two kettlebells between your feet and hinge forward. Row one bell to your hip while pushing into the other, then alternate.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-halo", name: "Kettlebell Halo",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a light kettlebell by the horns at your chest. Circle it around your head, keeping your ribs down, then reverse direction.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-hip-thrust", name: "Kettlebell Hip Thrust",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Rest your upper back on a bench with a kettlebell on your hips. Drive your hips up until level, pause, then lower.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-incline-bench-press", name: "Kettlebell Incline Bench Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lie on an incline bench with two kettlebells. Lower them beside your upper chest, then press up.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-jefferson-curl", name: "Kettlebell Jefferson Curl",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand on a box holding a light kettlebell. Roll your spine down slowly, one segment at a time, then roll back up.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-push-press", name: "Kettlebell Push Press",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Rack two kettlebells at your shoulders. Dip your knees slightly, drive up, and press the bells overhead. Lower to the rack.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-renegade-row", name: "Kettlebell Renegade Row",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Hold a high plank on two kettlebells. Row one to your hip without rotating, set it down, and alternate.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-romanian-deadlift", name: "Kettlebell Romanian Deadlift",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a kettlebell in front of your thighs. Push your hips back with soft knees until you feel a hamstring stretch, then stand tall.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-seated-overhead-press", name: "Seated Kettlebell Overhead Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit tall with two kettlebells in the rack position. Press them overhead, then lower to your shoulders under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-shrug", name: "Kettlebell Shrug",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Hold a kettlebell in each hand. Shrug your shoulders straight up, pause, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-single-arm-row", name: "Standing Single-Arm Kettlebell Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hinge forward in a staggered stance holding one kettlebell. Row it to your hip, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-suitcase-carry", name: "Kettlebell Suitcase Carry",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Hold one heavy kettlebell at your side. Walk tall without leaning toward it. Switch hands each trip and log each trip as one rep.",
+      stoppingGuidance: "Set the weights down when your grip or posture starts to slip, before you lose control.",
+      warmupGuidance: "Start with one shorter trip at a lighter weight, then build to your working load.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-sumo-deadlift", name: "Kettlebell Sumo Deadlift",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand wide with a kettlebell between your feet. Sit your hips down, grip the handle, and stand tall, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-swing", name: "Kettlebell Swing",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Hike the kettlebell back between your legs, then snap your hips forward to swing it to chest height. Let it fall back into the next rep.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-thruster", name: "Kettlebell Thruster",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Rack two kettlebells and squat. Drive up and press them overhead in one motion, then return to the rack.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-turkish-get-up", name: "Kettlebell Turkish Get-Up",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Lie down holding a kettlebell overhead with a straight arm. Move step by step to standing while keeping the bell stacked, then reverse to the floor. Count each side as one rep.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-walking-lunge", name: "Kettlebell Walking Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a kettlebell in each hand. Step forward into a lunge and bring the back foot through into the next step.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kettlebell-windmill", name: "Kettlebell Windmill",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Press a kettlebell overhead and keep your eyes on it. Push your hips out and reach the free hand down your leg, then stand.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "kickstand-dumbbell-romanian-deadlift", name: "Kickstand Dumbbell Romanian Deadlift",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stagger your stance with the rear toes down for balance. Hinge over the front leg with dumbbells, then stand.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "knee-push-up", name: "Knee Push-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Support yourself on your hands and knees with a straight line from head to knees. Lower your chest toward the floor, then press away. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "landmine-press", name: "Landmine Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold the end of a landmine bar at your chest. Press it up and forward until your arms are straight, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "landmine-t-bar-row", name: "Landmine T-Bar Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Straddle the bar with a handle under the plates. Hinge forward and row toward your chest, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "lat-pulldown", name: "Lat Pulldown",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Grip the bar slightly wider than your shoulders and keep your torso steady. Pull the bar to just below your chin, then let it rise under control until your arms are straight.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "lateral-lunge", name: "Lateral Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Step wide to one side and sit your hips back over that foot while the other leg stays straight. Push back to the start and alternate sides. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "lateral-raise-to-front-raise", name: "Lateral Raise to Front Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Raise the dumbbells out to your sides to shoulder height, sweep them forward, then lower under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "leaning-single-arm-lateral-raise", name: "Leaning Single-Arm Lateral Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Hold a post and lean away from it. Raise the dumbbell out to the side to shoulder height, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "leg-swing", name: "Leg Swing",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a wall for balance. Swing one leg forward and back through a comfortable range, then switch legs.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "lunge-sprint", name: "Lunge Sprint",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "From a split-stance lunge, drive up onto the front leg as the rear knee drives forward with an opposite arm swing. Return to the same lunge.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "lying-single-arm-lateral-raise", name: "Side-Lying Single-Arm Lateral Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Lie on your side holding a dumbbell at your thigh. Raise it toward the ceiling, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "lying-single-arm-rear-lateral-raise", name: "Lying Single-Arm Rear Lateral Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Lie face down on an incline bench with one dumbbell hanging. Raise it out to the side, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "machine-assisted-pull-up", name: "Machine-Assisted Pull-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Choose assistance that lets you reach the target reps. Pull your chin over the bar, then lower to straight arms under control. Log the assistance weight in your notes.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "machine-crunch", name: "Machine Crunch",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Set the pads and seat so you curl from your trunk. Crunch down, pause, and return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "machine-dip", name: "Machine Dip",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit with the handles beside your hips. Press down until your arms are nearly straight, then let the handles rise under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "machine-goblet-sissy-squat", name: "Machine Goblet Sissy Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lock your ankles in the sissy squat station and hold a dumbbell at your chest. Lower by bending your knees forward, then rise.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "machine-hip-abduction", name: "Machine Hip Abduction",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Sit with the pads outside your knees. Press your legs out as far as is comfortable, pause, then return without letting the weights touch.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "machine-hip-thrust", name: "Machine Hip Thrust",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Set the pad across your hips and your feet flat. Drive your hips up until they are in line with your knees and shoulders, pause, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "machine-lat-pullover", name: "Machine Lat Pullover",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Set the seat so your shoulders line up with the machine pivot. Pull your arms down in an arc to your sides, then let them rise overhead under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "machine-neutral-grip-row", name: "Machine Neutral-Grip Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Set the seat so your chest stays on the pad. Row the neutral handles by driving your elbows back, pause, and return under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "machine-underhand-row", name: "Machine Underhand Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Grip the handles with your palms up and keep your chest on the pad. Row by driving your elbows back, then return under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "man-maker", name: "Man Maker",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "With hands on two dumbbells, do a push-up and a row on each side. Jump your feet in, clean the weights, and press them overhead.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "medicine-ball-overhead-throw", name: "Medicine Ball Overhead Throw",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Stand in a staggered stance holding a medicine ball overhead. Throw it hard into a wall, catch the rebound, and reset.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "mountain-climber", name: "Mountain Climber",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Hold a high plank and drive your knees toward your chest one at a time, keeping your hips level. Count each leg as one rep.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "muscle-up", name: "Muscle-Up",
+      repTarget: RepTarget(minimum: 5, maximum: 10, scope: .reps),
+      instructions: "From a hang, pull explosively high, turn your wrists over the bar, and press to a straight-arm support. Lower under control. Log zero added weight.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "neutral-grip-dumbbell-bench-press", name: "Neutral-Grip Dumbbell Bench Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lie on a flat bench with your palms facing each other. Lower the dumbbells beside your chest with your elbows tucked, then press up.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "neutral-grip-dumbbell-bent-over-row", name: "Neutral-Grip Dumbbell Bent-Over Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hinge forward holding dumbbells with your palms facing in. Row them toward your hips, then lower.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "neutral-grip-pull-up", name: "Neutral-Grip Pull-Up",
+      repTarget: RepTarget(minimum: 5, maximum: 10, scope: .reps),
+      instructions: "Grip parallel handles with your palms facing each other. Pull your chin over the handles, then lower fully. Log zero added weight for bodyweight reps.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "neutral-grip-single-arm-overhead-press", name: "Single-Arm Neutral-Grip Dumbbell Overhead Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand holding one dumbbell with your palm facing in. Press it overhead without leaning, then lower.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "nordic-hamstring-curl", name: "Nordic Hamstring Curl",
+      repTarget: RepTarget(minimum: 5, maximum: 10, scope: .reps),
+      instructions: "Kneel with your ankles anchored. Keep your hips straight and lower your body toward the floor as slowly as you can, catch yourself with your hands, then return.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "open-book-rotation", name: "Open Book Rotation",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lie on your side with your knees stacked and bent. Rotate your top arm open toward the floor behind you, then return. Switch sides after each set.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "pause-squat", name: "Pause Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Squat to a comfortable depth, hold still for two seconds, then stand. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "pendulum-squat", name: "Pendulum Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Set your back against the pad and feet on the platform. Lower through a deep, comfortable range, then drive up.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "pike-push-up", name: "Pike Push-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Form an inverted V with your hips high. Lower your head toward the floor between your hands, then press back up. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "pistol-squat", name: "Pistol Squat",
+      repTarget: RepTarget(minimum: 5, maximum: 10, scope: .reps),
+      instructions: "Stand on one leg with the other held straight in front. Squat to full depth on the standing leg, then stand. Log zero added weight.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "plate-forward-lunge", name: "Plate Forward Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold a plate at your chest. Step forward and lower until both knees are bent, then push back to the start and alternate.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "plate-loaded-high-row", name: "Plate-Loaded High Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit with your thighs under the pad. Pull the handles down and back toward your sides, then let them rise under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "plate-loaded-iso-lateral-row", name: "Plate-Loaded Iso-Lateral Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Brace your chest on the pad. Row one or both handles by driving your elbows back, then return under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "plate-loaded-shoulder-press", name: "Plate-Loaded Shoulder Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Set the seat so the handles start at shoulder height. Press to near lockout, then lower under control without letting the plates touch down between reps.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "plate-loaded-t-bar-row", name: "Plate-Loaded T-Bar Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hinge forward on the platform with a flat back. Row the handles toward your lower chest, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "plate-loaded-wide-pulldown", name: "Plate-Loaded Wide Pulldown",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit with your thighs under the pad. Pull the handles down to your upper chest, then let them rise under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "plate-neck-flexion", name: "Plate Neck Flexion",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie face up on a bench with your head off the end and a plate on your forehead. Curl your chin toward your chest, then lower slowly. Use light weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "plyometric-decline-push-up", name: "Plyometric Decline Push-Up",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "With your feet on a box, push explosively so your hands leave the floor and land on low platforms. Absorb the landing, then repeat.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "plyometric-kettlebell-push-up", name: "Plyometric Kettlebell Push-Up",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Set one hand on a kettlebell. Push explosively to switch hands over the bell and land in the next push-up.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "pogo-hop", name: "Pogo Hop",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Hop quickly in place on stiff ankles with minimal knee bend. Stay light and springy. Log each set of hops as one rep.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "prone-lateral-raise", name: "Prone Lateral Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Lie face down on an incline bench. Raise the dumbbells out to the sides, pause, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "prone-neck-extension", name: "Prone Neck Extension",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie face down propped on your forearms. Lift your head by extending your neck, then lower slowly. Move gently through a comfortable range.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "prone-press-up-ab-stretch", name: "Prone Press-Up Ab Stretch",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Lie face down with your hands under your shoulders. Press your chest up while your hips stay down and hold for 20 to 40 seconds. Log the hold as one rep.",
+      stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "prone-y-t-raise", name: "Prone Y-T Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Lie face down. Lift your arms into a Y, lower, then lift them into a T and lower. Count each Y-T pair as one rep.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "pull-up", name: "Pull-Up",
+      repTarget: RepTarget(minimum: 5, maximum: 10, scope: .reps),
+      instructions: "Hang with an overhand grip about shoulder width. Pull your chest toward the bar until your chin clears it, then lower to a full hang under control. Log zero added weight for bodyweight reps.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "push-up", name: "Push-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Keep a straight line from head to heels. Lower your chest toward the floor with your elbows at about 45 degrees, then press away. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "quadruped-thoracic-rotation", name: "Quadruped Thoracic Rotation",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "On hands and knees, place one hand behind your head. Rotate that elbow up toward the ceiling, then down toward the opposite arm.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "reverse-crunch", name: "Reverse Crunch",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie on your back with your knees bent. Curl your hips off the floor, bringing your knees toward your chest, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "reverse-grip-incline-push-up", name: "Reverse-Grip Incline Push-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Grip a fixed bar underhand. Lower your chest toward it, then press away. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "reverse-grip-triceps-pushdown", name: "Reverse-Grip Triceps Pushdown",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Grip the bar with your palms up and your elbows at your sides. Extend your elbows fully, then return slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "reverse-hyperextension", name: "Reverse Hyperextension",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Lie face down on a bench with your hips at the edge. Lift your legs behind you until level, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "reverse-lunge", name: "Reverse Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Step back and lower until your rear knee nearly touches the floor. Drive through the front foot to stand and alternate legs. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "rkc-plank", name: "RKC Plank",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Hold a forearm plank while squeezing your glutes, quads, and fists as hard as you can. Hold for 10 to 20 seconds. Log the hold as one rep.",
+      stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "romanian-deadlift-hamstring-sweep", name: "Hamstring Sweep",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Step one heel forward and hinge over it while sweeping your hands toward the floor. Stand and switch legs.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "running", name: "Running",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Run with a relaxed, steady stride and natural arm swing. Use easy pace for cooldowns and long runs. Log each timed run as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "running-intervals", name: "Running Intervals",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Alternate fast running efforts with easy recovery jogs or walks. Keep each hard effort controlled enough to repeat. Log each hard interval as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "scapular-pull-up", name: "Scapular Pull-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Hang with straight arms. Pull your shoulder blades down and back to lift slightly, then lower. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-adductor-stretch", name: "Seated Adductor Stretch",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Sit with your legs in a wide straddle. Hinge forward with a long spine until you feel your inner thighs and hold for 20 to 40 seconds. Log the hold as one rep.",
+      stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-ankle-circle", name: "Seated Ankle Circle",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit with one foot lifted. Trace slow circles with your ankle in each direction while your shin stays still.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-cable-rope-face-pull", name: "Seated Cable Rope Face Pull",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Sit facing a rope at head height. Pull it toward your face while spreading the ends apart, then return under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-cable-row", name: "Seated Cable Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit tall with a slight bend in your knees. Row the handle to your lower ribs by driving your elbows back, then let your arms extend without rounding forward.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-chin-tuck", name: "Seated Chin Tuck",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit tall and glide your head straight back to make a double chin, hold briefly, then relax.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-dumbbell-curl", name: "Seated Dumbbell Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Sit with your back supported. Curl the dumbbells without swinging, then lower them fully under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-dumbbell-lateral-raise", name: "Seated Dumbbell Lateral Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Sit with your back supported. Raise the dumbbells out to shoulder height, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-dumbbell-overhead-triceps-extension", name: "Seated Dumbbell Overhead Triceps Extension",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Sit tall holding one dumbbell overhead with both hands. Lower it behind your head by bending your elbows, then extend.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-dumbbell-shoulder-press", name: "Seated Dumbbell Shoulder Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit with your back against the pad. Press the dumbbells from shoulder height to overhead, then lower them under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-lateral-neck-stretch", name: "Seated Lateral Neck Stretch",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Sit tall and draw one ear toward the same shoulder. Hold for 20 to 30 seconds per side. Log each side as one rep.",
+      stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-pelvic-tilt", name: "Seated Pelvic Tilt",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit tall on a chair. Rock your pelvis forward to arch your lower back, then back to tuck it. Move slowly and smoothly.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-scapular-retraction", name: "Seated Scapular Retraction",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit tall and squeeze your shoulder blades together without shrugging. Hold briefly, then relax.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-single-arm-dumbbell-overhead-extension", name: "Seated Single-Arm Dumbbell Overhead Extension",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Sit holding one dumbbell overhead. Lower it behind your head by bending your elbow, then extend back up.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-thoracic-extension", name: "Seated Thoracic Extension",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit with your upper back against a chair backrest and hands behind your head. Extend back over the chair, then return.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-wrist-extensor-stretch", name: "Seated Wrist Extensor Stretch",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Extend one arm with your palm down and gently bend your wrist with the other hand. Hold for 20 to 30 seconds per side. Log each side as one rep.",
+      stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "seated-wrist-flexor-stretch", name: "Seated Wrist Flexor Stretch",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Extend one arm with your palm up and gently pull your fingers back. Hold for 20 to 30 seconds per side. Log each side as one rep.",
+      stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "shadow-boxing", name: "Shadow Boxing",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Stay light on your feet and throw relaxed combinations at the air, rotating through your hips and returning your hands to guard. Log each timed round as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "side-plank-lateral-raise", name: "Side Plank Lateral Raise",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Hold a forearm side plank. Raise a dumbbell from your hip to straight over your shoulder, then lower. Switch sides after each set.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-arm-dumbbell-overhead-press", name: "Single-Arm Dumbbell Overhead Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand holding one dumbbell at your shoulder. Press it overhead without leaning, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-arm-incline-lateral-raise", name: "Single-Arm Incline Lateral Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Lie on your side on an incline bench. Raise a dumbbell from your hip to above head level, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-arm-kettlebell-military-press", name: "Single-Arm Kettlebell Military Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Rack one kettlebell at your shoulder. Press it overhead to lockout beside your head, then lower to the rack.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-arm-lat-pulldown", name: "Single-Arm Lat Pulldown",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Grip a single handle overhead. Pull your elbow down toward your side, then let your arm rise fully while keeping your torso still.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-arm-overhead-cable-extension", name: "Single-Arm Overhead Cable Extension",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Face away from a pulley holding the handle overhead. Extend your elbow fully, then let it bend under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-leg-back-extension", name: "Single-Leg Back Extension",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Set up on a 45-degree bench with one ankle under the roller. Lower your torso with a neutral spine, then rise by driving through the working hip.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-leg-balance", name: "Single-Leg Balance",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Stand on one leg with the other knee lifted. Hold steady for 20 to 45 seconds per side. Log each side as one rep.",
+      stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-leg-balance-reach", name: "Single-Leg Balance Reach",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand on one leg and reach the free foot forward, out, and back while keeping your hips level.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-leg-bound", name: "Single-Leg Bound",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Bound forward repeatedly off the same foot with a clear flight phase. Land with control before the next bound.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-leg-dumbbell-romanian-deadlift", name: "Single-Leg Dumbbell Romanian Deadlift",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand on one leg with dumbbells. Hinge forward as the free leg reaches back, then stand tall.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-leg-glute-bridge", name: "Single-Leg Glute Bridge",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie on your back with one foot planted and the other leg raised. Drive your hips up, pause, then lower.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-leg-hip-thrust", name: "Single-Leg Hip Thrust",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Rest your upper back on a bench and lift one foot. Drive through the planted foot to raise your hips, then lower under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-leg-hop", name: "Single-Leg Hop",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Hop forward on one foot with a running arm action, landing softly on the same foot.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-leg-press", name: "Single-Leg Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Place one foot in the middle of the platform. Lower under control through a comfortable range, then press without locking your knee.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-leg-romanian-deadlift", name: "Single-Leg Romanian Deadlift",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Stand on one leg and hinge forward while the free leg reaches behind you. Keep your hips square, then stand back up. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-leg-standing-calf-raise", name: "Single-Leg Standing Calf Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Stand on one foot, holding a support if needed. Rise as high as you can onto the ball of your foot, pause, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "single-leg-step-down", name: "Single-Leg Step-Down",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Stand on a low box on one leg. Slowly lower the other heel to tap the floor, then stand back up. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "sit-up", name: "Sit-Up",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie on your back with your knees bent. Sit all the way up, then lower under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "skater-bound", name: "Skater Bound",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Push off one foot to leap sideways and land softly on the other. Pause briefly and bound back.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "smith-machine-bench-press", name: "Smith-Machine Bench Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Set the bench so the bar touches your mid-chest. Lower under control, then press back up without bouncing.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "smith-machine-decline-bench-press", name: "Smith-Machine Decline Bench Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Set a decline bench in the Smith machine. Lower the bar to your lower chest, then press up.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "smith-machine-front-squat", name: "Smith-Machine Front Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Rest the bar across your front shoulders. Squat with your torso upright, then stand without bouncing.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "smith-machine-seated-overhead-press", name: "Smith-Machine Seated Overhead Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit upright on a bench in the Smith machine. Press the bar from chin height to lockout, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "snap-down-landing", name: "Snap-Down Landing",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Rise onto your toes with your arms overhead, then snap your arms down and drop into a quarter squat. Hold the landing briefly.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "spider-curl", name: "Spider Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie face down on an incline bench with your arms hanging. Curl the dumbbells up, then lower until your arms are straight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "spiderman-stretch", name: "Spiderman Stretch",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "From a push-up position, step one foot outside the same-side hand and lower the back knee. Return and switch sides.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "split-squat-isometric-hold", name: "Split Squat Isometric Hold",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Lower into a split squat with your rear knee just off the floor. Hold for 20 to 45 seconds per side. Log each side as one rep.",
+      stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "squat-thrust", name: "Squat Thrust",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Squat down, place your hands, jump to a high plank, jump back in, and stand. Keep a steady pace. Log each timed round as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "squat-to-stand", name: "Squat to Stand",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Fold forward and hold your toes. Drop your hips into a deep squat, then lift them back up while keeping your grip.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "stability-ball-back-stretch", name: "Stability Ball Back Stretch",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Lie back over a stability ball with your feet planted. Let your arms reach overhead and relax into the stretch for 20 to 40 seconds. Log the hold as one rep.",
+      stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "stability-ball-leg-curl", name: "Stability Ball Leg Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie with your heels on a stability ball and hips lifted. Curl the ball toward your hips, then roll it back out.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "standing-alternating-dumbbell-press", name: "Standing Alternating Dumbbell Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Hold the dumbbells at your shoulders. Press one overhead while the other stays racked, then alternate.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "standing-cable-chest-press", name: "Standing Cable Chest Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand between two pulleys in a split stance. Press the handles forward until your arms are straight, then return under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "standing-cable-hip-abduction", name: "Standing Cable Hip Abduction",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Stand side-on to a low pulley with the strap on your outside ankle. Lift the leg out to the side without leaning, then return slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "standing-cable-overhead-press", name: "Standing Cable Overhead Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand between two low pulleys with the handles at your shoulders. Press overhead, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "standing-cable-row", name: "Standing Cable Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand facing a pulley with a neutral-grip handle. Row it toward your torso, pause, and return under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "standing-hip-abduction", name: "Standing Hip Abduction",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Stand tall and lift one straight leg out to the side without leaning, then lower under control. Use a support for balance if needed.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "standing-neutral-grip-dumbbell-press", name: "Standing Neutral-Grip Dumbbell Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Stand with the dumbbells at your shoulders, palms facing in. Press overhead, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "standing-overhead-reach", name: "Standing Overhead Reach",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sweep both arms overhead and reach tall, opening the front of your torso, then lower.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "standing-side-bend-stretch", name: "Standing Side Bend Stretch",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Reach one arm overhead and lean to the opposite side until you feel your obliques. Hold for 20 to 30 seconds per side. Log each side as one rep.",
+      stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "step-down-to-balance", name: "Step-Down to Balance",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Stand on a small block on one leg. Lower the free heel toward the floor without touching, then stand back up. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "straight-arm-rope-pulldown", name: "Straight-Arm Rope Pulldown",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Face a high pulley holding a rope with nearly straight arms. Pull the rope down to your thighs, then let it rise under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "sumo-deadlift", name: "Sumo Deadlift",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Take a wide stance with your hands inside your knees. Brace and push the floor away to stand, then lower under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 180, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "superman", name: "Superman",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie face down with your arms overhead. Lift your chest, arms, and legs a few inches off the floor, pause, then lower.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "supported-kettlebell-bulgarian-split-squat", name: "Supported Kettlebell Bulgarian Split Squat",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Rest your rear foot on a bench, hold a kettlebell, and use a pole for balance. Lower straight down, then drive up through the front foot.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "swim-kick-drill", name: "Swim Kick Drill",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Hold a kickboard or keep your arms extended and kick from your hips with a steady flutter kick. Log each timed drill or set distance as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "swim-pull-drill", name: "Swim Pull Drill",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Swim freestyle using only your arms, with a pull buoy between your legs if available. Log each timed drill or set distance as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "swim-sprint-intervals", name: "Swim Sprint Intervals",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Swim short, fast freestyle efforts with set rest between them. Log each sprint as one rep.",
+      stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
+      warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "tate-press", name: "Tate Press",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Lie on a bench with the dumbbells over your chest and elbows flared. Lower the dumbbell ends toward your chest, then extend.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "tibialis-raise", name: "Tibialis Raise",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Lean your back against a wall with your heels a step forward. Lift your toes toward your shins as high as you can, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "toes-to-bar", name: "Toes-to-Bar",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Hang from a bar. Lift your legs until your toes touch the bar, then lower under control without swinging.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "towel-slide-leg-curl", name: "Towel Slide Leg Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie with your heels on towels on a smooth floor and hips lifted. Slide your heels in toward your hips, then slide them back out slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "trap-bar-deadlift", name: "Trap Bar Deadlift",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Stand inside the bar and grip the handles. Brace, push the floor away, and stand tall, then lower the bar under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 180, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "tuck-jump", name: "Tuck Jump",
+      repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+      instructions: "Jump straight up and pull both knees toward your chest. Land softly on the balls of your feet.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "two-arm-kettlebell-military-press", name: "Double Kettlebell Military Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Rack two kettlebells at your shoulders. Press them overhead without leg drive, then lower to the rack.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "v-up", name: "V-Up",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie flat with your arms overhead. Lift your torso and legs together to meet in a V, then lower under control.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "walking-knee-hug", name: "Walking Knee Hug",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Step forward and pull one knee to your chest, rising onto the toes of the standing leg. Release and repeat on the other side.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "walking-lunge", name: "Walking Lunge",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Step forward into a lunge, then bring the back foot through into the next step. Keep your torso upright. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "walking-lunge-with-twist", name: "Walking Lunge With Twist",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Step into a lunge and rotate your torso toward the front leg. Return to center, step through, and repeat on the other side.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "wall-ball", name: "Wall Ball",
+      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+      instructions: "Hold a medicine ball at your chest and squat. Drive up and throw the ball to a target on the wall, catch it, and flow into the next rep.",
+      stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "wall-shoulder-opener", name: "Wall Shoulder Opener",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Place one palm on a wall at shoulder height and turn your chest away until you feel the front of the shoulder. Hold for 20 to 30 seconds per side. Log each side as one rep.",
+      stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "wall-sit", name: "Wall Sit",
+      repTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
+      instructions: "Slide down a wall until your knees are bent to about 90 degrees. Keep your back flat and hold for 30 to 60 seconds. Log the hold as one rep.",
+      stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "weighted-dead-bug", name: "Weighted Dead Bug",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Lie on your back holding dumbbells over your chest. Lower one arm and the opposite leg while your lower back stays down, then switch.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "weighted-parallel-bar-leg-raise", name: "Weighted Parallel-Bar Leg Raise",
+      repTarget: RepTarget(minimum: 10, maximum: 20, scope: .reps),
+      instructions: "Support yourself on parallel bars with a dumbbell between your feet. Raise your straight legs to hip height, then lower slowly.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
+      restSeconds: 90, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "weighted-pull-up", name: "Weighted Pull-Up",
+      repTarget: RepTarget(minimum: 5, maximum: 10, scope: .reps),
+      instructions: "Add weight with a dip belt or vest. Pull your chin over the bar, then lower to a full hang under control. Log the added weight.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "wide-grip-pull-up", name: "Wide-Grip Pull-Up",
+      repTarget: RepTarget(minimum: 5, maximum: 10, scope: .reps),
+      instructions: "Grip the bar well outside your shoulders. Pull your chin over the bar, then lower to a full hang. Log zero added weight for bodyweight reps.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "wide-grip-seated-cable-row", name: "Wide-Grip Seated Cable Row",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Grip a wide bar. Row it to your upper abdomen with your elbows out, then return under control.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "wide-incline-push-up", name: "Wide Incline Push-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Place your hands wider than your shoulders on a bench. Lower your chest to the edge, then press away. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "wide-push-up", name: "Wide Push-Up",
+      repTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
+      instructions: "Place your hands wider than your shoulders. Lower your chest toward the floor, then press away. Log zero added weight.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "worlds-greatest-stretch", name: "World's Greatest Stretch",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Step into a deep lunge and place both hands inside the front foot. Rotate your torso and reach one arm to the ceiling, then switch sides.",
+      stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
+      warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
+      restSeconds: 60, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "wrist-extensor-eccentric", name: "Wrist Extensor Eccentric",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Rest your forearm on your thigh with your palm down. Lower a light dumbbell slowly, then use your other hand to return it to the top.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "wrist-flexor-eccentric", name: "Wrist Flexor Eccentric",
+      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+      instructions: "Rest your forearm on your thigh with your palm up. Lower a light dumbbell slowly, then use your other hand to return it to the top.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "z-press", name: "Z Press",
+      repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+      instructions: "Sit on the floor with your legs straight. Press the weights overhead without leaning back, then lower to your shoulders.",
+      stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 150, videoKey: nil
+    ),
+    WorkoutExercise(
+      id: "zottman-curl", name: "Zottman Curl",
+      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+      instructions: "Curl the dumbbells with your palms up. At the top, turn your palms down and lower slowly with an overhand grip.",
+      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+      restSeconds: 120, videoKey: nil
+    )
   ]
 }

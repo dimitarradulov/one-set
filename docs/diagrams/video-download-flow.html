@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>On-device video download · Flowchart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #1a1a1a;
+      --color-ink:     #e5e5e5;
+      --color-muted:   #a3a3a3;
+      --color-accent:  #d97706;
+      --font-display:  'Bebas Neue', 'Montserrat', system-ui, sans-serif;
+      --font-sans:     'Montserrat', system-ui, sans-serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { max-width: 800px; width: 100%; min-width: 0; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 2.4vw + 1rem, 2.5rem);
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      line-height: 1.1;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 800px; display: block; }
+
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Superseded by ADR 0003</p>
+    <h1>On-device video download</h1>
+
+    <div class="diagram-container">
+    <svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="video-download-flow-title video-download-flow-desc">
+      <title id="video-download-flow-title">On-device video download</title>
+      <desc id="video-download-flow-desc">When a workout is opened, the app downloads missing exercise clips only on Wi-Fi, writes each to a temporary file, and marks it ready only after the checksum and size match; otherwise the clip shows as unavailable while logging continues.</desc>
+      <defs>
+        <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+          <circle cx="1" cy="1" r="0.9" fill="rgba(229,229,229,0.08)"/>
+        </pattern>
+        <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#a3a3a3"/></marker>
+        <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#d97706"/></marker>
+      </defs>
+
+      <rect width="100%" height="100%" fill="#1a1a1a"/>
+      <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+      <!-- Arrows (behind nodes) -->
+      <line x1="200" y1="80" x2="200" y2="116" stroke="#a3a3a3" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="284" y1="156" x2="460" y2="156" stroke="#a3a3a3" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="200" y1="196" x2="200" y2="252" stroke="#a3a3a3" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="284" y1="292" x2="460" y2="292" stroke="#a3a3a3" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="200" y1="332" x2="200" y2="388" stroke="#a3a3a3" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="200" y1="444" x2="200" y2="500" stroke="#a3a3a3" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="284" y1="540" x2="472" y2="540" stroke="#d97706" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+      <line x1="560" y1="512" x2="560" y2="316" stroke="#a3a3a3" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="200" y1="580" x2="200" y2="636" stroke="#a3a3a3" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+      <!-- Arrow labels -->
+      <rect x="352" y="136" width="24" height="12" rx="2" fill="#1a1a1a"/>
+      <text x="364" y="145" fill="#a3a3a3" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">NO</text>
+
+      <rect x="208" y="218" width="28" height="12" rx="2" fill="#1a1a1a"/>
+      <text x="222" y="227" fill="#a3a3a3" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">YES</text>
+
+      <rect x="352" y="272" width="28" height="12" rx="2" fill="#1a1a1a"/>
+      <text x="366" y="281" fill="#a3a3a3" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">YES</text>
+
+      <rect x="208" y="354" width="24" height="12" rx="2" fill="#1a1a1a"/>
+      <text x="220" y="363" fill="#a3a3a3" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">NO</text>
+
+      <rect x="352" y="520" width="44" height="12" rx="2" fill="#1a1a1a"/>
+      <text x="374" y="529" fill="#d97706" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">MATCH</text>
+
+      <rect x="568" y="408" width="44" height="12" rx="2" fill="#1a1a1a"/>
+      <text x="590" y="417" fill="#a3a3a3" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">READY</text>
+
+      <rect x="208" y="602" width="52" height="12" rx="2" fill="#1a1a1a"/>
+      <text x="234" y="611" fill="#a3a3a3" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">MISMATCH</text>
+
+      <!-- Start: Workout opened -->
+      <rect x="112" y="40" width="176" height="40" rx="20" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
+      <text x="200" y="64" fill="#e5e5e5" font-size="12" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">Workout opened</text>
+
+      <!-- Decision: On Wi-Fi? -->
+      <polygon points="200,116 284,156 200,196 116,156" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
+      <text x="200" y="160" fill="#e5e5e5" font-size="11" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">On Wi-Fi?</text>
+
+      <!-- End: Stream on request -->
+      <rect x="460" y="132" width="200" height="48" rx="20" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
+      <text x="560" y="153" fill="#e5e5e5" font-size="12" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">Stream on request</text>
+      <text x="560" y="168" fill="#a3a3a3" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">no automatic download</text>
+
+      <!-- Decision: Clip on disk? -->
+      <polygon points="200,252 284,292 200,332 116,292" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
+      <text x="200" y="296" fill="#e5e5e5" font-size="11" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">Clip on disk?</text>
+
+      <!-- End: Play offline -->
+      <rect x="460" y="268" width="200" height="48" rx="20" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
+      <text x="560" y="289" fill="#e5e5e5" font-size="12" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">Play offline</text>
+      <text x="560" y="304" fill="#a3a3a3" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">verified copy · no DRM</text>
+
+      <!-- Step: Download to temp file -->
+      <rect x="104" y="388" width="192" height="56" rx="6" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
+      <text x="200" y="412" fill="#e5e5e5" font-size="12" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">Download to temp file</text>
+      <text x="200" y="428" fill="#a3a3a3" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">authorized Worker GET</text>
+
+      <!-- Decision: Checksum + size? (focal) -->
+      <polygon points="200,500 284,540 200,580 116,540" fill="#1a1a1a"/>
+      <polygon points="200,500 284,540 200,580 116,540" fill="rgba(217,119,6,0.12)" stroke="#d97706" stroke-width="1"/>
+      <text x="200" y="544" fill="#e5e5e5" font-size="11" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">Checksum + size?</text>
+
+      <!-- Step: Atomic rename -->
+      <rect x="472" y="512" width="176" height="56" rx="6" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
+      <text x="560" y="536" fill="#e5e5e5" font-size="12" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">Atomic rename</text>
+      <text x="560" y="552" fill="#a3a3a3" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">into video cache</text>
+
+      <!-- End: Show unavailable -->
+      <rect x="100" y="636" width="200" height="48" rx="20" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
+      <text x="200" y="657" fill="#e5e5e5" font-size="12" font-weight="600" font-family="'Montserrat', sans-serif" text-anchor="middle">Show unavailable</text>
+      <text x="200" y="672" fill="#a3a3a3" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">logging continues</text>
+
+      <!-- Callout (margin) -->
+      <text x="320" y="652" fill="#e5e5e5" font-size="14" font-style="italic" font-family="'Instrument Serif', serif">An interrupted download</text>
+      <text x="320" y="672" fill="#e5e5e5" font-size="14" font-style="italic" font-family="'Instrument Serif', serif">is never marked ready.</text>
+
+      <!-- Legend strip -->
+      <line x1="40" y1="716" x2="760" y2="716" stroke="rgba(229,229,229,0.10)" stroke-width="0.8"/>
+      <text x="40" y="732" fill="#a3a3a3" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+
+      <rect x="40" y="748" width="24" height="12" rx="6" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
+      <text x="72" y="757" fill="#a3a3a3" font-size="9" font-family="'Montserrat', sans-serif">Start / end</text>
+
+      <rect x="164" y="748" width="20" height="12" rx="2" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
+      <text x="192" y="757" fill="#a3a3a3" font-size="9" font-family="'Montserrat', sans-serif">Step</text>
+
+      <polygon points="256,748 268,754 256,760 244,754" fill="#222222" stroke="#e5e5e5" stroke-width="1"/>
+      <text x="276" y="757" fill="#a3a3a3" font-size="9" font-family="'Montserrat', sans-serif">Decision</text>
+
+      <polygon points="368,748 380,754 368,760 356,754" fill="rgba(217,119,6,0.12)" stroke="#d97706" stroke-width="1"/>
+      <text x="388" y="757" fill="#a3a3a3" font-size="9" font-family="'Montserrat', sans-serif">Integrity gate</text>
+    </svg>
+    </div>
+  </div>
+</body>
+</html>

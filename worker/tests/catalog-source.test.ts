@@ -52,7 +52,7 @@ test('the authored programs generate the bundled catalog without losing prescrip
     const exerciseDocument = parse(await readFile('catalog/exercises.yaml', 'utf8')) as {
       exercises: Array<Record<string, unknown>>;
     };
-    assert.equal(exerciseDocument.exercises.length, 52);
+    assert.equal(exerciseDocument.exercises.length, 439);
     for (const exercise of exerciseDocument.exercises) {
       assert.equal(typeof exercise.instructions, 'string');
       assert.equal(typeof exercise.stopping_guidance, 'string');

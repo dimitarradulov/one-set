@@ -26,6 +26,9 @@ _Avoid_: Session
 
 **Exercise**: A distinct movement in the curated catalog, shared across programs. Its recorded results belong to that movement; different variations have separate results.
 
+**Exercise video**: A short, silent demonstration of an exercise's movement, shared wherever that exercise appears. An exercise without one still shows its instructions and can be logged.
+_Avoid_: Clip, demo
+
 **Workout occurrence**: A particular workout day within a particular training week and cycle.
 
 **Session**: An actual attempt to perform a workout occurrence, including its recorded performance.
