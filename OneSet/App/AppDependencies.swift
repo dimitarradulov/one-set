@@ -73,7 +73,7 @@ struct AppDependencies {
         pendingSubscriptionOperations: FilePendingSubscriptionOperationStore(
           fileURL: storage.directory.appending(path: "Development/pending-operations.json"))
       ),
-      exerciseVideos: CachedExerciseVideoStore.live(directory: storage.exerciseVideoDirectory)
+      exerciseVideos: Self.exerciseVideoStore(storage: storage, arguments: arguments, environment: environment)
     )
   }
   #endif
@@ -132,7 +132,7 @@ struct AppDependencies {
         savedSubscriptionAccess: savedSubscriptionAccess,
         pendingSubscriptionOperations: pendingSubscriptionOperations
       ),
-      exerciseVideos: CachedExerciseVideoStore.live(directory: storage.exerciseVideoDirectory)
+      exerciseVideos: Self.exerciseVideoStore(storage: storage, arguments: arguments, environment: environment)
     )
   }
 

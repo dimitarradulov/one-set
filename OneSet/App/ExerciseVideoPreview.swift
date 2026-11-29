@@ -42,10 +42,7 @@ struct ExerciseVideoPreview {
       )
     } else {
       videoKey = arguments.contains("--ui-exercise-video-unavailable") ? missingKey : nil
-      store = CachedExerciseVideoStore(
-        baseURL: URL(string: "https://media.invalid"), directory: directory,
-        download: { _ in throw URLError(.notConnectedToInternet) }
-      )
+      store = AppDependencies.offlineExerciseVideoStore(directory: directory)
     }
   }
 
