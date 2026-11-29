@@ -18,10 +18,12 @@ struct RecordingExerciseDetailRouteView: View {
             instructions: exercise.instructions,
             stoppingGuidance: exercise.stoppingGuidance,
             warmupGuidance: exercise.warmupGuidance,
-            restSeconds: exercise.restSeconds
+            restSeconds: exercise.restSeconds,
+            videoKey: exercise.videoKey
           ),
           initiallyExpanded: true,
-          performance: authentication.flatMap { model?.exercisePerformance(for: exercise.exerciseKey, using: $0) }
+          performance: authentication.flatMap { model?.exercisePerformance(for: exercise.exerciseKey, using: $0) },
+          videos: model?.exerciseVideos
         )
       } else {
         ContentUnavailableView("Exercise unavailable", systemImage: "dumbbell")

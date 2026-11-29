@@ -1,0 +1,137 @@
+import CryptoKit
+import Foundation
+import os
+
+/// Keeps exercise videos in a Caches directory, named by the SHA-256 in their content-addressed key.
+///
+/// A miss downloads to a partial file, verifies its SHA-256 against the key, and renames it into
+/// the cache only on a match, so a file under its final name is always complete and verified.
+/// Concurrent requests for the same key share one download.
+actor CachedExerciseVideoStore: ExerciseVideoStore {
+  /// Downloads a request to a temporary file, like `URLSession.download(for:)`.
+  typealias Download = @Sendable (URLRequest) async throws -> (URL, URLResponse)
+
+  private let baseURL: URL?
+  private let directory: URL
+  private let download: Download
+  private var downloads: [String: Task<ExerciseVideoAvailability, Never>] = [:]
+
+  init(baseURL: URL?, directory: URL, download: @escaping Download = CachedExerciseVideoStore.liveDownload) {
+    self.baseURL = baseURL
+    self.directory = directory
+    self.download = download
+    // A partial file left by an earlier run can never become ready, so discard it.
+    try? FileManager.default.removeItem(at: Self.partialDirectory(in: directory))
+  }
+
+  func localVideo(for videoKey: String) async -> ExerciseVideoAvailability {
+    guard let hash = Self.contentHash(of: videoKey), let baseURL else { return .unavailable }
+    let destination = Self.cachedFile(hash: hash, in: directory)
+    if FileManager.default.fileExists(atPath: destination.path) { return .ready(destination) }
+    if let inFlight = downloads[hash] { return await inFlight.value }
+
+    var request = URLRequest(url: baseURL.appending(path: videoKey))
+    request.cachePolicy = .reloadIgnoringLocalCacheData
+    let task = Task { [download, directory] in
+      await Self.fetch(request, hash: hash, into: destination, directory: directory, using: download)
+    }
+    downloads[hash] = task
+    let result = await task.value
+    downloads[hash] = nil
+    return result
+  }
+
+  // MARK: - Download and verification (runs off the actor)
+
+  private static func fetch(
+    _ request: URLRequest, hash: String, into destination: URL, directory: URL, using download: Download
+  ) async -> ExerciseVideoAvailability {
+    let fileManager = FileManager.default
+    let partial = partialDirectory(in: directory).appending(path: "\(UUID().uuidString).mp4")
+    defer { try? fileManager.removeItem(at: partial) }
+    do {
+      let (temporary, response) = try await download(request)
+      defer { try? fileManager.removeItem(at: temporary) }
+      guard let status = (response as? HTTPURLResponse)?.statusCode, status == 200 else {
+        logger.error("Exercise video download failed with an unexpected response")
+        return .unavailable
+      }
+      try fileManager.createDirectory(at: partial.deletingLastPathComponent(), withIntermediateDirectories: true)
+      try fileManager.moveItem(at: temporary, to: partial)
+      guard try sha256Hex(of: partial) == hash else {
+        logger.error("Exercise video \(hash, privacy: .public) failed its SHA-256 check")
+        return .unavailable
+      }
+      if !fileManager.fileExists(atPath: destination.path) {
+        // Same-volume rename: the cached name only ever refers to a complete, verified file.
+        try fileManager.moveItem(at: partial, to: destination)
+      }
+      return .ready(destination)
+    } catch {
+      logger.error("Exercise video \(hash, privacy: .public) is unavailable: \(error.localizedDescription)")
+      return .unavailable
+    }
+  }
+
+  private static func sha256Hex(of file: URL) throws -> String {
+    let handle = try FileHandle(forReadingFrom: file)
+    defer { try? handle.close() }
+    var hasher = SHA256()
+    while let chunk = try handle.read(upToCount: 256 * 1024), !chunk.isEmpty {
+      hasher.update(data: chunk)
+    }
+    return hasher.finalize().map { String(format: "%02x", $0) }.joined()
+  }
+
+  // MARK: - Layout
+
+  /// The lowercase hex SHA-256 in `exercise-videos/<exercise-key>/<sha256>.mp4`, or nil when malformed.
+  private static func contentHash(of videoKey: String) -> String? {
+    let parts = videoKey.split(separator: "/", omittingEmptySubsequences: false)
+    guard parts.count == 3, parts[0] == "exercise-videos",
+          CatalogValueValidation.isExerciseVideoKey(videoKey, forExercise: String(parts[1])) else { return nil }
+    return String(parts[2].dropLast(".mp4".count))
+  }
+
+  private static func cachedFile(hash: String, in directory: URL) -> URL {
+    directory.appending(path: "\(hash).mp4")
+  }
+
+  private static func partialDirectory(in directory: URL) -> URL {
+    directory.appending(path: "Partial", directoryHint: .isDirectory)
+  }
+
+  private static let logger = Logger(subsystem: "com.oneset.OneSet", category: "ExerciseVideos")
+}
+
+// MARK: - Live configuration
+
+extension CachedExerciseVideoStore {
+  /// Video downloads never use `URLCache`: the store's verified files are the only cache.
+  static let liveSession: URLSession = {
+    let configuration = URLSessionConfiguration.ephemeral
+    configuration.urlCache = nil
+    configuration.requestCachePolicy = .reloadIgnoringLocalCacheData
+    configuration.waitsForConnectivity = false
+    return URLSession(configuration: configuration)
+  }()
+
+  static let liveDownload: Download = { request in
+    try await liveSession.download(for: request)
+  }
+
+  /// The HTTPS media host from the `OneSetMediaBaseURL` Info.plist value, or nil when it is not configured.
+  static func mediaBaseURL(
+    configured: String? = Bundle.main.object(forInfoDictionaryKey: "OneSetMediaBaseURL") as? String
+  ) -> URL? {
+    guard let configured, let url = URL(string: configured), url.scheme == "https", url.host() != nil else {
+      return nil
+    }
+    return url
+  }
+
+  /// The live store under the app's Caches directory.
+  static func live(directory: URL) -> CachedExerciseVideoStore {
+    CachedExerciseVideoStore(baseURL: mediaBaseURL(), directory: directory)
+  }
+}

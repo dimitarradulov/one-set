@@ -137,6 +137,7 @@ final class OnboardingModel {
   @ObservationIgnored var accountSelectionProvider: (@MainActor () -> AccountSelection?)?
   /// What Settings > Delete account needs beyond this model. Nil leaves the screen unavailable.
   @ObservationIgnored var accountDeletion: AccountDeletionServices?
+  @ObservationIgnored var exerciseVideos: (any ExerciseVideoStore)?
   /// Set when the account was just deleted so Welcome confirms it once. In memory only; never survives a relaunch.
   private(set) var accountDeletedNoticePending = false
 

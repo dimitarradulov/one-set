@@ -31,6 +31,8 @@
 	<string>$(CLERK_PUBLISHABLE_KEY)</string>
 	<key>OneSetAPIBaseURL</key>
 	<string>$(ONESET_API_BASE_URL)</string>
+	<key>OneSetMediaBaseURL</key>
+	<string>$(ONESET_MEDIA_BASE_URL)</string>
 	<key>RevenueCatAPIKey</key>
 	<string>$(REVENUECAT_API_KEY)</string>
 	<key>UIAppFonts</key>

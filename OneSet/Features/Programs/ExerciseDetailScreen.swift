@@ -5,12 +5,17 @@ struct ExerciseDetailScreen: View {
   var initiallyExpanded = false
   var initiallyShowingHistory = false
   var performance: ExercisePerformanceModel?
+  var videos: (any ExerciseVideoStore)?
 
   @State private var guidanceExpanded: Bool
 
-  init(exercise: WorkoutExercise, initiallyExpanded: Bool = false, initiallyShowingHistory: Bool = false, performance: ExercisePerformanceModel? = nil) {
+  init(
+    exercise: WorkoutExercise, initiallyExpanded: Bool = false, initiallyShowingHistory: Bool = false,
+    performance: ExercisePerformanceModel? = nil, videos: (any ExerciseVideoStore)? = nil
+  ) {
     self.exercise = exercise
     self.performance = performance
+    self.videos = videos
     self.initiallyExpanded = initiallyExpanded
     self.initiallyShowingHistory = initiallyShowingHistory
     _guidanceExpanded = State(initialValue: initiallyExpanded)
@@ -26,7 +31,7 @@ struct ExerciseDetailScreen: View {
           .accessibilityAddTraits(.isHeader)
           .accessibilityIdentifier("exerciseDetail.title")
 
-        videoPlaceholder
+        ExerciseVideoArea(exerciseName: exercise.name, videoKey: exercise.videoKey, store: videos)
 
         VStack(alignment: .leading, spacing: 12) {
           DisclosureGroup(isExpanded: $guidanceExpanded) {
@@ -74,27 +79,5 @@ struct ExerciseDetailScreen: View {
     }
     .scrollIndicators(.hidden)
     .background(OneSetColors.background)
-  }
-
-  private var videoPlaceholder: some View {
-    VStack(spacing: 12) {
-      Image(systemName: "video.slash")
-        .font(.system(size: 28, weight: .regular))
-        .accessibilityHidden(true)
-      Text("No exercise video yet")
-        .font(OneSetTypography.bodyStrong)
-        .multilineTextAlignment(.center)
-        .fixedSize(horizontal: false, vertical: true)
-    }
-    .foregroundStyle(OneSetColors.textSecondary)
-    .frame(maxWidth: .infinity, minHeight: 176)
-    .padding(20)
-    .background(OneSetColors.surface, in: RoundedRectangle(cornerRadius: 12))
-    .overlay {
-      RoundedRectangle(cornerRadius: 12)
-        .strokeBorder(OneSetColors.border, lineWidth: 1)
-    }
-    .accessibilityElement(children: .combine)
-    .accessibilityIdentifier("exerciseDetail.videoPlaceholder")
   }
 }
