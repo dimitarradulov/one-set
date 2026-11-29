@@ -1,3 +1,4 @@
+import CryptoKit
 import Foundation
 import Synchronization
 import Testing
@@ -18,8 +19,26 @@ struct CachedExerciseVideoStoreTests {
       .appending(path: "CachedExerciseVideoStoreTests-\(UUID().uuidString)", directoryHint: .isDirectory)
   }
 
-  private func makeStore(_ network: StubVideoNetwork) -> CachedExerciseVideoStore {
-    CachedExerciseVideoStore(baseURL: Self.baseURL, directory: directory, download: network.download)
+  private func makeStore(
+    _ network: StubVideoNetwork, byteLimit: Int = CachedExerciseVideoStore.defaultByteLimit
+  ) -> CachedExerciseVideoStore {
+    let clock = TestClock()
+    return CachedExerciseVideoStore(
+      baseURL: Self.baseURL, directory: directory, byteLimit: byteLimit, now: clock.tick, download: network.download
+    )
+  }
+
+  /// Names of the cached video files.
+  private func cachedFiles() -> Set<String> {
+    let names = (try? FileManager.default.contentsOfDirectory(atPath: directory.path)) ?? []
+    return Set(names.filter { $0.hasSuffix(".mp4") })
+  }
+
+  private func cachedByteCount() -> Int {
+    cachedFiles().reduce(0) { total, name in
+      let size = try? FileManager.default.attributesOfItem(atPath: directory.appending(path: name).path)[.size]
+      return total + ((size as? Int) ?? 0)
+    }
   }
 
   private func bytes(of availability: ExerciseVideoAvailability) throws -> Data {
@@ -184,8 +203,97 @@ struct CachedExerciseVideoStoreTests {
     #expect(CachedExerciseVideoStore.mediaBaseURL(configured: configured)?.absoluteString == expected)
   }
 
+  // MARK: - Least-recently-used eviction
+
+  @Test func productionByteLimitIs200MB() {
+    #expect(CachedExerciseVideoStore.defaultByteLimit == 200 * 1024 * 1024)
+  }
+
+  @Test func insertPastLimitEvictsLeastRecentlyUsedFirst() async throws {
+    let videos = (1...3).map { TestVideo(index: $0, size: 10) }
+    let store = makeStore(StubVideoNetwork(serving: videos), byteLimit: 25)
+
+    for video in videos {
+      #expect(try bytes(of: await store.localVideo(for: video.key)) == video.data)
+    }
+
+    #expect(cachedFiles() == Set([videos[1].fileName, videos[2].fileName]))
+    #expect(cachedByteCount() <= 25)
+  }
+
+  @Test func readingVideoMakesItMostRecentlyUsed() async throws {
+    let videos = (1...3).map { TestVideo(index: $0, size: 10) }
+    let store = makeStore(StubVideoNetwork(serving: videos), byteLimit: 25)
+
+    _ = await store.localVideo(for: videos[0].key)
+    _ = await store.localVideo(for: videos[1].key)
+    #expect(try bytes(of: await store.localVideo(for: videos[0].key)) == videos[0].data)
+    _ = await store.localVideo(for: videos[2].key)
+
+    #expect(cachedFiles() == Set([videos[0].fileName, videos[2].fileName]))
+    #expect(cachedByteCount() <= 25)
+  }
+
+  @Test func insertedVideoLargerThanLimitIsStillReturned() async throws {
+    let small = TestVideo(index: 1, size: 5)
+    let large = TestVideo(index: 2, size: 30)
+    let store = makeStore(StubVideoNetwork(serving: [small, large]), byteLimit: 25)
+
+    _ = await store.localVideo(for: small.key)
+    let result = await store.localVideo(for: large.key)
+
+    #expect(try bytes(of: result) == large.data)
+    #expect(cachedFiles() == [large.fileName])
+  }
+
+  @Test func evictionFailureDoesNotFailLookup() async throws {
+    let videos = (1...2).map { TestVideo(index: $0, size: 10) }
+    // Each video alone exceeds the limit, so the insert below always tries to evict the stuck entry.
+    let store = makeStore(StubVideoNetwork(serving: videos), byteLimit: 5)
+    _ = await store.localVideo(for: videos[0].key)
+    // Make the cached video undeletable: replace it with a directory whose child cannot be removed.
+    let stuck = directory.appending(path: videos[0].fileName, directoryHint: .isDirectory)
+    try FileManager.default.removeItem(at: stuck)
+    try FileManager.default.createDirectory(at: stuck, withIntermediateDirectories: false)
+    try Data(count: 10).write(to: stuck.appending(path: "locked"))
+    try FileManager.default.setAttributes([.posixPermissions: 0o500], ofItemAtPath: stuck.path)
+    defer { try? FileManager.default.setAttributes([.posixPermissions: 0o700], ofItemAtPath: stuck.path) }
+
+    let result = await store.localVideo(for: videos[1].key)
+
+    #expect(try bytes(of: result) == videos[1].data)
+    #expect(cachedFiles() == Set([videos[0].fileName, videos[1].fileName]))
+  }
+
   @Test func appBundleConfiguresProductionMediaHost() {
     #expect(CachedExerciseVideoStore.mediaBaseURL()?.absoluteString == "https://media.oneset.dev")
+  }
+}
+
+/// A video with distinct bytes and its content-addressed key.
+private struct TestVideo {
+  let data: Data
+  let hash: String
+
+  init(index: Int, size: Int) {
+    data = Data(repeating: UInt8(index), count: size)
+    hash = SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined()
+  }
+
+  var key: String { "exercise-videos/bear-crawl/\(hash).mp4" }
+  var fileName: String { "\(hash).mp4" }
+}
+
+/// A clock that advances one second per reading, so last-used order never depends on timestamp resolution.
+private final class TestClock: Sendable {
+  private let readings = Mutex(0)
+
+  func tick() -> Date {
+    let reading = readings.withLock { value in
+      value += 1
+      return value
+    }
+    return Date(timeIntervalSinceReferenceDate: TimeInterval(reading))
   }
 }
 
@@ -195,6 +303,8 @@ private final class StubVideoNetwork: Sendable {
     case body(Data, status: Int = 200)
     case offline
     case interrupted(partial: Data)
+    /// Serves each video at its key, and 404 for any other path.
+    case library([String: Data])
   }
 
   private let state: Mutex<(reply: Reply, requests: [URLRequest])>
@@ -203,6 +313,10 @@ private final class StubVideoNetwork: Sendable {
   init(_ reply: Reply, delay: Duration = .zero) {
     state = Mutex((reply, []))
     self.delay = delay
+  }
+
+  convenience init(serving videos: [TestVideo]) {
+    self.init(.library(Dictionary(uniqueKeysWithValues: videos.map { ($0.fileName, $0.data) })))
   }
 
   var requests: [URLRequest] { state.withLock { $0.requests } }
@@ -220,13 +334,21 @@ private final class StubVideoNetwork: Sendable {
     case .interrupted(let partial):
       try partial.write(to: file)
       throw URLError(.networkConnectionLost)
+    case .library(let videos):
+      let data = request.url.flatMap { videos[$0.lastPathComponent] }
+      try (data ?? Data()).write(to: file)
+      return try Self.response(to: request, file: file, status: data == nil ? 404 : 200)
     case .body(let data, let status):
       try data.write(to: file)
-      guard let url = request.url,
-            let response = HTTPURLResponse(url: url, statusCode: status, httpVersion: nil, headerFields: nil) else {
-        throw URLError(.badURL)
-      }
-      return (file, response)
+      return try Self.response(to: request, file: file, status: status)
     }
+  }
+
+  private static func response(to request: URLRequest, file: URL, status: Int) throws -> (URL, URLResponse) {
+    guard let url = request.url,
+          let response = HTTPURLResponse(url: url, statusCode: status, httpVersion: nil, headerFields: nil) else {
+      throw URLError(.badURL)
+    }
+    return (file, response)
   }
 }
