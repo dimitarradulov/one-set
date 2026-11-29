@@ -134,14 +134,26 @@ struct WorkoutVideoPrefetchTests {
     #expect(ctx.model.substituteWorkoutExercise(slotID: Self.chestPressSlot, exerciseKey: "leg-press"))
     ctx.model.programPath.append(.recordingExerciseDetail(sessionID: session.id, slotID: Self.chestPressSlot))
     ctx.model.programPath.removeLast()
-    #expect(ctx.videos.requests.count == 2)
+    #expect(ctx.videos.requests.count == 3)
 
     ctx.model.programPath.removeLast()
     #expect(ctx.model.resumeWorkout(programID: Self.programID, workoutID: Self.workoutID,
       accountID: "preview-user", week: nil))
 
-    #expect(ctx.videos.requests.count == 3)
+    #expect(ctx.videos.requests.count == 4)
     #expect(ctx.videos.requests.last == templateKeys(ctx, replacing: [Self.chestPressSlot: "leg-press"]))
+  }
+
+  @Test func replacingAnExerciseMidSessionPrefetchesTheReplacementsVideo() async throws {
+    let ctx = try await harness()
+    defer { try? FileManager.default.removeItem(at: ctx.directory) }
+    ctx.model.previewWorkout(programID: Self.programID, workoutID: Self.workoutID)
+    await start(ctx)
+
+    #expect(ctx.model.substituteWorkoutExercise(slotID: Self.chestPressSlot, exerciseKey: "leg-press"))
+
+    #expect(ctx.videos.requests.count == 3)
+    #expect(ctx.videos.requests.last == ["exercise-videos/leg-press/\(String(repeating: "0", count: 64)).mp4"])
   }
 
   @Test func openingAnotherScreenPrefetchesNothing() async throws {

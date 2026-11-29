@@ -102,6 +102,7 @@ extension OnboardingModel {
       activeWorkoutSession = try workoutRepository.replaceExercise(
         sessionID: session.id, accountID: session.accountID, slotID: slotID, with: replacement
       )
+      prefetchExerciseVideo(of: replacement)
       return true
     } catch {
       showWorkoutSaveError(error)

@@ -13,6 +13,12 @@ extension OnboardingModel {
     }
   }
 
+  /// Prefetches the video of an exercise that replaced another mid-session, so it plays offline later
+  /// even though the recording screen showing it is already open.
+  func prefetchExerciseVideo(of replacement: WorkoutExercise) {
+    exerciseVideos?.prefetch([replacement.videoKey])
+  }
+
   /// The video keys of the exercises a workout screen shows, in order. A recording screen shows its
   /// session's exercises, which already include session and remembered replacements.
   private func exerciseVideoKeys(on route: OnboardingRoute) -> [String?]? {
