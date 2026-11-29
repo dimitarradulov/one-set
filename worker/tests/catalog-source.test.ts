@@ -59,7 +59,9 @@ test('the authored programs generate the bundled catalog without losing prescrip
       assert.equal(typeof exercise.warmup_guidance, 'string');
       assert.equal(typeof exercise.rest_seconds, 'number');
       assert.ok(exercise.default_reps);
-      assert.equal(exercise.video_key, undefined);
+      if (exercise.video_key !== undefined) {
+        assert.match(String(exercise.video_key), new RegExp(`^exercise-videos/${exercise.key}/[0-9a-f]{64}\\.mp4$`));
+      }
     }
     const source = await readFile('catalog/programs/10-machine-full-body.yaml', 'utf8');
     const generated = await readFile(generatedSwift, 'utf8');

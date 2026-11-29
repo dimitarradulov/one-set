@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 import { createHash } from 'node:crypto';
-import { readdir, readFile, writeFile } from 'node:fs/promises';
-import { join, resolve } from 'node:path';
+import { readFile, writeFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { parse } from 'yaml';
-import { validateCatalogSource, type CatalogSource, type JsonObject } from '../src/catalog-validation.js';
+import { validateCatalogSource } from '../src/catalog-validation.js';
 import { generateBundledSwift } from '../src/catalog-generation.js';
+import { readCatalog } from './catalog-source.js';
+import { uploadExerciseVideos, wranglerVideoUploader } from './exercise-videos.js';
 
 interface PreviewResult {
   preview_id: string;
@@ -22,35 +23,6 @@ interface PreviewResult {
   affected_programs: string[];
 }
 
-function isObject(value: unknown): value is JsonObject {
-  return typeof value === 'object' && value !== null && !Array.isArray(value);
-}
-
-function parseYaml(text: string, file: string): unknown {
-  try {
-    return parse(text, { uniqueKeys: true });
-  } catch (error) {
-    throw new Error(`${file}: ${error instanceof Error ? error.message : 'invalid YAML'}`);
-  }
-}
-
-async function readCatalog(directory: string): Promise<JsonObject> {
-  const exercisePath = join(directory, 'exercises.yaml');
-  const exerciseDocument = parseYaml(await readFile(exercisePath, 'utf8'), exercisePath);
-  if (!isObject(exerciseDocument)) throw new Error(`${exercisePath}: expected an object`);
-  const programDirectory = join(directory, 'programs');
-  const files = (await readdir(programDirectory)).filter(file => file.endsWith('.yaml')).sort();
-  if (files.length === 0) throw new Error(`${programDirectory}: no .yaml program files found`);
-  const programs: JsonObject[] = [];
-  for (const file of files) {
-    const path = join(programDirectory, file);
-    const document = parseYaml(await readFile(path, 'utf8'), path);
-    if (!isObject(document)) throw new Error(`${path}: expected a program object`);
-    programs.push(document);
-  }
-  return { exercises: exerciseDocument.exercises, programs };
-}
-
 function sha256(value: string): string {
   return createHash('sha256').update(value).digest('hex');
 }
@@ -60,8 +32,8 @@ function parseArguments(args: string[]): { command: string; options: Map<string,
   const options = new Map<string, string>();
   for (let index = 0; index < tail.length; index++) {
     const key = tail[index];
-    if (key === '--check') {
-      options.set('check', 'true');
+    if (key === '--check' || key === '--dry-run') {
+      options.set(key.slice(2), 'true');
       continue;
     }
     if (!key.startsWith('--') || index + 1 >= tail.length) throw new Error(`Unexpected argument ${key}`);
@@ -80,6 +52,7 @@ function usage(): string {
     '  npm run catalog -- generate-bundled [--source <directory>] [--output <path>] [--check]',
     '  npm run catalog -- preview --environment <name> [--source <directory>] [--preview-file <path>]',
     '  npm run catalog -- publish --environment <name> [--source <directory>] [--preview-file <path>]',
+    '  npm run catalog -- upload-videos --videos <directory> [--source <directory>] [--dry-run]',
   ].join('\n');
 }
 
@@ -109,6 +82,17 @@ async function main(args: string[]): Promise<void> {
   const { command, options } = parseArguments(args);
   if (command === 'generate-bundled') {
     await generateBundledCommand(options);
+    return;
+  }
+  if (command === 'upload-videos') {
+    const videos = options.get('videos');
+    if (!videos) throw new Error(usage());
+    await uploadExerciseVideos({
+      source: resolve(options.get('source') ?? 'catalog'),
+      videos: resolve(videos),
+      dryRun: options.get('dry-run') === 'true',
+      uploader: wranglerVideoUploader(),
+    });
     return;
   }
   const environment = options.get('environment');
