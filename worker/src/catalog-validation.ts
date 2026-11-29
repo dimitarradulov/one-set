@@ -66,6 +66,19 @@ function isKey(value: unknown): value is string {
   return isNonEmpty(value) && /^[a-z0-9][a-z0-9_-]*$/.test(value);
 }
 
+const exerciseVideoKeyPattern = /^exercise-videos\/([a-z0-9][a-z0-9_-]*)\/[0-9a-f]{64}\.mp4$/;
+
+/** ADR 0003: an exercise video key is `exercise-videos/<exercise key>/<sha256 hex>.mp4`, or absent. */
+function exerciseVideoKeyError(value: unknown, exerciseKey: unknown): string | undefined {
+  if (value === undefined || value === null) return undefined;
+  const expected = `video_key must be exercise-videos/${String(exerciseKey)}/<64 lowercase hex>.mp4 when supplied`;
+  if (typeof value !== 'string') return expected;
+  const match = exerciseVideoKeyPattern.exec(value);
+  if (!match) return expected;
+  if (match[1] !== exerciseKey) return `video_key belongs to exercise ${match[1]}; ${expected}`;
+  return undefined;
+}
+
 function asObjects(value: unknown): JsonObject[] | undefined {
   return Array.isArray(value) && value.every(isObject) ? value : undefined;
 }
@@ -192,9 +205,8 @@ export function validateCatalogSource(
     }
     if (!isPositiveInteger(exercise.rest_seconds)) errors.push(`${label} needs positive rest_seconds`);
     if (!range(exercise.default_reps)) errors.push(`${label} needs positive default_reps bounds (maximum 100)`);
-    if (exercise.video_key !== undefined && exercise.video_key !== null && !isNonEmpty(exercise.video_key)) {
-      errors.push(`${label} video_key must be a non-empty string when supplied`);
-    }
+    const videoKeyError = exerciseVideoKeyError(exercise.video_key, exercise.key);
+    if (videoKeyError) errors.push(`${label} ${videoKeyError}`);
   }
 
   const programs: CatalogProgram[] = [];

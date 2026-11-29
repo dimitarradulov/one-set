@@ -17,7 +17,7 @@ struct CatalogExerciseDocument: Decodable, Sendable {
           !instructions.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
           !guidance.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
           !warmupGuidance.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
-          restSeconds > 0, videoKey?.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty != true,
+          restSeconds > 0, videoKey.map({ CatalogValueValidation.isExerciseVideoKey($0, forExercise: key) }) ?? true,
           let defaults = RepTarget(validating: defaultReps) else {
       throw ProgramCatalogServiceError.invalidResponse
     }

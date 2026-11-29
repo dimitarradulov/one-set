@@ -393,3 +393,18 @@ test('structural publication keeps cycles consistent and preserves history at th
     WHERE programs.authoring_key = 'machine-full-body' AND cycles.id = $1`, [cycleID]);
   assert.deepEqual(restoredEnrollment, enrollment, 'restoration preserves program, cycle and active-follower identities');
 });
+
+test('publication preview refuses an exercise video key that names another exercise', async () => {
+  const hash = 'b'.repeat(64);
+  const crossed = structuredClone(original) as CatalogSource;
+  crossed.exercises[0]!.video_key = `exercise-videos/cable_row/${hash}.mp4`;
+  const crossedFingerprint = createHash('sha256').update(JSON.stringify(crossed)).digest('hex');
+  const rejected = await handleCatalogRequest(request('/v1/maintenance/catalog/preview',
+    environment.CATALOG_PUBLISH_TOKEN, 'POST', { source: crossed, source_fingerprint: crossedFingerprint }),
+  environment, database);
+  assert.equal(rejected.status, 422);
+  const body = await rejected.json() as { error: { code: string; details: string[] } };
+  assert.equal(body.error.code, 'INVALID_CATALOG');
+  assert.ok(body.error.details.some(detail =>
+    detail.startsWith('exercise machine_chest_press video_key belongs to exercise cable_row')), JSON.stringify(body));
+});

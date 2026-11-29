@@ -216,3 +216,45 @@ test('catalog supersets require two adjacent active slots in workout order', asy
   second.removed = true;
   assert.ok(validateCatalogSource(source).errors.some(error => error.includes('superset')));
 });
+
+test('exercise video keys must name the same exercise and a content hash', async () => {
+  const exercises = parse(await readFile('catalog/exercises.yaml', 'utf8')).exercises;
+  const program = parse(await readFile('catalog/programs/01-full-body.yaml', 'utf8'));
+  const source = { exercises, programs: [program] };
+  const [exercise, other] = exercises;
+  const hash = 'a'.repeat(32) + '0123456789abcdef'.repeat(2);
+
+  exercise.video_key = `exercise-videos/${exercise.key}/${hash}.mp4`;
+  const validation = validateCatalogSource(source);
+  assert.deepEqual(validation.errors, []);
+  assert.ok(generateBundledSwift(validation.catalog!).includes(`videoKey: "exercise-videos/${exercise.key}/${hash}.mp4"`));
+
+  for (const invalid of [
+    '',
+    `videos/${exercise.key}/${hash}.mp4`,
+    `/exercise-videos/${exercise.key}/${hash}.mp4`,
+    `https://media.oneset.dev/exercise-videos/${exercise.key}/${hash}.mp4`,
+    `exercise-videos/${other.key}/${hash}.mp4`,
+    `exercise-videos/${exercise.key}/${hash.toUpperCase()}.mp4`,
+    `exercise-videos/${exercise.key}/${'g'.repeat(64)}.mp4`,
+    `exercise-videos/${exercise.key}/${hash.slice(1)}.mp4`,
+    `exercise-videos/${exercise.key}/${hash}0.mp4`,
+    `exercise-videos/${exercise.key}/${hash}.mov`,
+    `exercise-videos/${exercise.key}/${hash}.mp4 `,
+    `exercise-videos/${exercise.key}/extra/${hash}.mp4`,
+    42,
+  ]) {
+    exercise.video_key = invalid;
+    const errors = validateCatalogSource(source).errors;
+    assert.ok(
+      errors.some(error => error.startsWith(`exercise ${exercise.key} video_key`)),
+      `expected ${JSON.stringify(invalid)} to be rejected, got ${JSON.stringify(errors)}`,
+    );
+  }
+
+  exercise.video_key = `exercise-videos/${other.key}/${hash}.mp4`;
+  assert.ok(validateCatalogSource(source).errors.some(error => error.includes(`belongs to exercise ${other.key}`)));
+
+  delete exercise.video_key;
+  assert.deepEqual(validateCatalogSource(source).errors, []);
+});
