@@ -240,8 +240,13 @@ async function createOlderSnapshot(): Promise<CatalogSource> {
   const laterProgram = source.programs.at(-1)!;
   const laterExerciseKeys = new Set(laterProgram.workouts.flatMap(workout => workout.exercises.map(slot => slot.exercise)));
   const oldReferences = new Set(old.programs.flatMap(program => program.workouts.flatMap(workout => workout.exercises.map(slot => slot.exercise))));
-  const laterExercise = [...laterExerciseKeys].find(key => !oldReferences.has(key));
-  if (laterExercise) old.exercises = old.exercises.filter(exercise => exercise.key !== laterExercise);
+  // The older snapshot must lack at least one current exercise so reconciliation has one to retain. Prefer an exercise
+  // only the later program uses; when every one of its exercises also appears in older programs, drop any exercise the
+  // older programs do not reference.
+  const laterExercise = [...laterExerciseKeys].find(key => !oldReferences.has(key))
+    ?? old.exercises.find(exercise => !oldReferences.has(exercise.key))?.key;
+  assert.ok(laterExercise, 'fixture needs an exercise the older snapshot can omit');
+  old.exercises = old.exercises.filter(exercise => exercise.key !== laterExercise);
   assert.deepEqual((await import('../../worker/src/catalog-validation.ts')).validateCatalogSource(old).errors, []);
   return old;
 }
@@ -324,7 +329,7 @@ test('protected edit → review → edit → publish → app catalog keeps unkno
   const accessToken = await token();
   const get = new Request('https://dashboard.test/', { headers: { 'Cf-Access-Jwt-Assertion': accessToken } });
   const loaded = await loadDashboard(get, environment, { keySource: accessKeySource });
-  assert.equal(loaded.source?.source.programs.length, 11);
+  assert.equal(loaded.source?.source.programs.length, source.programs.length);
   assert.ok(loaded.source?.source.programs[0]?.removed);
   const initialHTML = renderDashboard(undefined, loaded.source, environment);
   assert.match(initialHTML, /action="@editProgram"/);
