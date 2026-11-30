@@ -53,9 +53,12 @@ Distilled from the November 2026 HIT research review. Use this to ground design 
 5. **No duplicate slot within a workout.** Avoid repeating the same exercise across a program's workouts unless it is the deliberate priority lift.
 6. **Joint and fatigue order:** don't stack three free-weight TF compounds in a row. Don't put a heavy hinge and a heavy row in the same session when a lighter-hinge day exists.
 7. **Always include calves on at least one day**, plus some trunk work: Cable Crunch, Hanging Knee Raise or 45-Degree Back Extension.
-8. **Distinctness:** a new program must differ from every existing program in at least one of: frequency, split structure, emphasis, or equipment profile. If it would be under 70% different from an existing program in slots, propose editing that program instead.
+8. **Distinctness:** a new program must differ from every existing program in at least one of: frequency, split structure, emphasis, or equipment profile. If it would be under 70% different from an existing program in slots, rework it around the requested goal first; propose editing that program only when the goal genuinely matches it.
+9. **Existing programs are inspiration, not templates.** Take a structure, pairing or convention from them only when it serves the requested goal. The goal decides the layout; these principles decide the limits.
 
 ## Translating an aesthetic or athletic goal
+
+Start from what the eye sees in the requested look: list its defining features (for example, a tall yoke, thick neck and rounded delts), then work back to muscles, then to exercises and structure. Session themes, slot order and frequency should follow those features, not a standard split.
 
 State the mapping explicitly before drafting:
 

@@ -591,6 +591,7 @@ This is the most suitable template in the library for frequent true momentary mu
 | Free-Weight Full Body | 3 | Minimal machine dependence |
 | Machine Full Body | 3 | Maximum stability for high-effort training |
 | HIT Upper / Lower Rotation | 2 | Alternating-week upper/lower rotation with supersets |
+| Heavy Upper Mass | 2 | Big traps, neck and upper body alongside other training |
 
 ---
 
@@ -673,3 +674,36 @@ A twice-weekly adaptation of [Mike Mentzer’s Ideal Routine](https://mikementze
 | Even | Delts & Arms | Legs (Advanced Emphasis) |
 
 Repeat the rotation from Week 3 onward. The [authored program](../worker/catalog/programs/11-hit-upper-lower-rotation.yaml) defines the exercise order, rep targets, and four supersets. The advanced leg day begins with one 10–25 second leg-extension hold, logged as one rep in OneSet. The program uses machine incline press, dumbbell rear-delt raise, and Smith-machine squat.
+
+# Heavy Upper Mass
+
+**Frequency:** 2 days per week<br>
+**Format:** Back, Traps & Neck / Shoulders, Chest & Arms<br>
+**Best for:** Lifters who want a heavy, imposing upper body with thick traps, neck and upper back on two sessions a week, leaving room for other training such as boxing.<br>
+**Visual goal:** A big yoke over a thick chest, rounded shoulders and strong forearms.
+
+Each workout has six working sets. Traps, neck and upper back get the most direct work; legs are trained through the deadlift and one leg press, and there is no direct calf work. Leave at least two days between the workouts, and avoid neck work to failure in the 48 hours before contact sport.
+
+## Back, Traps & Neck
+
+| Order | Exercise | Reps | Failure |
+|---:|---|---:|---|
+| 1 | Conventional Deadlift | 5–8 | TF |
+| 2 | Dumbbell Shrug | 8–12 | TF |
+| 3 | Close-Grip Palms-Up Pulldown | 6–10 | MMF |
+| 4 | Chest-Supported Machine Row | 8–12 | MMF |
+| 5 | Machine Neck Extension | 12–20 | MMF |
+| 6 | Machine Neck Flexion | 12–20 | MMF |
+
+## Shoulders, Chest & Arms
+
+| Order | Exercise | Reps | Failure |
+|---:|---|---:|---|
+| 1 | Dumbbell Lateral Raise | 8–12 | MMF |
+| 2 | Incline Machine Chest Press | 8–12 | MMF |
+| 3 | Weighted Dip | 6–10 | TF |
+| 4 | Hammer Curl | 8–12 | MMF |
+| 5 | Leg Press | 8–12 | MMF |
+| 6 | Hanging Knee Raise | 10–15 | TF |
+
+The [authored program](../worker/catalog/programs/12-heavy-upper-mass.yaml) defines the exercise order and rep targets.

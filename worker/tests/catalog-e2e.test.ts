@@ -169,7 +169,7 @@ workouts:
       })),
     };
     assert.deepEqual(result.catalog, expectedCatalog);
-    assert.equal(result.catalog.programs.length, 12);
+    assert.equal(result.catalog.programs.length, 13);
     const machineProgram = result.catalog.programs.find(program => program.key === 'machine-full-body');
     assert.equal(machineProgram?.recommended_weeks, 8);
     assert.equal(machineProgram?.workouts.length, 3);

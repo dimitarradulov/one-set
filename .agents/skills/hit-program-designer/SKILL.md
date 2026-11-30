@@ -37,6 +37,8 @@ node .agents/skills/hit-program-designer/scripts/catalog-overview.mjs
 
 This prints every program with its active slots, rep ranges, supersets and parity, plus every exercise with its key, default reps, rest and use count, the banners in use, and the next program file number.
 
+Treat the existing programs as a reference, not a template. Check them so the new program doesn't duplicate one and so you know which exercises already exist. Don't copy their split, workout themes or slot order by default. Borrow a structure, pairing or convention only when it serves the requested goal better than the alternatives.
+
 Then read:
 
 - [references/hit-principles.md](references/hit-principles.md): lineage, house rules, design heuristics and goal mapping.
@@ -45,9 +47,11 @@ Then read:
 
 ## 3. Draft the program
 
+Design from the user's request outward. The goal decides the structure and exercise selection; the HIT principles in the reference are the constraints the design must satisfy. Start by naming what visually defines the requested look (for example, a huge yoke and thick neck, or long, wide lats), then choose the split, frequency, session themes, slot order and exercises that build exactly those features. A structure no existing program uses is fine, and often better, when it fits the goal. Don't fall back on a generic upper/lower, push/pull or full-body layout unless it is the best fit for that look.
+
 Present the design in chat, not in files:
 
-1. **Goal mapping:** primary, secondary and maintenance muscles, plus one sentence on what the program will not deliver (for example, a look but not sport performance).
+1. **Goal mapping:** the visual features that define the look, then primary, secondary and maintenance muscles, plus one sentence on what the program will not deliver (for example, a look but not sport performance).
 2. **Program header:** name, proposed key (`kebab-case`, unique), `format`, `emphasis` (one sentence, styled like the existing "Best for" and "Visual goal" lines) and suggested weekly layout. Keep `recommended_weeks: 8`: the catalog tests pin it.
 3. **One table per workout template:** order, exercise, reps, TF/MMF and superset pairing. Give each workout a name and a banner from the banners in use (`arms`, `back-pull`, `chest-push`, `general-gym`, `lower-body`, `shoulders`, `upper-body`). A new banner needs app artwork, so don't introduce one.
 4. **Self-check:**
@@ -56,7 +60,8 @@ Present the design in chat, not in files:
    - No duplicate slot within a workout.
    - Every superset is a valid adjacent pre-exhaust pair.
    - Calves and trunk are covered.
-   - The **closest existing program** and how this one differs. If it overlaps too much, recommend editing that program instead and stop.
+   - **Goal fit:** for each defining feature of the look, the slots that build it and why the structure (split, order, frequency) serves it.
+   - The **closest existing program** and how this one differs. This is a duplication check, not a design source. If the draft overlaps too much, first rework it around the goal; recommend editing that program instead only when the goal genuinely matches it.
 5. **New exercises:** prefer existing exercises. When a new one is truly needed, list it with its proposed key, name, default reps, rest band, TF/MMF and an existing-exercise fallback. Say plainly that it will publish without a video and will be added to the content review register.
 
 Ask for design approval. Iterate until the user explicitly approves. Only a clear yes to this design counts.
