@@ -1038,6 +1038,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4
   - key: chest-supported-t-bar-row
     name: Chest-Supported T-Bar Row
     default_reps:
