@@ -611,6 +611,50 @@ test('shared exercise edit and creation publish through the complete-source revi
 });
 
 
+test('catalog page embeds the complete source at most once and exercise editors open from the publication fingerprint', async () => {
+  const accessToken = await token();
+  const current = await readCurrentSource();
+  const serializedSource = JSON.stringify(current.source).length;
+  const page = renderDashboard(undefined, current, environment);
+  assert.ok(current.source.exercises.length > 100, 'fixture uses the full shared exercise catalog');
+  assert.ok(page.length < serializedSource * 3,
+    `catalog page (${page.length} chars) must not repeat the ${serializedSource}-char source per exercise`);
+  assert.equal(page.match(/name="catalog_source"/g)?.length ?? 0, 0);
+
+  const selected = current.source.exercises[0]!;
+  const opened = publicationForm({ exercise_key: selected.key, is_new: 'false', name: selected.name,
+    instructions: selected.instructions, stopping_guidance: selected.stopping_guidance, warmup_guidance: selected.warmup_guidance,
+    rest_seconds: String(selected.rest_seconds), default_reps_minimum: String(selected.default_reps.minimum),
+    default_reps_maximum: String(selected.default_reps.maximum), publication_fingerprint: current.source_fingerprint });
+  const edit = await handleDashboardAction('edit-exercise', await dashboardRequest('editExercise', opened, accessToken), opened,
+    environment, { keySource: accessKeySource });
+  assert.equal(edit.view, 'edit');
+  if (edit.view === 'edit') assert.deepEqual(edit.source, current.source);
+
+  const created = publicationForm({ is_new: 'true', publication_fingerprint: current.source_fingerprint });
+  const createEdit = await handleDashboardAction('edit-exercise', await dashboardRequest('editExercise', created, accessToken), created,
+    environment, { keySource: accessKeySource });
+  assert.equal(createEdit.view, 'edit');
+
+  const stale = publicationForm({ exercise_key: selected.key, is_new: 'false', publication_fingerprint: 'c'.repeat(64) });
+  const staleResult = await handleDashboardAction('edit-exercise', await dashboardRequest('editExercise', stale, accessToken), stale,
+    environment, { keySource: accessKeySource });
+  assert.equal(staleResult.view, 'error');
+  if (staleResult.view === 'error') assert.equal(staleResult.status, 409);
+
+  const unbound = publicationForm({ exercise_key: selected.key, is_new: 'false' });
+  const unboundResult = await handleDashboardAction('edit-exercise', await dashboardRequest('editExercise', unbound, accessToken), unbound,
+    environment, { keySource: accessKeySource });
+  assert.equal(unboundResult.view, 'error');
+  if (unboundResult.view === 'error') assert.equal(unboundResult.status, 400);
+
+  const review = exerciseForm({ exercise_key: selected.key }, current.source, current.source_fingerprint);
+  review.delete('catalog_source');
+  const reviewResult = await handleDashboardAction('review-exercise', await dashboardRequest('reviewExercise', review, accessToken), review,
+    environment, { keySource: accessKeySource });
+  assert.equal(reviewResult.view, 'error', 'review still requires the complete submitted source');
+});
+
 test('direct, cross-origin, and wrong-identity actions cannot reach the publisher', async () => {
   const fields = form({ publication_fingerprint: (await readCurrentSource()).source_fingerprint });
   const noToken = await handleDashboardAction('review', await dashboardRequest('reviewProgram', fields, ''), fields,
