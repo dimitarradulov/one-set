@@ -20,7 +20,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-a-vertical-pull-upper-chest-incline-smith-machine-press", exerciseKey: "incline-smith-machine-press",
@@ -65,7 +65,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-a-vertical-pull-upper-chest-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -98,7 +98,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-b-horizontal-pull-chest-hack-squat-machine", exerciseKey: "hack-squat-machine",
@@ -234,7 +234,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-a-incline-smith-machine-press", exerciseKey: "incline-smith-machine-press",
@@ -270,7 +270,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-a-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -345,7 +345,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-b-smith-machine-barbell-row", exerciseKey: "smith-machine-barbell-row",
@@ -472,7 +472,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-push-machine-shoulder-press", exerciseKey: "machine-shoulder-press",
@@ -523,7 +523,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-pull-smith-machine-barbell-row", exerciseKey: "smith-machine-barbell-row",
@@ -568,7 +568,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-pull-hammer-curl", exerciseKey: "hammer-curl",
@@ -668,7 +668,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-1-chest-machine-chest-press", exerciseKey: "machine-chest-press",
@@ -701,7 +701,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-2-back-smith-machine-barbell-row", exerciseKey: "smith-machine-barbell-row",
@@ -854,7 +854,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-5-arms-close-grip-smith-machine-bench-press", exerciseKey: "close-grip-smith-machine-bench-press",
@@ -930,7 +930,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "minimalist-full-body-workout-a-incline-smith-machine-press", exerciseKey: "incline-smith-machine-press",
@@ -966,7 +966,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   )
               ]
             ),
@@ -999,7 +999,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "minimalist-full-body-workout-b-romanian-deadlift", exerciseKey: "romanian-deadlift",
@@ -1048,7 +1048,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-1-lats-upper-chest-incline-smith-machine-press", exerciseKey: "incline-smith-machine-press",
@@ -1213,7 +1213,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-3-back-width-shoulder-width-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -1253,7 +1253,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-1-torso-density-arms-weighted-chin-up", exerciseKey: "weighted-chin-up",
@@ -1262,7 +1262,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-1-torso-density-arms-machine-shoulder-press", exerciseKey: "machine-shoulder-press",
@@ -1280,7 +1280,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-1-torso-density-arms-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -1458,7 +1458,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-1-upper-chest-back-width-machine-lateral-raise", exerciseKey: "machine-lateral-raise",
@@ -1485,7 +1485,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-1-upper-chest-back-width-overhead-cable-triceps-extension", exerciseKey: "overhead-cable-triceps-extension",
@@ -1587,7 +1587,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-3-delts-balanced-upper-body-cable-lateral-raise", exerciseKey: "cable-lateral-raise",
@@ -1654,7 +1654,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-a-incline-dumbbell-press", exerciseKey: "incline-dumbbell-press",
@@ -1690,7 +1690,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   )
               ]
             ),
@@ -1714,7 +1714,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-b-barbell-row", exerciseKey: "barbell-row",
@@ -1750,7 +1750,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/dumbbell-overhead-triceps-extension/193b793392bb810d3dd94a3ef9b5532d9706d7057fbe14be5bdf2e29655375e2.mp4"
                   )
               ]
             ),
@@ -2155,7 +2155,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "hit-upper-lower-rotation-delts-arms-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -2311,7 +2311,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: nil
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "heavy-upper-mass-shoulders-chest-arms-hammer-curl", exerciseKey: "hammer-curl",
