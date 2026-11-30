@@ -17,7 +17,8 @@ struct RevenueCatSubscriptionAccessServiceTests {
     apiKey: RevenueCatAPIKeyConfiguration = .configured(apiKey: "public-key"),
     storeURL: URL? = nil,
     pendingURL: URL? = nil,
-    acceptsSandbox: Bool = true
+    acceptsSandbox: Bool = true,
+    complimentary: Set<String> = []
   ) -> RevenueCatSubscriptionAccessService {
     let url = storeURL ?? makeStoreURL()
     let start = now
@@ -26,7 +27,7 @@ struct RevenueCatSubscriptionAccessServiceTests {
     return RevenueCatSubscriptionAccessService(
       client: client, apiKey: apiKey, store: FileSavedSubscriptionAccessStore(fileURL: url),
       pendingStore: FilePendingSubscriptionOperationStore(fileURL: pendingURL ?? makeStoreURL()),
-      acceptsSandboxSavedAccess: acceptsSandbox, now: { ticks += 1; return start.addingTimeInterval(ticks) }
+      acceptsSandboxSavedAccess: acceptsSandbox, complimentaryAccountIDs: complimentary, now: { ticks += 1; return start.addingTimeInterval(ticks) }
     )
   }
 
@@ -66,6 +67,21 @@ struct RevenueCatSubscriptionAccessServiceTests {
     #expect(result.access == .unconfirmed)
     #expect(client.configureCalls.isEmpty)
     #expect(client.fetchCount == 0)
+  }
+
+  @Test func complimentaryAccountHasProWithoutCheckingRevenueCat() async {
+    let client = FakePurchasesClient()
+    client.nextSnapshot = .success(snapshot(active: false))
+    let service = makeService(client: client, complimentary: ["user_dev"])
+    let result = await service.currentAccess(for: select(service, "user_dev"))
+    #expect(result.access == .proVerified(expiresAt: .distantFuture))
+    #expect(result.access.allowsNewWorkout(at: now))
+    #expect(!result.access.allowsCheckout)
+    #expect(client.configureCalls.isEmpty)
+    #expect(client.fetchCount == 0)
+
+    let other = await service.currentAccess(for: select(service, "user_a"))
+    #expect(other.access == .verifiedInactive)
   }
 
   @Test func serverVerifiedInactiveAllowsCheckout() async {

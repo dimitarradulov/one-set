@@ -50,6 +50,7 @@ final class RevenueCatSubscriptionAccessService: SubscriptionAccessService, Subs
   private let saved: [BillingEnvironment: SavedSubscriptionAccess]
   private let savedEnvironments: [BillingEnvironment]
   private let pending: any PendingSubscriptionOperationStore
+  private let complimentaryAccountIDs: Set<String>
   private let now: @MainActor () -> Date
 
   private(set) var selection: AccountSelection?
@@ -62,17 +63,21 @@ final class RevenueCatSubscriptionAccessService: SubscriptionAccessService, Subs
 
   /// - Parameter acceptsSandboxSavedAccess: Whether an offline fallback may use saved sandbox
   ///   access. Public builds pass false so a sandbox purchase never unlocks offline.
+  /// - Parameter complimentaryAccountIDs: Accounts that always have Pro without a purchase.
+  ///   They never reach RevenueCat, so they never see the trial screen or checkout.
   init(
     client: any PurchasesClient,
     apiKey: RevenueCatAPIKeyConfiguration,
     store: any SavedSubscriptionAccessStore,
     pendingStore: any PendingSubscriptionOperationStore,
     acceptsSandboxSavedAccess: Bool,
+    complimentaryAccountIDs: Set<String> = [],
     now: @escaping @MainActor () -> Date = { .now }
   ) {
     self.client = client
     self.apiKey = apiKey
     pending = pendingStore
+    self.complimentaryAccountIDs = complimentaryAccountIDs
     self.now = now
     saved = [
       .production: SavedSubscriptionAccess(store: store, environment: .production),
@@ -165,6 +170,9 @@ final class RevenueCatSubscriptionAccessService: SubscriptionAccessService, Subs
   }
 
   private func fetchOutcome(for selection: AccountSelection) async -> Outcome {
+    if complimentaryAccountIDs.contains(selection.accountID) {
+      return Outcome(access: .proVerified(expiresAt: .distantFuture), isConclusive: true)
+    }
     guard case .configured(let key) = apiKey else { return Outcome(access: .unconfirmed, isConclusive: false) }
     guard await connect(selection, apiKey: key) else { return fallback(for: selection) }
     let snapshot: CustomerAccessSnapshot
@@ -379,9 +387,11 @@ final class RevenueCatSubscriptionAccessService: SubscriptionAccessService, Subs
   func checkPendingStatus(for selection: AccountSelection) async -> SubscriptionAccessResult {
     await refresh(for: selection)
   }
+}
 
-  // MARK: Updates
+// MARK: Updates
 
+extension RevenueCatSubscriptionAccessService {
   func updates(for selection: AccountSelection) -> AsyncStream<SubscriptionAccessResult> {
     let id = UUID()
     return AsyncStream { continuation in

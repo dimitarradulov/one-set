@@ -187,7 +187,8 @@ struct AppDependencies {
       apiKey: AppLaunchConfiguration.revenueCatAPIKey(),
       store: savedAccess,
       pendingStore: pending,
-      acceptsSandboxSavedAccess: isDebug
+      acceptsSandboxSavedAccess: isDebug,
+      complimentaryAccountIDs: ComplimentaryAccess.accountIDs
     )
   }
 
