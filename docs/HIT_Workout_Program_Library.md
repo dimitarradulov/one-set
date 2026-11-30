@@ -414,7 +414,7 @@ This look is not defined by neck and traps alone. The program emphasizes whole-b
 | 2 | Romanian Deadlift | 6–10 | TF |
 | 3 | Seated Leg Curl | 8–12 | MMF |
 | 4 | Dumbbell Wrist Curl | 12–20 | TF |
-| 5 | Machine Neck Extension | 12–20 | MMF |
+| 5 | Neck Extension | 12–20 | MMF |
 | 6 | Cable Crunch | 10–15 | MMF |
 
 ## Day 3 - Upper Back + Shoulder Girdle + Traps
@@ -426,7 +426,7 @@ This look is not defined by neck and traps alone. The program emphasizes whole-b
 | 3 | Incline Smith-Machine Press | 6–10 | TF |
 | 4 | Reverse Pec Deck | 12–20 | MMF |
 | 5 | Hammer Curl | 8–12 | MMF |
-| 6 | Machine Neck Flexion | 12–20 | MMF |
+| 6 | Neck Flexion | 12–20 | MMF |
 | 7 | Dumbbell Shrug | 8–12 | TF |
 
 ### Powerhouse design notes
@@ -692,8 +692,8 @@ Each workout has six working sets. Traps, neck and upper back get the most direc
 | 2 | Dumbbell Shrug | 8–12 | TF |
 | 3 | Close-Grip Palms-Up Pulldown | 6–10 | MMF |
 | 4 | Chest-Supported Machine Row | 8–12 | MMF |
-| 5 | Machine Neck Extension | 12–20 | MMF |
-| 6 | Machine Neck Flexion | 12–20 | MMF |
+| 5 | Neck Extension | 12–20 | MMF |
+| 6 | Neck Flexion | 12–20 | MMF |
 
 ## Shoulders, Chest & Arms
 

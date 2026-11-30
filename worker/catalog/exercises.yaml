@@ -3537,7 +3537,7 @@ exercises:
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
   - key: machine-neck-extension
-    name: Machine Neck Extension
+    name: Neck Extension
     default_reps:
       maximum: 20
       minimum: 12
@@ -3549,7 +3549,7 @@ exercises:
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
   - key: machine-neck-flexion
-    name: Machine Neck Flexion
+    name: Neck Flexion
     default_reps:
       maximum: 20
       minimum: 12

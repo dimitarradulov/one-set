@@ -1344,7 +1344,7 @@ extension ProgramCatalog {
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-2-thighs-posterior-chain-traps-machine-neck-extension", exerciseKey: "machine-neck-extension",
-                    name: "Machine Neck Extension", repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+                    name: "Neck Extension", repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
                     instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing. Powerhouse guidance calls for conservative neck work, controlled repetitions, and modest loading.",
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
@@ -1413,7 +1413,7 @@ extension ProgramCatalog {
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-3-upper-back-shoulder-girdle-traps-machine-neck-flexion", exerciseKey: "machine-neck-flexion",
-                    name: "Machine Neck Flexion", repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+                    name: "Neck Flexion", repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
                     instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing. Powerhouse guidance calls for conservative neck work, controlled repetitions, and modest loading.",
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
@@ -2264,7 +2264,7 @@ extension ProgramCatalog {
                   ),
                   WorkoutExercise(
                     id: "heavy-upper-mass-back-traps-neck-machine-neck-extension", exerciseKey: "machine-neck-extension",
-                    name: "Machine Neck Extension", repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+                    name: "Neck Extension", repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
                     instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing. Powerhouse guidance calls for conservative neck work, controlled repetitions, and modest loading.",
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
@@ -2273,7 +2273,7 @@ extension ProgramCatalog {
                   ),
                   WorkoutExercise(
                     id: "heavy-upper-mass-back-traps-neck-machine-neck-flexion", exerciseKey: "machine-neck-flexion",
-                    name: "Machine Neck Flexion", repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+                    name: "Neck Flexion", repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
                     instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing. Powerhouse guidance calls for conservative neck work, controlled repetitions, and modest loading.",
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
