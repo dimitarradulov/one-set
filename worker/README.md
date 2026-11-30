@@ -54,7 +54,36 @@ The JWT adapter follows [Clerk verification](https://clerk.com/docs/reference/ba
 
 ## Exercise videos
 
-Exercise videos are public, content-addressed objects in the `oneset-videos` R2 bucket (see [ADR 0003](../docs/adr/0003-public-content-addressed-exercise-videos.md)). From `worker/`, upload a folder of `<exercise-key>.mp4` files and link them from the catalog source:
+Exercise videos are public, content-addressed objects in the `oneset-videos` R2 bucket (see [ADR 0003](../docs/adr/0003-public-content-addressed-exercise-videos.md)).
+
+### One video for one exercise
+
+From `worker/`, `set-video` puts one clip on one exercise in a single command. The clip's file name does not matter:
+
+```sh
+npm run catalog -- set-video --exercise chest-supported-machine-row \
+  --file ~/oneset-videos/masters/machine-neutral-row.mp4 --encode --publish development
+```
+
+It refuses an unknown exercise key and, with `--publish`, missing publisher settings before uploading anything. It then:
+
+1. With `--encode`, encodes the clip as a master with ffmpeg: 720p H.264, CRF 26, no audio, index at the front. Leave out `--encode` for a clip that is already encoded.
+2. Uploads it and writes the exercise's `video_key`, exactly as `upload-videos` below does.
+3. Regenerates the bundled catalog.
+4. With `--publish <environment>`, previews and publishes the catalog source to that environment. The preview's changes are printed, but publishing does not wait for review, so it also publishes any other unpublished edits in `catalog/`.
+
+Commit `catalog/exercises.yaml` and `OneSet/Services/Catalog/BundledProgramCatalog.swift` afterwards.
+
+To avoid exporting the publisher settings in every shell, put them in the git-ignored `worker/.env.catalog`. Variables already set in the shell take precedence:
+
+```sh
+ONESET_CATALOG_API_DEVELOPMENT=https://oneset-api-development.dimitarradulovv.workers.dev
+ONESET_CATALOG_PUBLISH_TOKEN_DEVELOPMENT=YOUR_RANDOM_PUBLISHER_TOKEN
+```
+
+### Many videos at once
+
+From `worker/`, upload a folder of `<exercise-key>.mp4` files and link them from the catalog source:
 
 ```sh
 npx --no-install wrangler whoami

@@ -8,6 +8,8 @@ import { join } from 'node:path';
 import { parse } from 'yaml';
 import { validateCatalogSource } from '../src/catalog-validation.js';
 import {
+  exerciseVideoEncodeArguments,
+  setExerciseVideo,
   uploadExerciseVideos,
   wranglerVideoUploader,
   type ExerciseVideoUploader,
@@ -324,6 +326,99 @@ test('the catalog CLI upload-videos command exits with the refusal before runnin
       assert.equal(error.code, 1);
       assert.match(error.stderr ?? '', /Refusing to upload: 1 file\(s\)/);
       assert.match(error.stderr ?? '', /- chest-press-machine\.mp4/);
+      return true;
+    });
+    assert.equal(await readFile(fixture.exercisesPath, 'utf8'), exercisesYAML);
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('set-video uploads a clip with any file name to the chosen exercise and links it', async () => {
+  const fixture = await makeFixture({});
+  const clip = join(fixture.root, 'machine-neutral-grip-row.mp4');
+  await writeFile(clip, 'chest press video');
+  const uploader = new FakeUploader();
+  try {
+    await setExerciseVideo({
+      source: fixture.source, exercise: 'machine-chest-press', file: clip, encode: false, uploader, log: silent(),
+    });
+
+    const key = `exercise-videos/machine-chest-press/${chestPressHash}.mp4`;
+    assert.deepEqual(uploader.puts, [`put ${key}`]);
+    const exercises = await readExercises(fixture.exercisesPath);
+    assert.equal(exercises[0].video_key, key);
+    assert.equal(exercises[1].video_key, undefined);
+    assert.equal(await readFile(clip, 'utf8'), 'chest press video');
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('set-video with encoding uploads the encoder output, not the master', async () => {
+  const fixture = await makeFixture({});
+  const master = join(fixture.root, 'master.mp4');
+  await writeFile(master, 'large master');
+  const uploader = new FakeUploader();
+  const encoded: string[] = [];
+  try {
+    await setExerciseVideo({
+      source: fixture.source, exercise: 'machine-chest-press', file: master, encode: true, uploader, log: silent(),
+      encoder: async (input, output) => {
+        encoded.push(input);
+        await writeFile(output, 'chest press video');
+      },
+    });
+
+    assert.deepEqual(encoded, [master]);
+    const object = uploader.objects.get(`exercise-videos/machine-chest-press/${chestPressHash}.mp4`);
+    assert.equal(object?.bytes.toString('utf8'), 'chest press video');
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('set-video refuses an unknown exercise key before encoding or uploading', async () => {
+  const fixture = await makeFixture({});
+  const clip = join(fixture.root, 'clip.mp4');
+  await writeFile(clip, 'video');
+  const uploader = new FakeUploader();
+  try {
+    await assert.rejects(setExerciseVideo({
+      source: fixture.source, exercise: 'chest-press-machine', file: clip, encode: true, uploader, log: silent(),
+      encoder: async () => assert.fail('encoder must not run'),
+    }), /Unknown exercise key "chest-press-machine"/);
+    assert.deepEqual(uploader.calls, []);
+    assert.equal(await readFile(fixture.exercisesPath, 'utf8'), exercisesYAML);
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('exercise videos are encoded at 720p H.264 CRF 26 without audio and with a front index', () => {
+  const args = exerciseVideoEncodeArguments('in.mp4', 'out.mp4');
+  assert.deepEqual(args.slice(args.indexOf('-i'), args.indexOf('-i') + 2), ['-i', 'in.mp4']);
+  for (const [flag, value] of [['-vf', 'scale=-2:720'], ['-c:v', 'libx264'], ['-crf', '26'], ['-movflags', '+faststart']]) {
+    assert.equal(args[args.indexOf(flag) + 1], value);
+  }
+  assert.ok(args.includes('-an'));
+  assert.equal(args.at(-1), 'out.mp4');
+});
+
+test('the catalog CLI set-video command with --publish stops on missing credentials before uploading', async () => {
+  const fixture = await makeFixture({});
+  const clip = join(fixture.root, 'clip.mp4');
+  await writeFile(clip, 'video');
+  try {
+    await assert.rejects(promisify(execFile)(process.execPath, [
+      '--import', 'tsx', 'scripts/catalog.ts', 'set-video', '--source', fixture.source,
+      '--exercise', 'machine-chest-press', '--file', clip, '--publish', 'development',
+    ], {
+      cwd: process.cwd(),
+      env: { ...process.env, ONESET_CATALOG_API_DEVELOPMENT: '', ONESET_CATALOG_PUBLISH_TOKEN_DEVELOPMENT: '' },
+    }), (error: { code?: number; stderr?: string }) => {
+      assert.equal(error.code, 1);
+      assert.match(error.stderr ?? '', /Set ONESET_CATALOG_API_DEVELOPMENT and its publisher token/);
       return true;
     });
     assert.equal(await readFile(fixture.exercisesPath, 'utf8'), exercisesYAML);

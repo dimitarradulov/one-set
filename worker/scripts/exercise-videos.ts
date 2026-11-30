@@ -1,6 +1,7 @@
 import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { copyFile, mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
@@ -47,6 +48,8 @@ export interface UploadVideosOptions {
   dryRun: boolean;
   uploader: ExerciseVideoUploader;
   log?: (line: string) => void;
+  /** Print the regenerate/preview/publish reminder after writing keys. Defaults to true. */
+  suggestNextSteps?: boolean;
 }
 
 function validationFailure(errors: string[]): Error {
@@ -179,11 +182,77 @@ export async function uploadExerciseVideos(options: UploadVideosOptions): Promis
   if (keyChanges.length > 0) {
     await writeFile(exercisesPath, updatedText);
     log(`Wrote ${keyChanges.length} video_key value(s) to ${exercisesPath}.`);
-    log('Next: regenerate the bundled catalog with `npm run catalog -- generate-bundled`, then preview and publish.');
+    if (options.suggestNextSteps !== false) log('Next: regenerate the bundled catalog with `npm run catalog -- generate-bundled`, then preview and publish.');
   } else {
     log('The catalog source already links every video; nothing to write.');
   }
   return { uploaded: uploads.map(video => video.key), skipped, keyChanges };
+}
+
+/**
+ * ffmpeg settings that produced the existing exercise video encodes: 720p H.264 High at CRF 26,
+ * no audio, with the index at the front so playback can start before the download finishes.
+ */
+export function exerciseVideoEncodeArguments(master: string, output: string): string[] {
+  return [
+    '-v', 'error', '-y', '-i', master,
+    '-vf', 'scale=-2:720', '-c:v', 'libx264', '-preset', 'slow', '-crf', '26', '-pix_fmt', 'yuv420p',
+    '-an', '-movflags', '+faststart', output,
+  ];
+}
+
+/** Encodes a master clip into an upload-ready exercise video. */
+export type ExerciseVideoEncoder = (master: string, output: string) => Promise<void>;
+
+export const ffmpegVideoEncoder: ExerciseVideoEncoder = (master, output) => new Promise((resolve, reject) => {
+  const child = spawn('ffmpeg', exerciseVideoEncodeArguments(master, output), { stdio: ['ignore', 'ignore', 'pipe'] });
+  const chunks: Buffer[] = [];
+  child.stderr.on('data', chunk => chunks.push(Buffer.from(chunk)));
+  child.on('error', error => reject(new Error(`Could not run ffmpeg (is it installed?): ${error.message}`)));
+  child.on('close', code => code === 0
+    ? resolve()
+    : reject(new Error(`ffmpeg failed to encode ${master}:\n${Buffer.concat(chunks).toString('utf8').trim()}`)));
+});
+
+export interface SetExerciseVideoOptions {
+  /** Catalog source directory containing exercises.yaml and programs/. */
+  source: string;
+  /** Catalog exercise key that should show the video. */
+  exercise: string;
+  /** The clip. Any file name works; it is staged as `<exercise>.mp4`. */
+  file: string;
+  /** Encode `file` as a master clip first; otherwise upload it as already encoded. */
+  encode: boolean;
+  uploader: ExerciseVideoUploader;
+  encoder?: ExerciseVideoEncoder;
+  log?: (line: string) => void;
+}
+
+/**
+ * Puts one clip on one exercise: optionally encodes it, uploads it to its content-addressed key and
+ * writes the exercise's `video_key`. The clip's own file name does not matter.
+ */
+export async function setExerciseVideo(options: SetExerciseVideoOptions): Promise<UploadVideosResult> {
+  const exercisesPath = join(options.source, 'exercises.yaml');
+  const known = exerciseObjects(parseExercises(await readFile(exercisesPath, 'utf8'), exercisesPath), exercisesPath)
+    .some(exercise => exercise.key === options.exercise);
+  if (!known) throw new Error(`Unknown exercise key "${options.exercise}"; use a key from ${exercisesPath}.`);
+  const staging = await mkdtemp(join(tmpdir(), 'oneset-set-video-'));
+  try {
+    const staged = join(staging, `${options.exercise}.mp4`);
+    if (options.encode) {
+      (options.log ?? console.log)(`Encoding ${options.file}...`);
+      await (options.encoder ?? ffmpegVideoEncoder)(options.file, staged);
+    } else {
+      await copyFile(options.file, staged);
+    }
+    return await uploadExerciseVideos({
+      source: options.source, videos: staging, dryRun: false, uploader: options.uploader, log: options.log,
+      suggestNextSteps: false,
+    });
+  } finally {
+    await rm(staging, { recursive: true, force: true });
+  }
 }
 
 export interface CommandResult {
