@@ -32,6 +32,7 @@ test('the authored programs generate the bundled catalog without losing prescrip
       'free-weight-full-body': 18,
       'machine-full-body': 22,
       'hit-upper-lower-rotation': 15,
+      'heavy-upper-mass': 12,
     };
     const programFiles = (await readdir('catalog/programs')).filter(file => file.endsWith('.yaml')).sort();
     assert.equal(programFiles.length, Object.keys(expectedCounts).length);
@@ -44,7 +45,7 @@ test('the authored programs generate the bundled catalog without losing prescrip
       assert.equal(program.workouts.flatMap(workout => workout.exercises).filter(slot => !slot.removed).length, expectedCounts[program.key]);
     }
     const workouts = programs.flatMap(program => program.workouts);
-    assert.equal(workouts.length, 36);
+    assert.equal(workouts.length, 38);
     assert.ok(workouts.every(workout => typeof workout.banner === 'string'));
     assert.deepEqual([...new Set(workouts.map(workout => workout.banner))].sort(), [
       'arms', 'back-pull', 'chest-push', 'general-gym', 'lower-body', 'shoulders', 'upper-body',

@@ -1,0 +1,66 @@
+key: heavy-upper-mass
+name: Heavy Upper Mass
+recommended_weeks: 8
+format: Back, Traps & Neck / Shoulders, Chest & Arms
+emphasis: Lifters who want a heavy, imposing upper body with thick traps, neck and upper back on two sessions
+  a week, leaving room for other training such as boxing. Visual goal is a big yoke over a thick chest,
+  rounded shoulders and strong forearms.
+workouts:
+  - key: heavy-upper-mass-back-traps-neck
+    name: Back, Traps & Neck
+    banner: back-pull
+    position: 1
+    exercises:
+      - key: heavy-upper-mass-back-traps-neck-conventional-deadlift
+        exercise: conventional-deadlift
+        position: 1
+        reps: {minimum: 5, maximum: 8}
+      - key: heavy-upper-mass-back-traps-neck-dumbbell-shrug
+        exercise: dumbbell-shrug
+        position: 2
+        reps: {minimum: 8, maximum: 12}
+      - key: heavy-upper-mass-back-traps-neck-close-grip-supinated-lat-pulldown
+        exercise: close-grip-supinated-lat-pulldown
+        position: 3
+        reps: {minimum: 6, maximum: 10}
+      - key: heavy-upper-mass-back-traps-neck-chest-supported-machine-row
+        exercise: chest-supported-machine-row
+        position: 4
+        reps: {minimum: 8, maximum: 12}
+      - key: heavy-upper-mass-back-traps-neck-machine-neck-extension
+        exercise: machine-neck-extension
+        position: 5
+        reps: {minimum: 12, maximum: 20}
+      - key: heavy-upper-mass-back-traps-neck-machine-neck-flexion
+        exercise: machine-neck-flexion
+        position: 6
+        reps: {minimum: 12, maximum: 20}
+  - key: heavy-upper-mass-shoulders-chest-arms
+    name: Shoulders, Chest & Arms
+    banner: shoulders
+    position: 2
+    exercises:
+      - key: heavy-upper-mass-shoulders-chest-arms-dumbbell-lateral-raise
+        exercise: dumbbell-lateral-raise
+        position: 1
+        reps: {minimum: 8, maximum: 12}
+      - key: heavy-upper-mass-shoulders-chest-arms-incline-machine-chest-press
+        exercise: incline-machine-chest-press
+        position: 2
+        reps: {minimum: 8, maximum: 12}
+      - key: heavy-upper-mass-shoulders-chest-arms-weighted-dip
+        exercise: weighted-dip
+        position: 3
+        reps: {minimum: 6, maximum: 10}
+      - key: heavy-upper-mass-shoulders-chest-arms-hammer-curl
+        exercise: hammer-curl
+        position: 4
+        reps: {minimum: 8, maximum: 12}
+      - key: heavy-upper-mass-shoulders-chest-arms-leg-press
+        exercise: leg-press
+        position: 5
+        reps: {minimum: 8, maximum: 12}
+      - key: heavy-upper-mass-shoulders-chest-arms-hanging-knee-raise
+        exercise: hanging-knee-raise
+        position: 6
+        reps: {minimum: 10, maximum: 15}

@@ -2216,6 +2216,133 @@ extension ProgramCatalog {
               ]
             )
         ], recommendedWeeks: 8, isOffered: true
+      ),
+      TrainingProgram(
+        id: "heavy-upper-mass", name: "Heavy Upper Mass",
+        format: "Back, Traps & Neck / Shoulders, Chest & Arms",
+        emphasis: "Lifters who want a heavy, imposing upper body with thick traps, neck and upper back on two sessions a week, leaving room for other training such as boxing. Visual goal is a big yoke over a thick chest, rounded shoulders and strong forearms.",
+        workouts: [
+            WorkoutTemplate(
+              id: "heavy-upper-mass-back-traps-neck", name: "Back, Traps & Neck",
+              banner: "back-pull",
+              exercises: [
+                  WorkoutExercise(
+                    id: "heavy-upper-mass-back-traps-neck-conventional-deadlift", exerciseKey: "conventional-deadlift",
+                    name: "Conventional Deadlift", repTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+                    instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing.",
+                    stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 180, defaultRepTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
+                    videoKey: "exercise-videos/conventional-deadlift/e3755d12c83d309ff27ff7366114145d796e0652ba25c0bddc00d51f2b5028d8.mp4"
+                  ),
+                  WorkoutExercise(
+                    id: "heavy-upper-mass-back-traps-neck-dumbbell-shrug", exerciseKey: "dumbbell-shrug",
+                    name: "Dumbbell Shrug", repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+                    instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing.",
+                    stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4"
+                  ),
+                  WorkoutExercise(
+                    id: "heavy-upper-mass-back-traps-neck-close-grip-supinated-lat-pulldown", exerciseKey: "close-grip-supinated-lat-pulldown",
+                    name: "Close-Grip Palms-Up Pulldown", repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+                    instructions: "Use a narrow underhand grip and keep your torso steady. Pull the bar toward your upper chest, then return under control.",
+                    stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 150, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+                    videoKey: nil
+                  ),
+                  WorkoutExercise(
+                    id: "heavy-upper-mass-back-traps-neck-chest-supported-machine-row", exerciseKey: "chest-supported-machine-row",
+                    name: "Chest-Supported Machine Row", repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+                    instructions: "Set the seat so you can reach the handles without losing chest support. Row by moving your elbows back, pause briefly, and return without lifting your chest.",
+                    stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+                    videoKey: nil
+                  ),
+                  WorkoutExercise(
+                    id: "heavy-upper-mass-back-traps-neck-machine-neck-extension", exerciseKey: "machine-neck-extension",
+                    name: "Machine Neck Extension", repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+                    instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing. Powerhouse guidance calls for conservative neck work, controlled repetitions, and modest loading.",
+                    stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+                    videoKey: nil
+                  ),
+                  WorkoutExercise(
+                    id: "heavy-upper-mass-back-traps-neck-machine-neck-flexion", exerciseKey: "machine-neck-flexion",
+                    name: "Machine Neck Flexion", repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+                    instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing. Powerhouse guidance calls for conservative neck work, controlled repetitions, and modest loading.",
+                    stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+                    videoKey: nil
+                  )
+              ]
+            ),
+            WorkoutTemplate(
+              id: "heavy-upper-mass-shoulders-chest-arms", name: "Shoulders, Chest & Arms",
+              banner: "shoulders",
+              exercises: [
+                  WorkoutExercise(
+                    id: "heavy-upper-mass-shoulders-chest-arms-dumbbell-lateral-raise", exerciseKey: "dumbbell-lateral-raise",
+                    name: "Dumbbell Lateral Raise", repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+                    instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing.",
+                    stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
+                    videoKey: "exercise-videos/dumbbell-lateral-raise/6c5a45038bd61fb22911acc32cb4c23dce8e72f6f123ee7378cda07a5bb3742b.mp4"
+                  ),
+                  WorkoutExercise(
+                    id: "heavy-upper-mass-shoulders-chest-arms-incline-machine-chest-press", exerciseKey: "incline-machine-chest-press",
+                    name: "Incline Machine Chest Press", repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+                    instructions: "Adjust the seat so the handles begin beside your upper chest. Keep your back supported and press through a controlled range without bouncing.",
+                    stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 180, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+                    videoKey: "exercise-videos/incline-machine-chest-press/29d938f513f04fb1b01b55da4e1b7272ef4889f10efedc11f9f13197f5abad72.mp4"
+                  ),
+                  WorkoutExercise(
+                    id: "heavy-upper-mass-shoulders-chest-arms-weighted-dip", exerciseKey: "weighted-dip",
+                    name: "Weighted Dip", repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+                    instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing.",
+                    stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+                    videoKey: nil
+                  ),
+                  WorkoutExercise(
+                    id: "heavy-upper-mass-shoulders-chest-arms-hammer-curl", exerciseKey: "hammer-curl",
+                    name: "Hammer Curl", repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+                    instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing.",
+                    stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+                    videoKey: "exercise-videos/hammer-curl/25bbab701291e066a0f1cd5191316e88d35c57e08a2e13b256b9272457aec36a.mp4"
+                  ),
+                  WorkoutExercise(
+                    id: "heavy-upper-mass-shoulders-chest-arms-leg-press", exerciseKey: "leg-press",
+                    name: "Leg Press", repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+                    instructions: "Place your feet in a comfortable stance and lower the platform only as far as your pelvis stays supported. Press through the whole foot without bouncing or forcefully locking your knees.",
+                    stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 210, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
+                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4"
+                  ),
+                  WorkoutExercise(
+                    id: "heavy-upper-mass-shoulders-chest-arms-hanging-knee-raise", exerciseKey: "hanging-knee-raise",
+                    name: "Hanging Knee Raise", repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+                    instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing.",
+                    stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
+                    videoKey: "exercise-videos/hanging-knee-raise/c2324a35942040eef1853c093ce0bc243806aad723dcbbc09807b212566e8ad9.mp4"
+                  )
+              ]
+            )
+        ], recommendedWeeks: 8, isOffered: true
       )
   ], bundledExercises: unassignedBundledExercises) }
 
