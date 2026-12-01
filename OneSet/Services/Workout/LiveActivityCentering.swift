@@ -63,17 +63,17 @@ final class SystemLiveActivityCenter: LiveActivityCentering {
 
   // Looked up off the main actor because Activity's async methods are not isolated to it.
   private nonisolated static func updateActivity(id: String, content: SessionLiveActivityContent) async {
-    guard let activity = Activity<SessionActivityAttributes>.activities.first(where: { $0.id == id }) else {
-      return
-    }
+    guard let activity = activity(id: id) else { return }
     await activity.update(ActivityContent(state: content.state, staleDate: content.staleDate))
   }
 
   private nonisolated static func endActivity(id: String) async {
-    guard let activity = Activity<SessionActivityAttributes>.activities.first(where: { $0.id == id }) else {
-      return
-    }
+    guard let activity = activity(id: id) else { return }
     await activity.end(nil, dismissalPolicy: .immediate)
+  }
+
+  private nonisolated static func activity(id: String) -> Activity<SessionActivityAttributes>? {
+    Activity<SessionActivityAttributes>.activities.first { $0.id == id }
   }
 }
 
