@@ -121,6 +121,19 @@ struct WorkoutSession: Codable, Hashable, Identifiable, Sendable {
   private(set) var originalExercises: [Exercise]?
   private(set) var startingExerciseKeys: [String: String]?
 
+  /// Exercises with a logged set, the count the session shows as completed (for example 3/7). It
+  /// counts exercises, not sets: `setEntries` holds one entry per exercise slot, and each exercise
+  /// in a superset has its own slot, so a pair counts as two exercises once both are logged.
+  var completedExerciseCount: Int {
+    setEntries.values.filter { $0.completedAt != nil }.count
+  }
+
+  /// The running rest's deadline, or nil when no rest is anchored to an exercise. A deadline
+  /// without a rest slot is not an active rest.
+  var activeRestDeadline: Date? {
+    restSlotID == nil ? nil : restDeadline
+  }
+
   var newSubstitutions: [Exercise] {
     exercises.filter { exercise in
       guard let startingKey = startingExerciseKeys?[exercise.slotID] else { return false }

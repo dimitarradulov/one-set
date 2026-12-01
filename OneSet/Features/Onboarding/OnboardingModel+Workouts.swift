@@ -1,6 +1,26 @@
 import Foundation
 
 extension OnboardingModel {
+  /// Feeds everything that mirrors the active session outside the screen: the rest alert and the
+  /// Session Live Activity.
+  func notifyOutsideSurfaces(of previous: WorkoutSession?) {
+    let session = activeWorkoutSession
+    let previousDeadline = previous?.activeRestDeadline
+    let deadline = session?.activeRestDeadline
+    if previousDeadline != deadline || previous?.id != session?.id {
+      restAlerts?.restDeadlineChanged(deadline)
+    }
+    sessionLiveActivity?.sessionChanged(session)
+  }
+
+  /// Called at launch and when OneSet returns to the foreground. Waits until the active session has
+  /// been read for the signed-in account: before that, a missing session only means it has not
+  /// loaded yet, and the activity must not be ended for it. The first load feeds the activity itself.
+  func reconcileSessionLiveActivity() {
+    guard resolvedAccountID != nil else { return }
+    sessionLiveActivity?.reconcile(activeWorkoutSession)
+  }
+
   func previewWorkout(programID: TrainingProgram.ID, workoutID: WorkoutTemplate.ID, week: Int? = nil) {
     guard selectedProgramID == programID,
           let program = catalog.program(id: programID),

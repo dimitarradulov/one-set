@@ -4,6 +4,7 @@ import ClerkKit
 @main
 struct OneSetApp: App {
   private let restAlerts: RestAlertsModel
+  private let sessionLiveActivity: SessionLiveActivityModel
   @State private var onboarding: OnboardingModel
   @State private var authentication: AuthenticationModel
   @State private var subscriptionSettings: SubscriptionSettingsModel
@@ -26,6 +27,8 @@ struct OneSetApp: App {
     let launch = AppLaunchConfiguration(arguments: arguments)
     let restAlerts = Self.makeRestAlerts(launch: launch)
     self.restAlerts = restAlerts
+    let sessionLiveActivity = Self.makeSessionLiveActivity()
+    self.sessionLiveActivity = sessionLiveActivity
     let model = OnboardingModel(
       catalog: dependencies.catalog,
       setupService: dependencies.accountSetup,
@@ -40,6 +43,7 @@ struct OneSetApp: App {
       progressStore: dependencies.onboardingProgress,
       workoutRepositoryFactory: dependencies.workoutRepositoryFactory,
       restAlerts: restAlerts,
+      sessionLiveActivity: sessionLiveActivity,
       initialPath: launch.onboardingPath,
       initialSelectedProgramID: launch.selectedProgramID,
       initialProgramPath: launch.programPath,
@@ -78,6 +82,15 @@ struct OneSetApp: App {
     return RestAlertsModel(center: SystemNotificationCenter(), store: UserDefaultsRestAlertsPreferenceStore())
   }
 
+  private static func makeSessionLiveActivity() -> SessionLiveActivityModel {
+    #if DEBUG
+    if ProcessInfo.processInfo.environment["ONESET_UI_TEST_ID"] != nil {
+      return SessionLiveActivityModel(center: InertLiveActivityCenter())
+    }
+    #endif
+    return SessionLiveActivityModel(center: SystemLiveActivityCenter())
+  }
+
   /// Tells the account owner about account changes and confirmed sign-outs, and lets it finish a
   /// purchase before an explicit sign-out changes identity.
   private static func connect(_ model: OnboardingModel, to accounts: (any SubscriptionAccountSelecting)?) {
@@ -110,7 +123,8 @@ struct OneSetApp: App {
         paywallApproval: dependencies.paywallApproval,
         progressStore: dependencies.onboardingProgress,
         workoutRepositoryFactory: dependencies.workoutRepositoryFactory,
-        restAlerts: restAlerts
+        restAlerts: restAlerts,
+        sessionLiveActivity: sessionLiveActivity
       )
       onboarding.accountDeletion = dependencies.accountDeletion
       onboarding.exerciseVideos = dependencies.exerciseVideos
@@ -136,7 +150,8 @@ struct OneSetApp: App {
         paywallApproval: dependencies.paywallApproval,
         progressStore: dependencies.onboardingProgress,
         workoutRepositoryFactory: dependencies.workoutRepositoryFactory,
-        restAlerts: restAlerts
+        restAlerts: restAlerts,
+        sessionLiveActivity: sessionLiveActivity
       )
       onboarding.accountDeletion = dependencies.accountDeletion
       onboarding.exerciseVideos = dependencies.exerciseVideos
@@ -169,13 +184,19 @@ struct OneSetApp: App {
       .id(ObjectIdentifier(authentication))
       .tint(OneSetColors.accent)
       .task { await restAlerts.load() }
+      .task { onboarding.reconcileSessionLiveActivity() }
       .environment(Clerk.shared)
       .onChange(of: authentication.signedInUser?.id) { _, accountID in
         // Clerk lost or changed identity: drop the old account's access right away.
         if accountID != subscriptionAccounts?.selection?.accountID { subscriptionAccounts?.selectAccount(nil) }
       }
       .onChange(of: scenePhase) { _, phase in
-        if phase == .active { subscriptionAccounts?.appDidReturnToForeground() }
+        if phase == .active {
+          subscriptionAccounts?.appDidReturnToForeground()
+          onboarding.reconcileSessionLiveActivity()
+        } else if phase == .background {
+          sessionLiveActivity.appDidEnterBackground()
+        }
       }
       #if DEBUG
       .task {

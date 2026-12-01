@@ -12,6 +12,9 @@ enum OneSetTypography {
   static let caption = custom("Montserrat-Regular", size: 12, relativeTo: .caption, fallback: .default)
   static let metric = custom("Montserrat-Medium", size: 20, relativeTo: .title3, fallback: .default)
     .monospacedDigit()
+  /// The large timer in a Live Activity, where the number is the whole point.
+  static let metricLarge = custom("Montserrat-Medium", size: 36, relativeTo: .largeTitle, fallback: .default)
+    .monospacedDigit()
   static let button = custom("Montserrat-Medium", size: 16, relativeTo: .body, fallback: .default)
 
   private static func custom(
