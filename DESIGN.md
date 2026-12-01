@@ -91,6 +91,7 @@ Bebas Neue gives OneSet a condensed athletic display voice. Montserrat provides 
 | `label` | Montserrat | 14 | Medium | 20 | Form/component labels |
 | `caption` | Montserrat | 12 | Regular | 16 | Metadata and secondary status |
 | `metric` | Montserrat | 20 | Medium | Weight, reps, timer, important workout values |
+| `metric.large` | Montserrat | 36 | Medium | Live Activity timer and exercise count, where the number is the whole point |
 | `button` | Montserrat | 16 | Medium | 20 | Buttons |
 
 ### Typography rules
@@ -444,7 +445,7 @@ Rest is secondary to logging and must not lock the screen.
 
 Shown on the Lock Screen and in the Dynamic Island for the whole active session (FR-29). Display only.
 
-- **Resting:** the rest countdown is the dominant element in `metric` style, with the workout name and completed count (e.g. 3/7) secondary.
+- **Resting:** the rest countdown is the dominant element in `metric.large` style, with the workout name and completed count (e.g. 3/7) secondary.
 - **Not resting:** session duration counts up in the same position, with the same secondary line.
 - **Rest complete:** replaces the countdown with “Rest complete” after the deadline passes while OneSet is in the background, until OneSet is next opened.
 - Never name a current or next exercise; exercises may be logged out of order.

@@ -97,17 +97,14 @@ final class OnboardingModel {
   private let waitForSessionUploadRetry: @MainActor (TimeInterval) async throws -> Void
   let workoutRepositoryFactory: (@MainActor () throws -> WorkoutRepository)?
   let restAlerts: RestAlertsModel?
+  let sessionLiveActivity: SessionLiveActivityModel?
   var activeWorkoutSession: WorkoutSession? {
     didSet {
       if oldValue?.id != activeWorkoutSession?.id {
         workoutDraftSaves.cancel()
         workoutDraftSaves = WorkoutDraftSaves()
       }
-      let previousDeadline = oldValue?.restSlotID == nil ? nil : oldValue?.restDeadline
-      let deadline = activeWorkoutSession?.restSlotID == nil ? nil : activeWorkoutSession?.restDeadline
-      if previousDeadline != deadline || oldValue?.id != activeWorkoutSession?.id {
-        restAlerts?.restDeadlineChanged(deadline)
-      }
+      notifyOutsideSurfaces(of: oldValue)
     }
   }
   var workoutDraftSaves = WorkoutDraftSaves()
@@ -166,6 +163,7 @@ final class OnboardingModel {
     workoutRepository: WorkoutRepository? = nil,
     workoutRepositoryFactory: (@MainActor () throws -> WorkoutRepository)? = nil,
     restAlerts: RestAlertsModel? = nil,
+    sessionLiveActivity: SessionLiveActivityModel? = nil,
     initialPath: [OnboardingRoute] = [],
     initialSelectedProgramID: TrainingProgram.ID? = nil,
     initialProgramPath: [OnboardingRoute] = [],
@@ -182,6 +180,7 @@ final class OnboardingModel {
     self.progressStore = progressStore
     self.workoutRepositoryFactory = workoutRepositoryFactory
     self.restAlerts = restAlerts
+    self.sessionLiveActivity = sessionLiveActivity
     self.completedSessionUploadService = completedSessionUploadService
     self.sessionHistoryService = sessionHistoryService
     self.subscriptionAccess = subscriptionAccess

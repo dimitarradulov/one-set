@@ -163,7 +163,7 @@ struct WorkoutRecordingScreen: View {
   }
 
   private var finishReview: some View {
-    let completed = session.setEntries.values.filter { $0.completedAt != nil }.count
+    let completed = session.completedExerciseCount
     return VStack(alignment: .leading, spacing: 18) {
       Text("Finish workout")
         .font(OneSetTypography.h1)

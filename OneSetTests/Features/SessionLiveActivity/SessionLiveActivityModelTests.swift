@@ -1,0 +1,190 @@
+import Foundation
+import Testing
+@testable import OneSet
+
+@MainActor
+final class FakeLiveActivityCenter: LiveActivityCentering {
+  enum Request: Equatable {
+    case start(SessionActivityAttributes, SessionLiveActivityContent)
+    case update(id: String, SessionLiveActivityContent)
+    case end(id: String)
+  }
+
+  struct Refused: Error {}
+
+  private(set) var requests: [Request] = []
+  private(set) var running: [LiveActivitySnapshot] = []
+  var refusesStart = false
+  private var counter = 0
+
+  func activities() -> [LiveActivitySnapshot] { running }
+
+  func start(_ attributes: SessionActivityAttributes, content: SessionLiveActivityContent) throws -> String {
+    requests.append(.start(attributes, content))
+    if refusesStart { throw Refused() }
+    counter += 1
+    let id = "activity-\(counter)"
+    running.append(LiveActivitySnapshot(id: id, sessionID: attributes.sessionID, content: content))
+    return id
+  }
+
+  func update(id: String, content: SessionLiveActivityContent) async {
+    requests.append(.update(id: id, content))
+    if let index = running.firstIndex(where: { $0.id == id }) {
+      running[index] = LiveActivitySnapshot(id: id, sessionID: running[index].sessionID, content: content)
+    }
+  }
+
+  func end(id: String) async {
+    requests.append(.end(id: id))
+    running.removeAll { $0.id == id }
+  }
+}
+
+@MainActor
+struct SessionLiveActivityModelTests {
+  private let startedAt = Date(timeIntervalSince1970: 1_800_000_000)
+
+  private func makeSession(
+    id: UUID = UUID(), name: String = "Upper A", exercises: Int = 7, completed: Int = 0
+  ) -> WorkoutSession {
+    let list = (0..<exercises).map { index in
+      WorkoutSession.Exercise(
+        slotID: "slot-\(index)", exerciseKey: "key-\(index)", name: "Exercise \(index)", order: index,
+        repTarget: RepTarget(minimum: 6, maximum: 10), instructions: "", stoppingGuidance: "",
+        warmupGuidance: "", restSeconds: 120, videoKey: nil
+      )
+    }
+    var session = WorkoutSession(
+      id: id, accountID: "user", cycleID: UUID(), programID: "program", resolvedProgramName: "Program",
+      week: 1, workoutID: "workout", dayNumber: 1, workoutName: name, startedAt: startedAt,
+      finishedAt: startedAt, note: nil, exercises: list, setEntries: [:], weightUnit: .kilograms
+    )
+    for index in 0..<completed {
+      session.setEntries["slot-\(index)"] = .init(
+        weightInput: "50", repsInput: "8", completedAt: startedAt.addingTimeInterval(60))
+    }
+    return session
+  }
+
+  private func settle() async {
+    for _ in 0..<20 { await Task.yield() }
+  }
+
+  private func content(_ completed: Int, of total: Int = 7) -> SessionLiveActivityContent {
+    SessionLiveActivityContent(
+      state: .init(completedExercises: completed, totalExercises: total, restDeadline: nil), staleDate: nil)
+  }
+
+  @Test
+  func startingASessionStartsOneActivityWithItsDetails() async {
+    let center = FakeLiveActivityCenter()
+    let model = SessionLiveActivityModel(center: center)
+    let session = makeSession(completed: 3)
+    model.sessionChanged(session)
+    await settle()
+    let attributes = SessionActivityAttributes(sessionID: session.id, workoutName: "Upper A", startedAt: startedAt)
+    #expect(center.requests == [.start(attributes, content(3))])
+  }
+
+  @Test
+  func loggingASetUpdatesTheCompletedCount() async {
+    let center = FakeLiveActivityCenter()
+    let model = SessionLiveActivityModel(center: center)
+    let id = UUID()
+    model.sessionChanged(makeSession(id: id))
+    await settle()
+    model.sessionChanged(makeSession(id: id, completed: 1))
+    await settle()
+    #expect(center.requests.suffix(1) == [.update(id: "activity-1", content(1))])
+    #expect(center.requests.count == 2)
+  }
+
+  @Test
+  func undoingASetLowersTheCompletedCount() async {
+    let center = FakeLiveActivityCenter()
+    let model = SessionLiveActivityModel(center: center)
+    let id = UUID()
+    model.sessionChanged(makeSession(id: id, completed: 2))
+    await settle()
+    model.sessionChanged(makeSession(id: id, completed: 1))
+    await settle()
+    #expect(center.requests.last == .update(id: "activity-1", content(1)))
+  }
+
+  @Test
+  func changesThatLeaveTheContentAloneSendNothing() async {
+    let center = FakeLiveActivityCenter()
+    let model = SessionLiveActivityModel(center: center)
+    let session = makeSession(completed: 1)
+    model.sessionChanged(session)
+    await settle()
+    model.sessionChanged(session)
+    await settle()
+    #expect(center.requests.count == 1)
+  }
+
+  @Test
+  func finishingOrDiscardingEndsTheActivity() async {
+    let center = FakeLiveActivityCenter()
+    let model = SessionLiveActivityModel(center: center)
+    model.sessionChanged(makeSession())
+    await settle()
+    model.sessionChanged(nil)
+    await settle()
+    #expect(center.requests.last == .end(id: "activity-1"))
+    #expect(center.running.isEmpty)
+  }
+
+  @Test
+  func aDifferentSessionEndsTheOldActivityAndStartsANewOne() async {
+    let center = FakeLiveActivityCenter()
+    let model = SessionLiveActivityModel(center: center)
+    model.sessionChanged(makeSession(name: "Upper A"))
+    await settle()
+    model.sessionChanged(makeSession(name: "Lower B"))
+    await settle()
+    #expect(center.running.count == 1)
+    #expect(center.running.first?.id == "activity-2")
+    #expect(center.requests.contains(.end(id: "activity-1")))
+  }
+
+  @Test
+  func aRefusedStartLeavesTrainingUnaffectedAndIsNotRetriedEveryChange() async {
+    let center = FakeLiveActivityCenter()
+    center.refusesStart = true
+    let model = SessionLiveActivityModel(center: center)
+    let id = UUID()
+    model.sessionChanged(makeSession(id: id))
+    await settle()
+    model.sessionChanged(makeSession(id: id, completed: 1))
+    await settle()
+    model.sessionChanged(nil)
+    await settle()
+    #expect(center.requests.count == 1)
+    #expect(center.running.isEmpty)
+  }
+
+  @Test
+  func rapidChangesSettleOnTheLatestContentWithOneActivity() async {
+    let center = FakeLiveActivityCenter()
+    let model = SessionLiveActivityModel(center: center)
+    let id = UUID()
+    for completed in 0...4 { model.sessionChanged(makeSession(id: id, completed: completed)) }
+    await settle()
+    #expect(center.running.map(\.content) == [content(4)])
+  }
+
+  @Test
+  func anActivityAlreadyShowingForTheSessionIsReusedInsteadOfDuplicated() async {
+    let center = FakeLiveActivityCenter()
+    let session = makeSession()
+    let attributes = SessionActivityAttributes(sessionID: session.id, workoutName: "Upper A", startedAt: startedAt)
+    _ = try? center.start(attributes, content: content(0))
+    let model = SessionLiveActivityModel(center: center)
+    model.sessionChanged(makeSession(id: session.id, completed: 2))
+    await settle()
+    #expect(center.running.count == 1)
+    #expect(center.requests.last == .update(id: "activity-1", content(2)))
+  }
+}

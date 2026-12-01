@@ -12,6 +12,7 @@
 		B488DEC2306FCC5700D6A32F /* ClerkKit in Frameworks */ = {isa = PBXBuildFile; productRef = B488DEC1306FCC5700D6A32F /* ClerkKit */; };
 		E00000000000000000000003 /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = E00000000000000000000002 /* RevenueCat */; };
 		E00000000000000000000005 /* RevenueCatUI in Frameworks */ = {isa = PBXBuildFile; productRef = E00000000000000000000004 /* RevenueCatUI */; };
+		F10000000000000000000010 /* OneSetLiveActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* OneSetLiveActivity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -29,10 +30,32 @@
 			remoteGlobalIDString = A10000000000000000000006;
 			remoteInfo = OneSet;
 		};
+		F10000000000000000000008 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1000000000000000000000A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F10000000000000000000004;
+			remoteInfo = OneSetLiveActivity;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F10000000000000000000011 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F10000000000000000000010 /* OneSetLiveActivity.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		A10000000000000000000005 /* OneSet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OneSet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F10000000000000000000001 /* OneSetLiveActivity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OneSetLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		B20000000000000000000001 /* OneSetUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OneSetUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		B4613AF230B1C3F000716E1F /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		C30000000000000000000001 /* OneSetTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OneSetTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -51,6 +74,8 @@
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A10000000000000000000001 /* OneSet */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (A100000000000000000000FE /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = OneSet; sourceTree = "<group>"; };
+		F10000000000000000000002 /* OneSetLiveActivity */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = OneSetLiveActivity; sourceTree = "<group>"; };
+		F10000000000000000000003 /* OneSetShared */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = OneSetShared; sourceTree = "<group>"; };
 		B20000000000000000000002 /* OneSetUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = OneSetUITests; sourceTree = "<group>"; };
 		C30000000000000000000002 /* OneSetTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = OneSetTests; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -64,6 +89,13 @@
 				B488DEC2306FCC5700D6A32F /* ClerkKit in Frameworks */,
 				E00000000000000000000003 /* RevenueCat in Frameworks */,
 				E00000000000000000000005 /* RevenueCatUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F10000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -88,6 +120,8 @@
 			isa = PBXGroup;
 			children = (
 				A10000000000000000000001 /* OneSet */,
+				F10000000000000000000002 /* OneSetLiveActivity */,
+				F10000000000000000000003 /* OneSetShared */,
 				B20000000000000000000002 /* OneSetUITests */,
 				C30000000000000000000002 /* OneSetTests */,
 				B4613AF230B1C3F000716E1F /* AppIcon.icon */,
@@ -99,6 +133,7 @@
 			isa = PBXGroup;
 			children = (
 				A10000000000000000000005 /* OneSet.app */,
+				F10000000000000000000001 /* OneSetLiveActivity.appex */,
 				B20000000000000000000001 /* OneSetUITests.xctest */,
 				C30000000000000000000001 /* OneSetTests.xctest */,
 			);
@@ -116,13 +151,16 @@
 				A10000000000000000000002 /* Frameworks */,
 				A10000000000000000000008 /* Resources */,
 				A10000000000000000000009 /* Sources */,
+				F10000000000000000000011 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				F10000000000000000000009 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				A10000000000000000000001 /* OneSet */,
+				F10000000000000000000003 /* OneSetShared */,
 			);
 			name = OneSet;
 			packageProductDependencies = (
@@ -134,6 +172,27 @@
 			productName = OneSet;
 			productReference = A10000000000000000000005 /* OneSet.app */;
 			productType = "com.apple.product-type.application";
+		};
+		F10000000000000000000004 /* OneSetLiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1000000000000000000000C /* Build configuration list for PBXNativeTarget "OneSetLiveActivity" */;
+			buildPhases = (
+				F10000000000000000000006 /* Sources */,
+				F10000000000000000000005 /* Frameworks */,
+				F10000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F10000000000000000000002 /* OneSetLiveActivity */,
+				F10000000000000000000003 /* OneSetShared */,
+			);
+			name = OneSetLiveActivity;
+			productName = OneSetLiveActivity;
+			productReference = F10000000000000000000001 /* OneSetLiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 		B20000000000000000000004 /* OneSetUITests */ = {
 			isa = PBXNativeTarget;
@@ -187,6 +246,9 @@
 					A10000000000000000000006 = {
 						CreatedOnToolsVersion = 27.0;
 					};
+					F10000000000000000000004 = {
+						CreatedOnToolsVersion = 27.0;
+					};
 					B20000000000000000000004 = {
 						CreatedOnToolsVersion = 27.0;
 						TestTargetID = A10000000000000000000006;
@@ -213,6 +275,7 @@
 			projectRoot = "";
 			targets = (
 				A10000000000000000000006 /* OneSet */,
+				F10000000000000000000004 /* OneSetLiveActivity */,
 				B20000000000000000000004 /* OneSetUITests */,
 				C30000000000000000000004 /* OneSetTests */,
 			);
@@ -225,6 +288,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				B4613AF330B1C3F000716E1F /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F10000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -275,6 +345,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F10000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -287,6 +364,11 @@
 			isa = PBXTargetDependency;
 			target = A10000000000000000000006 /* OneSet */;
 			targetProxy = C30000000000000000000008 /* PBXContainerItemProxy */;
+		};
+		F10000000000000000000009 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F10000000000000000000004 /* OneSetLiveActivity */;
+			targetProxy = F10000000000000000000008 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -442,6 +524,56 @@
 			};
 			name = Release;
 		};
+		F1000000000000000000000A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SR65MNSHRM;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/LiveActivity-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oneset.OneSet.LiveActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F1000000000000000000000B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SR65MNSHRM;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/LiveActivity-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oneset.OneSet.LiveActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -477,6 +609,15 @@
 			buildConfigurations = (
 				C30000000000000000000009 /* Debug */,
 				C3000000000000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F1000000000000000000000C /* Build configuration list for PBXNativeTarget "OneSetLiveActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1000000000000000000000A /* Debug */,
+				F1000000000000000000000B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

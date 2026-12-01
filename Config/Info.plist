@@ -29,6 +29,8 @@
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>ClerkPublishableKey</key>
 	<string>$(CLERK_PUBLISHABLE_KEY)</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
 	<key>OneSetAPIBaseURL</key>
 	<string>$(ONESET_API_BASE_URL)</string>
 	<key>OneSetMediaBaseURL</key>
