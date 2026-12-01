@@ -65,6 +65,12 @@ struct OneSetApp: App {
 
   private static func makeRestAlerts() -> RestAlertsModel {
     #if DEBUG
+    if ProcessInfo.processInfo.arguments.contains("--ui-main-settings-rest-alerts-time-sensitive-off") {
+      return RestAlertsModel(
+        center: InertNotificationCenter(granted: true, allowsTimeSensitive: false),
+        store: InMemoryRestAlertsPreferenceStore(isEnabled: true)
+      )
+    }
     if ProcessInfo.processInfo.environment["ONESET_UI_TEST_ID"] != nil {
       return RestAlertsModel(center: InertNotificationCenter(), store: InMemoryRestAlertsPreferenceStore())
     }

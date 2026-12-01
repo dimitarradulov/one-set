@@ -59,7 +59,7 @@ struct AppLaunchConfiguration {
       || Self.subscriptionSettingsRoute(arguments: arguments) != nil
       || arguments.contains("--ui-main-workout-gated")
       || arguments.contains("--ui-main-settings-units") || arguments.contains("--ui-main-exercise-detail")
-      || arguments.contains("--ui-main-settings-rest-alerts")
+      || arguments.containsAny("--ui-main-settings-rest-alerts", "--ui-main-settings-rest-alerts-time-sensitive-off")
       || arguments.contains("--ui-setup-cycle-conflict")
       || arguments.contains("--ui-session-signout-confirmation")
       || arguments.contains("--ui-session-signout-error")
@@ -81,7 +81,9 @@ struct AppLaunchConfiguration {
     selectedMainTab = Self.mainTab(arguments: arguments, hasSettingsRoute: settingsRoute != nil)
     if arguments.contains("--ui-main-settings-units") {
       settingsPath = [.units]
-    } else if arguments.contains("--ui-main-settings-rest-alerts") {
+    } else if arguments.containsAny(
+      "--ui-main-settings-rest-alerts", "--ui-main-settings-rest-alerts-time-sensitive-off"
+    ) {
       settingsPath = [.restAlerts]
     } else if arguments.containsAny(Self.accountDeletionRoutes) {
       settingsPath = [.accountDeletion]
@@ -114,7 +116,7 @@ struct AppLaunchConfiguration {
     }
     if hasSettingsRoute || arguments.containsAny(Self.accountDeletionRoutes) || arguments.containsAny(
       "--ui-signout-confirmation", "--ui-main-settings", "--ui-main-settings-units", "--ui-main-settings-rest-alerts",
-      "--ui-session-signout-confirmation", "--ui-session-signout-error"
+      "--ui-main-settings-rest-alerts-time-sensitive-off", "--ui-session-signout-confirmation", "--ui-session-signout-error"
     ) {
       return .settings
     }

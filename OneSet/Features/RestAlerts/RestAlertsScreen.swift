@@ -13,7 +13,9 @@ struct RestAlertsScreen: View {
           .accessibilityHint("Notifies you on this device when your rest ends. The explanation below has details.")
           .accessibilityIdentifier("restAlerts.toggle")
       } footer: {
-        Text("Get a notification on this device when your rest ends. This setting applies to this device only.")
+        Text(
+          "Get a notification on this device when your rest ends. Alerts vibrate instead of playing a sound when the silent switch is on. This setting applies to this device only."
+        )
           .accessibilityIdentifier("restAlerts.explanation")
       }
       .listRowBackground(OneSetColors.surface)
@@ -27,6 +29,16 @@ struct RestAlertsScreen: View {
           Text("Rest alerts stay on. Allow notifications for OneSet in iOS Settings to receive them.")
             .font(OneSetTypography.label)
             .foregroundStyle(OneSetColors.textSecondary)
+          Button("Open Settings", action: openSystemSettings)
+            .accessibilityIdentifier("restAlerts.openSettings")
+        }
+        .listRowBackground(OneSetColors.surface)
+      } else if model.timeSensitiveAlertsAreOff {
+        Section {
+          Text("Time-sensitive alerts are off for OneSet, so Focus modes may silence rest alerts")
+            .font(OneSetTypography.body)
+            .foregroundStyle(OneSetColors.textPrimary)
+            .accessibilityIdentifier("restAlerts.timeSensitiveOff")
           Button("Open Settings", action: openSystemSettings)
             .accessibilityIdentifier("restAlerts.openSettings")
         }
@@ -63,6 +75,13 @@ struct RestAlertsScreen: View {
       if areOff {
         AccessibilityNotification.Announcement(
           "Notifications are off for OneSet. Rest alerts stay on. Allow notifications in iOS Settings to receive them."
+        ).post()
+      }
+    }
+    .onChange(of: model.timeSensitiveAlertsAreOff) { _, areOff in
+      if areOff {
+        AccessibilityNotification.Announcement(
+          "Time-sensitive alerts are off for OneSet, so Focus modes may silence rest alerts. Allow them in iOS Settings."
         ).post()
       }
     }
