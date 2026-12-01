@@ -41,12 +41,45 @@ final class FakeLiveActivityCenter: LiveActivityCentering {
   }
 }
 
+/// Stands in for the clock and the wait until a rest ends, so tests decide when time passes.
+@MainActor
+final class FakeRestClock {
+  var now: Date
+  private(set) var waits: [Date] = []
+  private var firedThrough: Date = .distantPast
+
+  init(now: Date) { self.now = now }
+
+  func wait(until date: Date) async throws {
+    waits.append(date)
+    while firedThrough < date {
+      try Task.checkCancellation()
+      await Task.yield()
+    }
+  }
+
+  /// Moves time to `date` and lets every wait that ends by then finish.
+  func advance(to date: Date) {
+    now = date
+    firedThrough = date
+  }
+}
+
 @MainActor
 struct SessionLiveActivityModelTests {
   private let startedAt = Date(timeIntervalSince1970: 1_800_000_000)
 
+  private func makeModel(
+    center: FakeLiveActivityCenter, clock: FakeRestClock? = nil
+  ) -> SessionLiveActivityModel {
+    guard let clock else { return SessionLiveActivityModel(center: center) }
+    return SessionLiveActivityModel(
+      center: center, now: { clock.now }, waitUntil: { try await clock.wait(until: $0) })
+  }
+
   private func makeSession(
-    id: UUID = UUID(), name: String = "Upper A", exercises: Int = 7, completed: Int = 0
+    id: UUID = UUID(), name: String = "Upper A", exercises: Int = 7, completed: Int = 0,
+    supersets: [SupersetPair] = [], restAfter slotID: String? = nil, restEnds: Date? = nil
   ) -> WorkoutSession {
     let list = (0..<exercises).map { index in
       WorkoutSession.Exercise(
@@ -58,12 +91,14 @@ struct SessionLiveActivityModelTests {
     var session = WorkoutSession(
       id: id, accountID: "user", cycleID: UUID(), programID: "program", resolvedProgramName: "Program",
       week: 1, workoutID: "workout", dayNumber: 1, workoutName: name, startedAt: startedAt,
-      finishedAt: startedAt, note: nil, exercises: list, setEntries: [:], weightUnit: .kilograms
+      finishedAt: startedAt, note: nil, exercises: list, setEntries: [:], weightUnit: .kilograms,
+      supersets: supersets
     )
     for index in 0..<completed {
       session.setEntries["slot-\(index)"] = .init(
         weightInput: "50", repsInput: "8", completedAt: startedAt.addingTimeInterval(60))
     }
+    if let slotID, let restEnds { session.startRest(after: slotID, seconds: 0, at: restEnds) }
     return session
   }
 
@@ -186,5 +221,185 @@ struct SessionLiveActivityModelTests {
     await settle()
     #expect(center.running.count == 1)
     #expect(center.requests.last == .update(id: "activity-1", content(2)))
+  }
+
+  // MARK: Rest
+
+  private let restStart = Date(timeIntervalSince1970: 1_800_000_600)
+
+  private func resting(_ seconds: Int, id: UUID, completed: Int = 1) -> WorkoutSession {
+    makeSession(id: id, completed: completed, restAfter: "slot-0", restEnds: restStart.addingTimeInterval(TimeInterval(seconds)))
+  }
+
+  private func restContent(_ deadline: Date, completed: Int = 1) -> SessionLiveActivityContent {
+    SessionLiveActivityContent(
+      state: .init(completedExercises: completed, totalExercises: 7, restDeadline: deadline), staleDate: deadline)
+  }
+
+  @Test
+  func startingARestUpdatesTheActivityWithTheDeadlineAndAMatchingStaleDate() async {
+    let center = FakeLiveActivityCenter()
+    let clock = FakeRestClock(now: restStart)
+    let model = makeModel(center: center, clock: clock)
+    let id = UUID()
+    model.sessionChanged(makeSession(id: id))
+    await settle()
+    model.sessionChanged(resting(90, id: id))
+    await settle()
+    #expect(center.requests.last == .update(id: "activity-1", restContent(restStart.addingTimeInterval(90))))
+  }
+
+  @Test
+  func aSessionRestoredMidRestStartsWithTheCountdown() async {
+    let center = FakeLiveActivityCenter()
+    let clock = FakeRestClock(now: restStart)
+    let model = makeModel(center: center, clock: clock)
+    let session = resting(60, id: UUID())
+    model.sessionChanged(session)
+    await settle()
+    guard case .start(_, let content)? = center.requests.first else {
+      Issue.record("no start")
+      return
+    }
+    #expect(content == restContent(restStart.addingTimeInterval(60)))
+  }
+
+  @Test
+  func adjustingTheRestUpdatesTheDeadlineAndStaleDateImmediately() async {
+    let center = FakeLiveActivityCenter()
+    let clock = FakeRestClock(now: restStart)
+    let model = makeModel(center: center, clock: clock)
+    let id = UUID()
+    model.sessionChanged(resting(90, id: id))
+    await settle()
+    model.sessionChanged(resting(120, id: id))
+    await settle()
+    #expect(center.requests.last == .update(id: "activity-1", restContent(restStart.addingTimeInterval(120))))
+    #expect(center.requests.count == 2)
+  }
+
+  @Test
+  func skippingTheRestReturnsToDuration() async {
+    let center = FakeLiveActivityCenter()
+    let clock = FakeRestClock(now: restStart)
+    let model = makeModel(center: center, clock: clock)
+    let id = UUID()
+    model.sessionChanged(resting(90, id: id))
+    await settle()
+    var skipped = resting(90, id: id)
+    skipped.clearRest()
+    model.sessionChanged(skipped)
+    await settle()
+    #expect(center.requests.last == .update(id: "activity-1", content(1)))
+  }
+
+  @Test
+  func anUndoThatDismissesTheRestReturnsToDuration() async {
+    let center = FakeLiveActivityCenter()
+    let clock = FakeRestClock(now: restStart)
+    let model = makeModel(center: center, clock: clock)
+    let id = UUID()
+    model.sessionChanged(resting(90, id: id))
+    await settle()
+    // Undoing the only logged set leaves a deadline behind with no rest anchor.
+    var undone = resting(90, id: id)
+    undone.setEntries["slot-0"] = nil
+    undone.updateRest(afterUndoing: "slot-0")
+    #expect(undone.restDeadline != nil)
+    model.sessionChanged(undone)
+    await settle()
+    #expect(center.requests.last == .update(id: "activity-1", content(0)))
+  }
+
+  @Test
+  func aSupersetRestShowsACountdownLikeAStandaloneRest() async {
+    let center = FakeLiveActivityCenter()
+    let clock = FakeRestClock(now: restStart)
+    let model = makeModel(center: center, clock: clock)
+    let pair = SupersetPair(firstSlotID: "slot-0", secondSlotID: "slot-1")
+    var session = makeSession(completed: 2, supersets: [pair])
+    session.updateRest(afterCompleting: "slot-1", standaloneSeconds: nil, at: restStart)
+    #expect(session.restSlotID == "slot-1")
+    model.sessionChanged(session)
+    await settle()
+    guard case .start(_, let content)? = center.requests.first else {
+      Issue.record("no start")
+      return
+    }
+    #expect(content == restContent(restStart.addingTimeInterval(180), completed: 2))
+  }
+
+  @Test
+  func aRestEndingWhileOneSetIsOpenReturnsToDuration() async {
+    let center = FakeLiveActivityCenter()
+    let clock = FakeRestClock(now: restStart)
+    let model = makeModel(center: center, clock: clock)
+    let deadline = restStart.addingTimeInterval(90)
+    model.sessionChanged(resting(90, id: UUID()))
+    await settle()
+    #expect(clock.waits == [deadline])
+    clock.advance(to: deadline)
+    await settle()
+    #expect(center.requests.last == .update(id: "activity-1", content(1)))
+  }
+
+  @Test
+  func aRestEndingInTheBackgroundKeepsTheDeadlineSoIOSShowsRestComplete() async {
+    let center = FakeLiveActivityCenter()
+    let clock = FakeRestClock(now: restStart)
+    let model = makeModel(center: center, clock: clock)
+    let deadline = restStart.addingTimeInterval(90)
+    model.sessionChanged(resting(90, id: UUID()))
+    await settle()
+    model.appDidEnterBackground()
+    clock.advance(to: deadline)
+    await settle()
+    #expect(center.requests.count == 1)
+    #expect(center.running.first?.content == restContent(deadline))
+  }
+
+  @Test
+  func returningToTheForegroundAfterARestEndedReturnsToDuration() async {
+    let center = FakeLiveActivityCenter()
+    let clock = FakeRestClock(now: restStart)
+    let model = makeModel(center: center, clock: clock)
+    let deadline = restStart.addingTimeInterval(90)
+    model.sessionChanged(resting(90, id: UUID()))
+    await settle()
+    model.appDidEnterBackground()
+    clock.advance(to: deadline.addingTimeInterval(30))
+    model.refresh()
+    await settle()
+    #expect(center.requests.last == .update(id: "activity-1", content(1)))
+  }
+
+  @Test
+  func returningToTheForegroundDuringARestKeepsTheCountdown() async {
+    let center = FakeLiveActivityCenter()
+    let clock = FakeRestClock(now: restStart)
+    let model = makeModel(center: center, clock: clock)
+    model.sessionChanged(resting(90, id: UUID()))
+    await settle()
+    model.appDidEnterBackground()
+    clock.now = restStart.addingTimeInterval(30)
+    model.refresh()
+    await settle()
+    #expect(center.requests.count == 1)
+  }
+
+  @Test
+  func changingTheRestReplacesTheWaitForTheOldDeadline() async {
+    let center = FakeLiveActivityCenter()
+    let clock = FakeRestClock(now: restStart)
+    let model = makeModel(center: center, clock: clock)
+    let id = UUID()
+    model.sessionChanged(resting(90, id: id))
+    await settle()
+    model.sessionChanged(resting(150, id: id))
+    await settle()
+    clock.advance(to: restStart.addingTimeInterval(90))
+    await settle()
+    // The old 90 second wait was cancelled, so the 150 second rest still counts down.
+    #expect(center.running.first?.content == restContent(restStart.addingTimeInterval(150)))
   }
 }

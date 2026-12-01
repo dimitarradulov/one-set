@@ -14,17 +14,86 @@ struct SessionTimerText: View {
   }
 }
 
-struct SessionDurationBlock: View {
-  let startedAt: Date
+/// What the activity is showing as its main figure.
+enum SessionPrimaryFigure: Equatable {
+  case duration(since: Date)
+  case rest(until: Date)
+  case restComplete
+
+  /// A rest deadline that iOS has marked out of date means the rest ended while OneSet was away.
+  init(attributes: SessionActivityAttributes, state: SessionActivityAttributes.ContentState, isStale: Bool) {
+    if let deadline = state.restDeadline {
+      self = isStale ? .restComplete : .rest(until: deadline)
+    } else {
+      self = .duration(since: attributes.startedAt)
+    }
+  }
+}
+
+/// The rest countdown, counted down by iOS to the deadline so no per-second updates are sent.
+struct RestTimerText: View {
+  let deadline: Date
+  let font: Font
+
+  var body: some View {
+    Text(timerInterval: Date.now...max(.now, deadline), pauseTime: nil, countsDown: true, showsHours: false)
+      .font(font)
+      .foregroundStyle(OneSetColors.accent)
+      .multilineTextAlignment(.leading)
+      .lineLimit(1)
+  }
+}
+
+/// The countdown, duration or "Rest complete" in the compact and minimal Dynamic Island and the
+/// large expanded slots.
+struct SessionFigureText: View {
+  let figure: SessionPrimaryFigure
+  let font: Font
+
+  var body: some View {
+    switch figure {
+    case .duration(let startedAt):
+      SessionTimerText(startedAt: startedAt, font: font)
+    case .rest(let deadline):
+      RestTimerText(deadline: deadline, font: font)
+    case .restComplete:
+      Image(systemName: "checkmark.circle.fill")
+        .font(font)
+        .foregroundStyle(OneSetColors.accent)
+        .accessibilityLabel("Rest complete")
+    }
+  }
+}
+
+/// The dominant figure with its caption: Rest countdown, Rest complete, or Duration.
+struct SessionPrimaryBlock: View {
+  let figure: SessionPrimaryFigure
 
   var body: some View {
     VStack(alignment: .leading, spacing: 2) {
-      Text("Duration")
+      Text(caption)
         .font(OneSetTypography.caption)
         .foregroundStyle(OneSetColors.textSecondary)
-      SessionTimerText(startedAt: startedAt, font: OneSetTypography.metricLarge)
+      switch figure {
+      case .restComplete:
+        Text("Rest complete")
+          .font(OneSetTypography.h1)
+          .foregroundStyle(OneSetColors.accent)
+          .lineLimit(1)
+          .minimumScaleFactor(0.7)
+      default:
+        SessionFigureText(figure: figure, font: OneSetTypography.metricLarge)
+      }
     }
     .accessibilityElement(children: .combine)
+  }
+
+  private var caption: LocalizedStringKey {
+    switch figure {
+    case .duration: "Duration"
+    case .rest: "Rest"
+    case .restComplete: "Ready when you are"
+    }
   }
 }
 
@@ -64,12 +133,13 @@ struct SessionWorkoutName: View {
 struct SessionLockScreenView: View {
   let attributes: SessionActivityAttributes
   let state: SessionActivityAttributes.ContentState
+  let isStale: Bool
 
   var body: some View {
     VStack(alignment: .leading, spacing: 10) {
       SessionWorkoutName(name: attributes.workoutName)
       HStack(alignment: .bottom) {
-        SessionDurationBlock(startedAt: attributes.startedAt)
+        SessionPrimaryBlock(figure: SessionPrimaryFigure(attributes: attributes, state: state, isStale: isStale))
         Spacer(minLength: 12)
         SessionProgressBlock(state: state)
       }

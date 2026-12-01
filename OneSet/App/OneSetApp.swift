@@ -191,6 +191,11 @@ struct OneSetApp: App {
       }
       .onChange(of: scenePhase) { _, phase in
         if phase == .active { subscriptionAccounts?.appDidReturnToForeground() }
+        switch phase {
+        case .active: sessionLiveActivity.refresh()
+        case .background: sessionLiveActivity.appDidEnterBackground()
+        default: break
+        }
       }
       #if DEBUG
       .task {

@@ -6,13 +6,13 @@ import WidgetKit
 struct SessionLiveActivityWidget: Widget {
   var body: some WidgetConfiguration {
     ActivityConfiguration(for: SessionActivityAttributes.self) { context in
-      SessionLockScreenView(attributes: context.attributes, state: context.state)
+      SessionLockScreenView(attributes: context.attributes, state: context.state, isStale: context.isStale)
         .activityBackgroundTint(OneSetColors.background)
         .activitySystemActionForegroundColor(OneSetColors.accent)
     } dynamicIsland: { context in
       DynamicIsland {
         DynamicIslandExpandedRegion(.leading) {
-          SessionDurationBlock(startedAt: context.attributes.startedAt)
+          SessionPrimaryBlock(figure: figure(context))
             .padding(.top, 10)
             .padding(.leading, 6)
         }
@@ -29,13 +29,17 @@ struct SessionLiveActivityWidget: Widget {
           .foregroundStyle(OneSetColors.accent)
           .accessibilityHidden(true)
       } compactTrailing: {
-        SessionTimerText(startedAt: context.attributes.startedAt, font: OneSetTypography.label)
+        SessionFigureText(figure: figure(context), font: OneSetTypography.label)
           .frame(maxWidth: 56)
       } minimal: {
-        SessionTimerText(startedAt: context.attributes.startedAt, font: OneSetTypography.caption)
+        SessionFigureText(figure: figure(context), font: OneSetTypography.caption)
           .minimumScaleFactor(0.6)
       }
       .keylineTint(OneSetColors.accent)
     }
+  }
+
+  private func figure(_ context: ActivityViewContext<SessionActivityAttributes>) -> SessionPrimaryFigure {
+    SessionPrimaryFigure(attributes: context.attributes, state: context.state, isStale: context.isStale)
   }
 }
