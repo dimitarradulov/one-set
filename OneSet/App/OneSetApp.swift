@@ -194,6 +194,8 @@ struct OneSetApp: App {
         if phase == .active {
           subscriptionAccounts?.appDidReturnToForeground()
           onboarding.reconcileSessionLiveActivity()
+        } else if phase == .background {
+          sessionLiveActivity.appDidEnterBackground()
         }
       }
       #if DEBUG
