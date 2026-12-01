@@ -20,39 +20,8 @@ struct RestAlertsScreen: View {
       }
       .listRowBackground(OneSetColors.surface)
 
-      if model.notificationsAreOff {
-        Section {
-          Text("Notifications are off for OneSet")
-            .font(OneSetTypography.body)
-            .foregroundStyle(OneSetColors.textPrimary)
-            .accessibilityIdentifier("restAlerts.notificationsOff")
-          Text("Rest alerts stay on. Allow notifications for OneSet in iOS Settings to receive them.")
-            .font(OneSetTypography.label)
-            .foregroundStyle(OneSetColors.textSecondary)
-          Button("Open Settings", action: openSystemSettings)
-            .accessibilityIdentifier("restAlerts.openSettings")
-        }
-        .listRowBackground(OneSetColors.surface)
-      } else if model.timeSensitiveAlertsAreOff {
-        Section {
-          Text("Time-sensitive alerts are off for OneSet, so Focus modes may silence rest alerts")
-            .font(OneSetTypography.body)
-            .foregroundStyle(OneSetColors.textPrimary)
-            .accessibilityIdentifier("restAlerts.timeSensitiveOff")
-          Button("Open Settings", action: openSystemSettings)
-            .accessibilityIdentifier("restAlerts.openSettings")
-        }
-        .listRowBackground(OneSetColors.surface)
-      } else if model.permissionWasDenied {
-        Section {
-          Text("Rest alerts need notification permission. Allow notifications for OneSet in iOS Settings, then turn this on again.")
-            .font(OneSetTypography.label)
-            .foregroundStyle(OneSetColors.textSecondary)
-            .accessibilityIdentifier("restAlerts.denied")
-          Button("Open Settings", action: openSystemSettings)
-            .accessibilityIdentifier("restAlerts.openSettings")
-        }
-        .listRowBackground(OneSetColors.surface)
+      if let warning = model.warning {
+        RestAlertsWarningSection(warning: warning, openSettings: openSystemSettings)
       }
     }
     .scrollContentBackground(.hidden)
@@ -62,28 +31,10 @@ struct RestAlertsScreen: View {
     .toolbar(.visible, for: .tabBar)
     .accessibilityIdentifier("restAlerts.screen")
     .task(id: scenePhase) {
-      if scenePhase == .active { await model.refreshAuthorization() }
+      if scenePhase == .active { await model.refreshStatus() }
     }
-    .onChange(of: model.permissionWasDenied) { _, denied in
-      if denied {
-        AccessibilityNotification.Announcement(
-          "Rest alerts stay off. Allow notifications for OneSet in iOS Settings, then turn this on again."
-        ).post()
-      }
-    }
-    .onChange(of: model.notificationsAreOff) { _, areOff in
-      if areOff {
-        AccessibilityNotification.Announcement(
-          "Notifications are off for OneSet. Rest alerts stay on. Allow notifications in iOS Settings to receive them."
-        ).post()
-      }
-    }
-    .onChange(of: model.timeSensitiveAlertsAreOff) { _, areOff in
-      if areOff {
-        AccessibilityNotification.Announcement(
-          "Time-sensitive alerts are off for OneSet, so Focus modes may silence rest alerts. Allow them in iOS Settings."
-        ).post()
-      }
+    .onChange(of: model.warning) { _, warning in
+      if let warning { AccessibilityNotification.Announcement(warning.announcement).post() }
     }
   }
 
@@ -96,5 +47,63 @@ struct RestAlertsScreen: View {
 
   private func openSystemSettings() {
     if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+  }
+}
+
+/// Explains why rest alerts may not arrive and links to iOS Settings.
+private struct RestAlertsWarningSection: View {
+  let warning: RestAlertsWarning
+  let openSettings: () -> Void
+
+  var body: some View {
+    Section {
+      message
+      Button("Open Settings", action: openSettings)
+        .accessibilityIdentifier("restAlerts.openSettings")
+    }
+    .listRowBackground(OneSetColors.surface)
+  }
+
+  @ViewBuilder private var message: some View {
+    switch warning {
+    case .notificationsOff:
+      headline("Notifications are off for OneSet")
+        .accessibilityIdentifier("restAlerts.notificationsOff")
+      detail("Rest alerts stay on. Allow notifications for OneSet in iOS Settings to receive them.")
+    case .timeSensitiveOff:
+      headline("Time-sensitive alerts are off for OneSet, so Focus modes may silence rest alerts")
+        .accessibilityIdentifier("restAlerts.timeSensitiveOff")
+    case .permissionDenied:
+      detail(
+        "Rest alerts need notification permission. Allow notifications for OneSet in iOS Settings, then turn this on again."
+      )
+        .accessibilityIdentifier("restAlerts.denied")
+    }
+  }
+
+  private func headline(_ text: String) -> some View {
+    Text(text)
+      .font(OneSetTypography.body)
+      .foregroundStyle(OneSetColors.textPrimary)
+  }
+
+  private func detail(_ text: String) -> some View {
+    Text(text)
+      .font(OneSetTypography.label)
+      .foregroundStyle(OneSetColors.textSecondary)
+  }
+}
+
+private extension RestAlertsWarning {
+  /// Read by VoiceOver when the warning appears.
+  var announcement: String {
+    switch self {
+    case .notificationsOff:
+      "Notifications are off for OneSet. Rest alerts stay on. Allow notifications in iOS Settings to receive them."
+    case .timeSensitiveOff:
+      "Time-sensitive alerts are off for OneSet, so Focus modes may silence rest alerts. Allow them in iOS Settings."
+    case .permissionDenied:
+      "Rest alerts stay off. Allow notifications for OneSet in iOS Settings, then turn this on again."
+    }
   }
 }

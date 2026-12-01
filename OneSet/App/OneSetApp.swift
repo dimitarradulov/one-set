@@ -24,7 +24,7 @@ struct OneSetApp: App {
     let arguments = ProcessInfo.processInfo.arguments
     let dependencies = AppDependencies.live(arguments: arguments)
     let launch = AppLaunchConfiguration(arguments: arguments)
-    let restAlerts = Self.makeRestAlerts()
+    let restAlerts = Self.makeRestAlerts(launch: launch)
     self.restAlerts = restAlerts
     let model = OnboardingModel(
       catalog: dependencies.catalog,
@@ -63,9 +63,9 @@ struct OneSetApp: App {
     ))
   }
 
-  private static func makeRestAlerts() -> RestAlertsModel {
+  private static func makeRestAlerts(launch: AppLaunchConfiguration) -> RestAlertsModel {
     #if DEBUG
-    if ProcessInfo.processInfo.arguments.contains("--ui-main-settings-rest-alerts-time-sensitive-off") {
+    if launch.restAlertsTimeSensitiveOff {
       return RestAlertsModel(
         center: InertNotificationCenter(granted: true, allowsTimeSensitive: false),
         store: InMemoryRestAlertsPreferenceStore(isEnabled: true)
