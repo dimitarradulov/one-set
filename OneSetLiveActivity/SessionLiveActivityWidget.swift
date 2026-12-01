@@ -25,9 +25,7 @@ struct SessionLiveActivityWidget: Widget {
           SessionWorkoutName(name: context.attributes.workoutName)
         }
       } compactLeading: {
-        Image(systemName: "dumbbell.fill")
-          .foregroundStyle(OneSetColors.accent)
-          .accessibilityHidden(true)
+        EmptyView()
       } compactTrailing: {
         SessionFigureText(figure: figure(context), font: OneSetTypography.label)
           .frame(maxWidth: 56)

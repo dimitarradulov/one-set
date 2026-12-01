@@ -5,8 +5,8 @@ extension OnboardingModel {
   /// Session Live Activity.
   func notifyOutsideSurfaces(of previous: WorkoutSession?) {
     let session = activeWorkoutSession
-    let previousDeadline = previous?.restSlotID == nil ? nil : previous?.restDeadline
-    let deadline = session?.restSlotID == nil ? nil : session?.restDeadline
+    let previousDeadline = previous?.activeRestDeadline
+    let deadline = session?.activeRestDeadline
     if previousDeadline != deadline || previous?.id != session?.id {
       restAlerts?.restDeadlineChanged(deadline)
     }

@@ -54,17 +54,12 @@ final class SessionLiveActivityModel {
   // MARK: Scene phase
 
   /// OneSet left the foreground. A rest that ends from now on stays on its deadline so iOS marks
-  /// the activity out of date and shows "Rest complete".
+  /// the activity out of date and shows "Rest complete". Returning to the foreground goes through
+  /// `reconcile`, which puts a rest that ended meanwhile back to duration.
   func appDidEnterBackground() {
     isInBackground = true
     restEndTimer?.task.cancel()
     restEndTimer = nil
-  }
-
-  /// OneSet is in the foreground again: a rest that ended meanwhile goes back to duration.
-  func refresh() {
-    isInBackground = false
-    update()
   }
 
   // MARK: Updating
@@ -81,7 +76,8 @@ final class SessionLiveActivityModel {
     }
   }
 
-  /// Called at launch and whenever OneSet returns to the foreground. Brings the system activities in
+  /// Called at launch and whenever OneSet returns to the foreground (which also clears the
+  /// background state, so a rest that ended meanwhile goes back to duration). Brings the system activities in
   /// step with the active session: reconnects to the one for this session or starts it if missing,
   /// ends every other activity (including when no session is active), refreshes the content, and
   /// lets a start iOS refused earlier be tried again. It only talks to the Live Activity center, so
@@ -99,7 +95,7 @@ final class SessionLiveActivityModel {
   /// open shows duration again; one that ended in the background keeps its deadline so iOS marks the
   /// activity out of date.
   private static func target(for session: WorkoutSession, now: Date, isInBackground: Bool) -> Target {
-    var deadline = session.restSlotID == nil ? nil : session.restDeadline
+    var deadline = session.activeRestDeadline
     if let ended = deadline, ended <= now, !isInBackground { deadline = nil }
     return Target(
       attributes: SessionActivityAttributes(
