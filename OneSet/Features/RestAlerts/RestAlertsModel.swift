@@ -1,18 +1,32 @@
 import Foundation
 import OSLog
 
+/// The single problem the Rest alerts screen explains, most important first.
+enum RestAlertsWarning: Equatable {
+  /// The setting is on but iOS will not deliver alerts.
+  case notificationsOff
+  /// The setting is on and alerts are allowed, but Focus modes may hold them silently.
+  case timeSensitiveOff
+  /// Turning the setting on was refused, until the lifter tries again or leaves.
+  case permissionDenied
+}
+
 /// Owns the device-local rest alerts setting, the permission flow and rest alert scheduling.
 @MainActor @Observable
 final class RestAlertsModel {
   nonisolated static let identifier = "workout.rest.complete"
 
   private(set) var isEnabled = false
-  private(set) var authorization: NotificationAuthorization = .notDetermined
+  private(set) var status = NotificationStatus(authorization: .notDetermined, allowsTimeSensitive: true)
   /// True after turning the setting on was refused, until the lifter tries again or leaves.
-  private(set) var permissionWasDenied = false
+  private var permissionWasDenied = false
 
-  /// The setting is on but iOS will not deliver alerts.
-  var notificationsAreOff: Bool { isEnabled && authorization == .denied }
+  var warning: RestAlertsWarning? {
+    if isEnabled && status.authorization == .denied { return .notificationsOff }
+    if isEnabled && status.authorization == .authorized && !status.allowsTimeSensitive { return .timeSensitiveOff }
+    if permissionWasDenied { return .permissionDenied }
+    return nil
+  }
 
   @ObservationIgnored private let center: any NotificationCentering
   @ObservationIgnored private let store: any RestAlertsPreferenceStore
@@ -29,20 +43,24 @@ final class RestAlertsModel {
   /// Reads the saved choice. The first launch with this setting turns it on only for lifters who
   /// already allowed notifications, so they keep their alerts.
   func load() async {
-    authorization = await center.authorizationStatus()
+    await readStatus()
     if let saved = store.isEnabled {
       isEnabled = saved
     } else {
-      isEnabled = authorization == .authorized
+      isEnabled = status.authorization == .authorized
       store.isEnabled = isEnabled
     }
     reschedule()
   }
 
   /// Re-reads the iOS permission, for example after the lifter returns from iOS Settings.
-  func refreshAuthorization() async {
-    authorization = await center.authorizationStatus()
+  func refreshStatus() async {
+    await readStatus()
     reschedule()
+  }
+
+  private func readStatus() async {
+    status = await center.status()
   }
 
   func setEnabled(_ enabled: Bool) async {
@@ -54,7 +72,7 @@ final class RestAlertsModel {
     }
     do {
       let granted = try await center.requestAuthorization()
-      authorization = await center.authorizationStatus()
+      await readStatus()
       if granted {
         isEnabled = true
         store.isEnabled = true
@@ -87,7 +105,7 @@ final class RestAlertsModel {
     guard isEnabled, let deadline = restDeadline, deadline > .now else { return }
 
     scheduling = Task {
-      guard await center.authorizationStatus() == .authorized else { return }
+      guard await center.status().authorization == .authorized else { return }
       let remaining = deadline.timeIntervalSinceNow
       guard !Task.isCancelled, remaining > 0 else { return }
       // Submit before yielding so a later change can remove this request.

@@ -16,6 +16,9 @@ struct AppLaunchConfiguration {
   let subscriptionRestore: SubscriptionRestorePreset?
   /// Settings Subscription state from `--ui-settings-subscription[-<state>]`.
   let subscriptionSettingsRoute: SubscriptionSettingsRoute?
+  /// Presets rest alerts on with notifications allowed but time-sensitive alerts off, from
+  /// `--ui-main-settings-rest-alerts-time-sensitive-off`.
+  let restAlertsTimeSensitiveOff: Bool
   #endif
 
   #if DEBUG
@@ -31,6 +34,11 @@ struct AppLaunchConfiguration {
   static let exerciseVideoRoutes: Set<String> = [
     "--ui-exercise-video", "--ui-exercise-video-unavailable", "--ui-exercise-video-loading"
   ]
+
+  static let restAlertsTimeSensitiveOffRoute = "--ui-main-settings-rest-alerts-time-sensitive-off"
+
+  /// Opens Settings > Rest alerts, optionally with a preset notification state.
+  static let restAlertsRoutes: Set<String> = ["--ui-main-settings-rest-alerts", restAlertsTimeSensitiveOffRoute]
 
   private static func paywallPreview(arguments: [String]) -> PaywallPreviewState? {
     let routes: [String: PaywallPreviewState] = [
@@ -59,7 +67,7 @@ struct AppLaunchConfiguration {
       || Self.subscriptionSettingsRoute(arguments: arguments) != nil
       || arguments.contains("--ui-main-workout-gated")
       || arguments.contains("--ui-main-settings-units") || arguments.contains("--ui-main-exercise-detail")
-      || arguments.contains("--ui-main-settings-rest-alerts")
+      || arguments.containsAny(Self.restAlertsRoutes)
       || arguments.contains("--ui-setup-cycle-conflict")
       || arguments.contains("--ui-session-signout-confirmation")
       || arguments.contains("--ui-session-signout-error")
@@ -78,10 +86,11 @@ struct AppLaunchConfiguration {
       ?? (arguments.contains("--ui-main-workout-gated") ? .inactive : nil)
     subscriptionRestore = SubscriptionRestorePreset(arguments: arguments) ?? settingsRoute?.restore
     paywallPreview = Self.paywallPreview(arguments: arguments)
+    restAlertsTimeSensitiveOff = arguments.contains(Self.restAlertsTimeSensitiveOffRoute)
     selectedMainTab = Self.mainTab(arguments: arguments, hasSettingsRoute: settingsRoute != nil)
     if arguments.contains("--ui-main-settings-units") {
       settingsPath = [.units]
-    } else if arguments.contains("--ui-main-settings-rest-alerts") {
+    } else if arguments.containsAny(Self.restAlertsRoutes) {
       settingsPath = [.restAlerts]
     } else if arguments.containsAny(Self.accountDeletionRoutes) {
       settingsPath = [.accountDeletion]
@@ -112,10 +121,11 @@ struct AppLaunchConfiguration {
     ) {
       return .history
     }
-    if hasSettingsRoute || arguments.containsAny(Self.accountDeletionRoutes) || arguments.containsAny(
-      "--ui-signout-confirmation", "--ui-main-settings", "--ui-main-settings-units", "--ui-main-settings-rest-alerts",
-      "--ui-session-signout-confirmation", "--ui-session-signout-error"
-    ) {
+    if hasSettingsRoute || arguments.containsAny(Self.accountDeletionRoutes)
+      || arguments.containsAny(Self.restAlertsRoutes) || arguments.containsAny(
+        "--ui-signout-confirmation", "--ui-main-settings", "--ui-main-settings-units",
+        "--ui-session-signout-confirmation", "--ui-session-signout-error"
+      ) {
       return .settings
     }
     return .program

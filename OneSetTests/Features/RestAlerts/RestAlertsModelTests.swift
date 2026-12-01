@@ -4,23 +4,26 @@ import Testing
 
 @MainActor
 final class FakeNotificationCenter: NotificationCentering {
-  var status: NotificationAuthorization
+  var authorization: NotificationAuthorization
   var grantsRequests: Bool
+  var allowsTimeSensitive = true
   private(set) var requestCount = 0
   private(set) var scheduled: [(identifier: String, interval: TimeInterval)] = []
   private(set) var removedIdentifiers: [String] = []
 
   init(status: NotificationAuthorization = .notDetermined, grantsRequests: Bool = true) {
-    self.status = status
+    authorization = status
     self.grantsRequests = grantsRequests
   }
 
-  func authorizationStatus() async -> NotificationAuthorization { status }
+  func status() async -> NotificationStatus {
+    NotificationStatus(authorization: authorization, allowsTimeSensitive: allowsTimeSensitive)
+  }
 
   func requestAuthorization() async throws -> Bool {
     requestCount += 1
-    if status == .notDetermined { status = grantsRequests ? .authorized : .denied }
-    return status == .authorized
+    if authorization == .notDetermined { authorization = grantsRequests ? .authorized : .denied }
+    return authorization == .authorized
   }
 
   func addRestAlert(identifier: String, title: String, after interval: TimeInterval) {
@@ -87,7 +90,7 @@ struct RestAlertsModelTests {
     #expect(center.requestCount == 1)
     #expect(model.isEnabled)
     #expect(store.isEnabled == true)
-    #expect(!model.permissionWasDenied)
+    #expect(model.warning == nil)
   }
 
   @Test
@@ -97,8 +100,7 @@ struct RestAlertsModelTests {
     await model.setEnabled(true)
     #expect(!model.isEnabled)
     #expect(store.isEnabled == false)
-    #expect(model.permissionWasDenied)
-    #expect(!model.notificationsAreOff)
+    #expect(model.warning == .permissionDenied)
   }
 
   @Test
@@ -164,21 +166,87 @@ struct RestAlertsModelTests {
   func settingStaysOnAndWarnsWhenNotificationsAreOffInIOSSettings() async {
     let (model, center, store) = makeModel(status: .authorized)
     await model.load()
-    center.status = .denied
-    await model.refreshAuthorization()
+    center.authorization = .denied
+    await model.refreshStatus()
     #expect(model.isEnabled)
     #expect(store.isEnabled == true)
-    #expect(model.notificationsAreOff)
+    #expect(model.warning == .notificationsOff)
 
     model.restDeadlineChanged(Date.now.addingTimeInterval(60))
     await settle()
     #expect(center.scheduled.isEmpty)
     #expect(center.requestCount == 0)
 
-    center.status = .authorized
-    await model.refreshAuthorization()
-    #expect(!model.notificationsAreOff)
+    center.authorization = .authorized
+    await model.refreshStatus()
+    #expect(model.warning == nil)
     await settle()
     #expect(center.scheduled.count == 1)
+  }
+
+  @Test
+  func warnsWhenTimeSensitiveAlertsAreOffWhileRestAlertsAreOn() async {
+    let (model, center, _) = makeModel(status: .authorized)
+    center.allowsTimeSensitive = false
+    await model.load()
+    #expect(model.isEnabled)
+    #expect(model.warning == .timeSensitiveOff)
+  }
+
+  @Test
+  func doesNotWarnAboutTimeSensitiveAlertsWhenRestAlertsAreOff() async {
+    let (model, center, _) = makeModel(status: .authorized, saved: false)
+    center.allowsTimeSensitive = false
+    await model.load()
+    #expect(model.warning == nil)
+  }
+
+  @Test
+  func notificationsOffWinsOverTheTimeSensitiveWarning() async {
+    let (model, center, _) = makeModel(status: .authorized)
+    await model.load()
+    center.authorization = .denied
+    center.allowsTimeSensitive = false
+    await model.refreshStatus()
+    #expect(model.warning == .notificationsOff)
+  }
+
+  @Test
+  func timeSensitiveWarningClearsAfterReturningWithItAllowed() async {
+    let (model, center, _) = makeModel(status: .authorized)
+    await model.load()
+    center.allowsTimeSensitive = false
+    await model.refreshStatus()
+    #expect(model.warning == .timeSensitiveOff)
+
+    center.allowsTimeSensitive = true
+    await model.refreshStatus()
+    #expect(model.warning == nil)
+  }
+
+  @Test
+  func restAlertsStillScheduleWhileTimeSensitiveAlertsAreOff() async {
+    let (model, center, _) = makeModel(status: .authorized)
+    center.allowsTimeSensitive = false
+    await model.load()
+    model.restDeadlineChanged(Date.now.addingTimeInterval(60))
+    await settle()
+    #expect(center.scheduled.count == 1)
+    model.restDeadlineChanged(nil)
+    await settle()
+    #expect(center.scheduled.isEmpty)
+  }
+
+  @Test
+  func tryingAgainClearsThePermissionWarning() async {
+    let (model, center, _) = makeModel(grants: false)
+    await model.load()
+    await model.setEnabled(true)
+    #expect(model.warning == .permissionDenied)
+
+    center.authorization = .authorized
+    await model.setEnabled(true)
+    #expect(model.warning == nil)
+    #expect(model.isEnabled)
   }
 }

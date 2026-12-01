@@ -8,18 +8,27 @@ enum NotificationAuthorization: Equatable, Sendable {
   case authorized
 }
 
+/// What iOS currently allows OneSet to deliver.
+struct NotificationStatus: Equatable, Sendable {
+  var authorization: NotificationAuthorization
+  /// Whether time-sensitive notifications may break through Focus modes, including Do Not Disturb.
+  var allowsTimeSensitive: Bool
+}
+
 /// The notification center operations rest alerts use.
 @MainActor
 protocol NotificationCentering: AnyObject {
-  func authorizationStatus() async -> NotificationAuthorization
+  func status() async -> NotificationStatus
   /// Asks iOS for permission. Returns whether alerts are now allowed.
   func requestAuthorization() async throws -> Bool
-  /// Submits a one-shot request synchronously so a later removal can find it.
+  /// Submits a one-shot request synchronously so a later removal can find it. The center decides how
+  /// the alert is delivered.
   func addRestAlert(identifier: String, title: String, after interval: TimeInterval)
   func removeRestAlert(identifier: String)
 }
 
-/// The system notification center. Presents rest alerts as a sound while OneSet is in the foreground.
+/// The system notification center. Delivers rest alerts as time-sensitive notifications so Focus modes
+/// let them through, and presents them as a sound while OneSet is in the foreground.
 @MainActor
 final class SystemNotificationCenter: NSObject, NotificationCentering, UNUserNotificationCenterDelegate {
   private let center = UNUserNotificationCenter.current()
@@ -30,12 +39,17 @@ final class SystemNotificationCenter: NSObject, NotificationCentering, UNUserNot
     center.delegate = self
   }
 
-  func authorizationStatus() async -> NotificationAuthorization {
-    switch await center.notificationSettings().authorizationStatus {
+  func status() async -> NotificationStatus {
+    let settings = await center.notificationSettings()
+    let authorization: NotificationAuthorization = switch settings.authorizationStatus {
     case .authorized: .authorized
     case .notDetermined: .notDetermined
     default: .denied
     }
+    // Only an explicit iOS "off" warrants a warning; "not supported" is treated as allowed.
+    return NotificationStatus(
+      authorization: authorization, allowsTimeSensitive: settings.timeSensitiveSetting != .disabled
+    )
   }
 
   func requestAuthorization() async throws -> Bool {
@@ -46,6 +60,7 @@ final class SystemNotificationCenter: NSObject, NotificationCentering, UNUserNot
     let content = UNMutableNotificationContent()
     content.title = title
     content.sound = .default
+    content.interruptionLevel = .timeSensitive
     let trigger = UNTimeIntervalNotificationTrigger(timeInterval: interval, repeats: false)
     let request = UNNotificationRequest(identifier: identifier, content: content, trigger: trigger)
     center.add(request) { [logger] error in
@@ -69,8 +84,20 @@ final class SystemNotificationCenter: NSObject, NotificationCentering, UNUserNot
 /// Stands in for the system center in UI tests, which must never show system prompts.
 @MainActor
 final class InertNotificationCenter: NotificationCentering {
-  private var granted = false
-  func authorizationStatus() async -> NotificationAuthorization { granted ? .authorized : .notDetermined }
+  private var granted: Bool
+  private let allowsTimeSensitive: Bool
+
+  /// UI tests use the defaults; development routes may preset a permission state to preview it.
+  init(granted: Bool = false, allowsTimeSensitive: Bool = true) {
+    self.granted = granted
+    self.allowsTimeSensitive = allowsTimeSensitive
+  }
+
+  func status() async -> NotificationStatus {
+    NotificationStatus(
+      authorization: granted ? .authorized : .notDetermined, allowsTimeSensitive: allowsTimeSensitive
+    )
+  }
   func requestAuthorization() async throws -> Bool {
     granted = true
     return true
