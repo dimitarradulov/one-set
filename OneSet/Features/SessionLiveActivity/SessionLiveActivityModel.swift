@@ -1,0 +1,111 @@
+import Foundation
+import OSLog
+
+/// Owns the Session Live Activity lifecycle: maps the active session to what the Lock Screen and
+/// Dynamic Island show, and keeps one system activity in step with it. It never asks for permission;
+/// when iOS refuses to start an activity, training carries on without one.
+@MainActor
+final class SessionLiveActivityModel {
+  /// What the lifter's session should look like outside OneSet.
+  private struct Target: Equatable {
+    let attributes: SessionActivityAttributes
+    var content: SessionLiveActivityContent
+  }
+
+  /// What the center has been told for the running activity.
+  private struct Shown {
+    let id: String
+    let sessionID: UUID
+    var content: SessionLiveActivityContent
+  }
+
+  private let center: any LiveActivityCentering
+  private let logger = Logger(subsystem: "OneSet", category: "LiveActivity")
+  private var target: Target?
+  private var shown: Shown?
+  /// The session iOS refused an activity for, so later changes do not ask again.
+  private var refusedSessionID: UUID?
+  private var worker: Task<Void, Never>?
+
+  init(center: any LiveActivityCentering) {
+    self.center = center
+  }
+
+  /// Called when the active session changes in any way, including becoming nil. Never throws and
+  /// returns at once; the center is brought in step in the background.
+  func sessionChanged(_ session: WorkoutSession?) {
+    target = session.map(Self.target(for:))
+    if target?.attributes.sessionID != refusedSessionID { refusedSessionID = nil }
+    guard worker == nil else { return }
+    worker = Task {
+      await drain()
+      worker = nil
+    }
+  }
+
+  /// What a session shows. Rest content is added by the rest ticket; for now the deadline stays empty.
+  private static func target(for session: WorkoutSession) -> Target {
+    Target(
+      attributes: SessionActivityAttributes(
+        sessionID: session.id, workoutName: session.workoutName, startedAt: session.startedAt),
+      content: SessionLiveActivityContent(
+        state: .init(
+          completedExercises: session.completedExerciseCount,
+          totalExercises: session.exercises.count,
+          restDeadline: nil
+        ),
+        staleDate: nil
+      )
+    )
+  }
+
+  private enum Step {
+    case end(id: String)
+    case start(Target)
+    case update(id: String, SessionLiveActivityContent)
+  }
+
+  /// Applies the latest target one request at a time. The target is read again after every
+  /// suspension, so changes that arrive meanwhile are never lost or applied out of order.
+  private func drain() async {
+    while let step = nextStep() {
+      switch step {
+      case .end(let id):
+        shown = nil
+        await center.end(id: id)
+      case .start(let target):
+        start(target)
+      case .update(let id, let content):
+        shown?.content = content
+        await center.update(id: id, content: content)
+      }
+    }
+  }
+
+  private func nextStep() -> Step? {
+    guard let target else {
+      return shown.map { .end(id: $0.id) }
+    }
+    if let shown {
+      if shown.sessionID != target.attributes.sessionID { return .end(id: shown.id) }
+      return shown.content == target.content ? nil : .update(id: shown.id, target.content)
+    }
+    return refusedSessionID == target.attributes.sessionID ? nil : .start(target)
+  }
+
+  private func start(_ target: Target) {
+    let sessionID = target.attributes.sessionID
+    // Reuse an activity iOS already shows for this session instead of adding a second one.
+    if let existing = center.activities().first(where: { $0.sessionID == sessionID }) {
+      shown = Shown(id: existing.id, sessionID: sessionID, content: existing.content)
+      return
+    }
+    do {
+      let id = try center.start(target.attributes, content: target.content)
+      shown = Shown(id: id, sessionID: sessionID, content: target.content)
+    } catch {
+      refusedSessionID = sessionID
+      logger.info("Session Live Activity not started: \(error.localizedDescription)")
+    }
+  }
+}

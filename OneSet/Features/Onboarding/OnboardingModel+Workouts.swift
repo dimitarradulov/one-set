@@ -1,6 +1,18 @@
 import Foundation
 
 extension OnboardingModel {
+  /// Feeds everything that mirrors the active session outside the screen: the rest alert and the
+  /// Session Live Activity.
+  func notifyOutsideSurfaces(of previous: WorkoutSession?) {
+    let session = activeWorkoutSession
+    let previousDeadline = previous?.restSlotID == nil ? nil : previous?.restDeadline
+    let deadline = session?.restSlotID == nil ? nil : session?.restDeadline
+    if previousDeadline != deadline || previous?.id != session?.id {
+      restAlerts?.restDeadlineChanged(deadline)
+    }
+    sessionLiveActivity?.sessionChanged(session)
+  }
+
   func previewWorkout(programID: TrainingProgram.ID, workoutID: WorkoutTemplate.ID, week: Int? = nil) {
     guard selectedProgramID == programID,
           let program = catalog.program(id: programID),

@@ -121,6 +121,11 @@ struct WorkoutSession: Codable, Hashable, Identifiable, Sendable {
   private(set) var originalExercises: [Exercise]?
   private(set) var startingExerciseKeys: [String: String]?
 
+  /// Exercises with a logged set, the count the session shows as completed (for example 3/7).
+  var completedExerciseCount: Int {
+    setEntries.values.filter { $0.completedAt != nil }.count
+  }
+
   var newSubstitutions: [Exercise] {
     exercises.filter { exercise in
       guard let startingKey = startingExerciseKeys?[exercise.slotID] else { return false }
