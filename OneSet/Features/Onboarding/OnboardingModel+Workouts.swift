@@ -13,6 +13,14 @@ extension OnboardingModel {
     sessionLiveActivity?.sessionChanged(session)
   }
 
+  /// Called at launch and when OneSet returns to the foreground. Waits until the active session has
+  /// been read for the signed-in account: before that, a missing session only means it has not
+  /// loaded yet, and the activity must not be ended for it. The first load feeds the activity itself.
+  func reconcileSessionLiveActivity() {
+    guard resolvedAccountID != nil else { return }
+    sessionLiveActivity?.reconcile(activeWorkoutSession)
+  }
+
   func previewWorkout(programID: TrainingProgram.ID, workoutID: WorkoutTemplate.ID, week: Int? = nil) {
     guard selectedProgramID == programID,
           let program = catalog.program(id: programID),

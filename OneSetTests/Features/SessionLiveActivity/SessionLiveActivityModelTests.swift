@@ -187,4 +187,92 @@ struct SessionLiveActivityModelTests {
     #expect(center.running.count == 1)
     #expect(center.requests.last == .update(id: "activity-1", content(2)))
   }
+
+  // MARK: Reconcile on launch and return to foreground
+
+  private func seed(_ center: FakeLiveActivityCenter, for session: WorkoutSession, completed: Int = 0) {
+    let attributes = SessionActivityAttributes(
+      sessionID: session.id, workoutName: session.workoutName, startedAt: session.startedAt)
+    _ = try? center.start(attributes, content: content(completed))
+  }
+
+  @Test
+  func reconcileReconnectsToTheMatchingActivityAndRefreshesItsContent() async {
+    let center = FakeLiveActivityCenter()
+    let id = UUID()
+    seed(center, for: makeSession(id: id), completed: 0)
+    let model = SessionLiveActivityModel(center: center)
+    model.reconcile(makeSession(id: id, completed: 2))
+    await settle()
+    #expect(center.running.count == 1)
+    #expect(center.requests.filter { if case .start = $0 { true } else { false } }.count == 1)
+    #expect(center.requests.last == .update(id: "activity-1", content(2)))
+  }
+
+  @Test
+  func reconcileStartsAnActivityWhenNoneIsLeft() async {
+    let center = FakeLiveActivityCenter()
+    let model = SessionLiveActivityModel(center: center)
+    let session = makeSession(completed: 1)
+    model.reconcile(session)
+    await settle()
+    let attributes = SessionActivityAttributes(sessionID: session.id, workoutName: "Upper A", startedAt: startedAt)
+    #expect(center.requests == [.start(attributes, content(1))])
+  }
+
+  @Test
+  func reconcileRecreatesAnActivityTheLifterSwipedAway() async {
+    let center = FakeLiveActivityCenter()
+    let model = SessionLiveActivityModel(center: center)
+    let session = makeSession()
+    model.sessionChanged(session)
+    await settle()
+    await center.end(id: "activity-1")
+    model.reconcile(session)
+    await settle()
+    #expect(center.running.map(\.id) == ["activity-2"])
+  }
+
+  @Test
+  func reconcileEndsEveryActivityWhenNoSessionIsActive() async {
+    let center = FakeLiveActivityCenter()
+    seed(center, for: makeSession())
+    seed(center, for: makeSession())
+    let model = SessionLiveActivityModel(center: center)
+    model.reconcile(nil)
+    await settle()
+    #expect(center.running.isEmpty)
+    #expect(center.requests.filter { if case .end = $0 { true } else { false } }.count == 2)
+  }
+
+  @Test
+  func reconcileEndsOrphansAndDuplicatesButKeepsTheMatchingActivity() async {
+    let center = FakeLiveActivityCenter()
+    let id = UUID()
+    seed(center, for: makeSession())
+    seed(center, for: makeSession(id: id))
+    seed(center, for: makeSession(id: id))
+    let model = SessionLiveActivityModel(center: center)
+    model.reconcile(makeSession(id: id))
+    await settle()
+    #expect(center.running.count == 1)
+    #expect(center.running.first?.sessionID == id)
+  }
+
+  @Test
+  func reconcileClearsARefusedStartSoItTriesAgain() async {
+    let center = FakeLiveActivityCenter()
+    center.refusesStart = true
+    let model = SessionLiveActivityModel(center: center)
+    let session = makeSession()
+    model.sessionChanged(session)
+    await settle()
+    center.refusesStart = false
+    model.sessionChanged(session)
+    await settle()
+    #expect(center.running.isEmpty)
+    model.reconcile(session)
+    await settle()
+    #expect(center.running.count == 1)
+  }
 }
