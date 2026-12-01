@@ -67,6 +67,9 @@ _Avoid_: Schedule, training days (when meaning the program's own frequency)
 
 **Rest alert**: A notification on the training device that a rest has ended, sent only when the lifter has turned rest alerts on for that device.
 
+**Session Live Activity**: A view of the active session shown outside OneSet, on the Lock Screen and in the Dynamic Island. It shows the rest countdown during a rest and the session duration otherwise. It is never a rest alert.
+_Avoid_: Rest widget, rest timer notification
+
 **Technical failure**: The stopping point at which another repetition would require unacceptable technique breakdown.
 
 **Momentary muscular failure**: The point at which another full repetition cannot be completed with the prescribed movement standard.

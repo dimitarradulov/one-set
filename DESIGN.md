@@ -294,7 +294,7 @@ These headings group rows; they are not additional navigation destinations. Vari
 | Settings → Account deletion | Titled “Coming soon” placeholder |
 | Settings → Sign out | Always confirm sign-out, using the pending-setup or pending-workout warning when applicable, and preserve error handling |
 
-Rest alerts permission copy and accessibility: after a denial the switch returns to off and the section reads “Rest alerts need notification permission. Allow notifications for OneSet in iOS Settings, then turn this on again.” with an Open Settings button. When the switch is on but iOS notifications are off, the section reads “Notifications are off for OneSet” and “Rest alerts stay on. Allow notifications for OneSet in iOS Settings to receive them.” with the same button. Each state is also announced to VoiceOver when it appears, the switch carries a hint that points to the explanation below it, and the disabled Units row reads the lock note as its hint.
+Rest alerts permission copy and accessibility: after a denial the switch returns to off and the section reads “Rest alerts need notification permission. Allow notifications for OneSet in iOS Settings, then turn this on again.” with an Open Settings button. When the switch is on but iOS notifications are off, the section reads “Notifications are off for OneSet” and “Rest alerts stay on. Allow notifications for OneSet in iOS Settings to receive them.” with the same button. Each state is also announced to VoiceOver when it appears, the switch carries a hint that points to the explanation below it, and the disabled Units row reads the lock note as its hint. When rest alerts are on and iOS reports time-sensitive notifications are off for OneSet, the section reads “Time-sensitive alerts are off for OneSet, so Focus modes may silence rest alerts” with the same Open Settings button. The explanation under the switch notes that alerts vibrate instead of playing a sound when the silent switch is on.
 
 Downloaded videos will eventually let users inspect exercise-video storage and remove downloaded copies to free space. This pass adds its destination only, without implementing video management.
 
@@ -437,8 +437,18 @@ Rest is secondary to logging and must not lock the screen.
 - Show `Skip` and adjustment access without making them more prominent than the countdown.
 - Start each superset countdown at 3:00. Skip and adjustments apply to the current countdown.
 - Timer state survives navigation/relaunch; visual design should communicate continuity rather than modal interruption.
-- When rest completes, use notification/haptic behavior when permitted and update the bar to a clear ready state.
+- When rest completes, send a time-sensitive rest alert when rest alerts are on and update the bar to a clear ready state.
 - Keep “Rest complete” in the same position until the next completion. Skip dismisses the card; finishing a workout does not require waiting for rest.
+
+#### Session Live Activity
+
+Shown on the Lock Screen and in the Dynamic Island for the whole active session (FR-29). Display only.
+
+- **Resting:** the rest countdown is the dominant element in `metric` style, with the workout name and completed count (e.g. 3/7) secondary.
+- **Not resting:** session duration counts up in the same position, with the same secondary line.
+- **Rest complete:** replaces the countdown with “Rest complete” after the deadline passes while OneSet is in the background, until OneSet is next opened.
+- Never name a current or next exercise; exercises may be logged out of order.
+- Compact and minimal Dynamic Island presentations show only the countdown or duration.
 
 ### Supersets
 
