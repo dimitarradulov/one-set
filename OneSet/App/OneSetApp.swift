@@ -184,13 +184,17 @@ struct OneSetApp: App {
       .id(ObjectIdentifier(authentication))
       .tint(OneSetColors.accent)
       .task { await restAlerts.load() }
+      .task { onboarding.reconcileSessionLiveActivity() }
       .environment(Clerk.shared)
       .onChange(of: authentication.signedInUser?.id) { _, accountID in
         // Clerk lost or changed identity: drop the old account's access right away.
         if accountID != subscriptionAccounts?.selection?.accountID { subscriptionAccounts?.selectAccount(nil) }
       }
       .onChange(of: scenePhase) { _, phase in
-        if phase == .active { subscriptionAccounts?.appDidReturnToForeground() }
+        if phase == .active {
+          subscriptionAccounts?.appDidReturnToForeground()
+          onboarding.reconcileSessionLiveActivity()
+        }
       }
       #if DEBUG
       .task {

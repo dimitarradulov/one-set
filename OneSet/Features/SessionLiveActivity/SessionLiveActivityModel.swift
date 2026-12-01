@@ -43,6 +43,19 @@ final class SessionLiveActivityModel {
     }
   }
 
+  /// Called at launch and whenever OneSet returns to the foreground. Brings the system activities in
+  /// step with the active session: reconnects to the one for this session or starts it if missing,
+  /// ends every other activity (including when no session is active), refreshes the content, and
+  /// lets a start iOS refused earlier be tried again. It only talks to the Live Activity center, so
+  /// it never schedules a rest alert, retroactive or otherwise.
+  func reconcile(_ session: WorkoutSession?) {
+    refusedSessionID = nil
+    // Forget what was last sent: the system activity may have changed or gone since, so it is read
+    // from the center again and adopted, updated or recreated.
+    shown = nil
+    sessionChanged(session)
+  }
+
   /// What a session shows. Rest content is added by the rest ticket; for now the deadline stays empty.
   private static func target(for session: WorkoutSession) -> Target {
     Target(
@@ -68,7 +81,7 @@ final class SessionLiveActivityModel {
   /// Applies the latest target one request at a time. The target is read again after every
   /// suspension, so changes that arrive meanwhile are never lost or applied out of order.
   private func drain() async {
-    while let step = nextStep() {
+    while let step = nextStep() ?? nextOrphanStep() {
       switch step {
       case .end(let id):
         shown = nil
@@ -91,6 +104,12 @@ final class SessionLiveActivityModel {
       return shown.content == target.content ? nil : .update(id: shown.id, target.content)
     }
     return refusedSessionID == target.attributes.sessionID ? nil : .start(target)
+  }
+
+  /// Any activity that is not the one this model shows: left over from an earlier launch, or for a
+  /// session that is no longer active.
+  private func nextOrphanStep() -> Step? {
+    center.activities().first { $0.id != shown?.id }.map { .end(id: $0.id) }
   }
 
   private func start(_ target: Target) {
