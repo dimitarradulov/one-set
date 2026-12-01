@@ -10,5 +10,7 @@
 	<array>
 		<string>webcredentials:exact-liger-3356.clerk.accounts.dev</string>
 	</array>
+	<key>com.apple.developer.usernotifications.time-sensitive</key>
+	<true/>
 </dict>
 </plist>
