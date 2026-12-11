@@ -340,6 +340,11 @@ extension WorkoutRecordingScreen {
     .accessibilityIdentifier("recording.exercise.\(exercise.slotID).open")
   }
 
+  private func displayWeight(_ input: String) -> String {
+    guard let value = WorkoutSession.parseWeight(input) else { return input }
+    return value.formatted(.number.precision(.fractionLength(0...1)))
+  }
+
   @ViewBuilder
   private func previousPerformanceView(for exercise: WorkoutSession.Exercise) -> some View {
     if let result = previousPerformances[exercise.slotID] {
@@ -347,7 +352,7 @@ extension WorkoutRecordingScreen {
         Text(result.isSameProgramWorkout ? "Previous in this workout" : "Latest elsewhere · \(result.workoutName)")
           .font(OneSetTypography.caption)
           .foregroundStyle(OneSetColors.textSecondary)
-        Text("\(result.weightInput) \(result.weightUnit.rawValue) × \(result.repsInput) reps")
+        Text("\(displayWeight(result.weightInput)) \(result.weightUnit.rawValue) × \(result.repsInput) reps")
           .font(OneSetTypography.label)
           .foregroundStyle(OneSetColors.textPrimary)
         if !result.isSameProgramWorkout {

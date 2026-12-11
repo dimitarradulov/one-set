@@ -44,7 +44,7 @@ struct HistoryModelTests {
     let rowResult = try #require(historySession.setEntries["slot-row"])
     #expect(model.completedExerciseCount(for: historySession) == 1)
     let converted = Measurement(value: 100, unit: UnitMass.pounds).converted(to: .kilograms).value
-      .formatted(.number.precision(.fractionLength(0...2)))
+      .formatted(.number.precision(.fractionLength(0...1)))
     #expect(model.formattedWeight(rowResult, in: historySession) == "\(converted) kg")
     #expect(model.programName(for: historySession) == "Unavailable program")
     #expect(model.months().count == 1)

@@ -211,13 +211,13 @@ final class HistoryModel {
   func formattedWeight(_ entry: WorkoutSession.SetEntry, in session: WorkoutSession) -> String? {
     guard let value = WorkoutSession.parseWeight(entry.weightInput) else { return nil }
     let recordedUnit = entry.recordedWeightUnit ?? session.weightUnit
-    guard recordedUnit != displayUnit else {
-      return "\(entry.weightInput.trimmingCharacters(in: .whitespacesAndNewlines)) \(displayUnit.rawValue)"
+    var displayValue = value
+    if recordedUnit != displayUnit {
+      let source = recordedUnit == .kilograms ? UnitMass.kilograms : UnitMass.pounds
+      let target = displayUnit == .kilograms ? UnitMass.kilograms : UnitMass.pounds
+      displayValue = Measurement(value: value, unit: source).converted(to: target).value
     }
-    let source = recordedUnit == .kilograms ? UnitMass.kilograms : UnitMass.pounds
-    let target = displayUnit == .kilograms ? UnitMass.kilograms : UnitMass.pounds
-    let converted = Measurement(value: value, unit: source).converted(to: target).value
-    return "\(converted.formatted(.number.precision(.fractionLength(0...2)))) \(displayUnit.rawValue)"
+    return "\(displayValue.formatted(.number.precision(.fractionLength(0...1)))) \(displayUnit.rawValue)"
   }
 
   func duration(for session: WorkoutSession) -> String {

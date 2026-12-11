@@ -850,7 +850,8 @@ extension WorkoutRepositorySetTests {
     await history.reload()
     #expect(history.sessions.map(\.id) == [finished.id])
     let entry = try #require(finished.setEntries["slot-a"])
-    #expect(history.formattedWeight(entry, in: finished) == "\(correctedWeight) \(session.weightUnit.rawValue)")
+    #expect(history.formattedWeight(entry, in: finished)
+      == "\(23.75.formatted(.number.precision(.fractionLength(0...1)))) \(session.weightUnit.rawValue)")
 
     let performance = ExercisePerformanceModel(exerciseKey: "row", unit: session.weightUnit,
       loadLocal: { [finished] }, fetchPage: nil, isCurrent: { true })

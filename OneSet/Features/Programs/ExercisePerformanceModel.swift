@@ -99,5 +99,5 @@ final class ExercisePerformanceModel {
 
   var heaviest: Result? { results.max { $0.weight < $1.weight } }
   var estimatedMaximum: Double? { results.filter { $0.reps <= 10 }.map { $0.weight * (1 + Double($0.reps) / 30) }.max() }
-  func weight(_ value: Double) -> String { "\(value.formatted(.number.precision(.fractionLength(0...2)))) \(unit.rawValue)" }
+  func weight(_ value: Double) -> String { "\(value.formatted(.number.precision(.fractionLength(0...1)))) \(unit.rawValue)" }
 }
