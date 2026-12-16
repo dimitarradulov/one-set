@@ -5,6 +5,10 @@ function swiftString(value: string): string {
   return JSON.stringify(value);
 }
 
+function optionalSwiftString(value: unknown): string {
+  return typeof value === 'string' ? swiftString(value) : 'nil';
+}
+
 function swiftRepRange(range: { minimum: number; maximum: number }, scope?: string): string {
   const scopeName = scope === 'each_leg' ? '.eachLeg' : scope === 'each_side' ? '.eachSide' : '.reps';
   return `RepTarget(minimum: ${range.minimum}, maximum: ${range.maximum}, scope: ${scopeName})`;
@@ -20,7 +24,8 @@ export function generateBundledSwift(catalog: CatalogSource): string {
         .sort((first, second) => first.position - second.position).map(slot => {
         const exercise = exercises.get(slot.exercise);
         if (!exercise) throw new Error(`slot ${slot.key} references missing exercise ${slot.exercise}`);
-        const videoKey = typeof exercise.video_key === 'string' ? swiftString(exercise.video_key) : 'nil';
+        const videoKey = optionalSwiftString(exercise.video_key);
+        const thumbnailKey = optionalSwiftString(exercise.thumbnail_key);
         const target = swiftRepRange(slot.reps, slot.scope);
         const defaults = swiftRepRange(exercise.default_reps);
         return [
@@ -31,7 +36,7 @@ export function generateBundledSwift(catalog: CatalogSource): string {
           `              stoppingGuidance: ${swiftString(slot.stopping_guidance ?? exercise.stopping_guidance)},`,
           `              warmupGuidance: ${swiftString(exercise.warmup_guidance)},`,
           `              restSeconds: ${exercise.rest_seconds}, defaultRepTarget: ${defaults},`,
-          `              videoKey: ${videoKey}`, '            )',
+          `              videoKey: ${videoKey}, thumbnailKey: ${thumbnailKey}`, '            )',
         ].join('\n');
       });
       const pairs = (workout.supersets ?? []).map(pair =>
@@ -67,7 +72,8 @@ export function generateBundledSwift(catalog: CatalogSource): string {
     `      instructions: ${swiftString(exercise.instructions)},`,
     `      stoppingGuidance: ${swiftString(exercise.stopping_guidance)},`,
     `      warmupGuidance: ${swiftString(exercise.warmup_guidance)},`,
-    `      restSeconds: ${exercise.rest_seconds}, videoKey: ${typeof exercise.video_key === 'string' ? swiftString(exercise.video_key) : 'nil'}`,
+    `      restSeconds: ${exercise.rest_seconds}, videoKey: ${optionalSwiftString(exercise.video_key)},`,
+    `      thumbnailKey: ${optionalSwiftString(exercise.thumbnail_key)}`,
     '    )',
   ].join('\n'));
   return [

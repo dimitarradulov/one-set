@@ -10,6 +10,7 @@ import { validateCatalogSource } from '../src/catalog-validation.js';
 import {
   exerciseVideoEncodeArguments,
   setExerciseVideo,
+  uploadExerciseThumbnails,
   uploadExerciseVideos,
   wranglerVideoUploader,
   type ExerciseVideoUploader,
@@ -316,6 +317,23 @@ test('the Wrangler uploader stops on errors other than a missing object', async 
   }), /Could not upload oneset-videos\/.*Authentication error/s);
 });
 
+test('the Wrangler uploader retries a transient Cloudflare error before giving up', async () => {
+  const key = `exercise-thumbnails/machine-chest-press/${chestPressHash}.jpg`;
+  const metadata = { contentType: 'image/jpeg', cacheControl: 'public, max-age=31536000, immutable' };
+  const badGateway = { exitCode: 1, output: '✘ [ERROR] Failed to fetch /objects - 502: Bad Gateway;\n' };
+  let calls = 0;
+  const recovering = wranglerVideoUploader({
+    run: async () => (++calls < 3 ? badGateway : { exitCode: 0, output: 'Upload complete.\n' }),
+  });
+  await recovering.put(key, '/thumbnails/machine-chest-press.jpg', metadata);
+  assert.equal(calls, 3);
+
+  calls = 0;
+  const failing = wranglerVideoUploader({ run: async () => { calls++; return badGateway; } });
+  await assert.rejects(failing.put(key, '/thumbnails/machine-chest-press.jpg', metadata), /502: Bad Gateway/);
+  assert.equal(calls, 3);
+});
+
 test('the catalog CLI upload-videos command exits with the refusal before running Wrangler', async () => {
   const fixture = await makeFixture({ 'chest-press-machine.mp4': 'misnamed video' });
   try {
@@ -422,6 +440,47 @@ test('the catalog CLI set-video command with --publish stops on missing credenti
       return true;
     });
     assert.equal(await readFile(fixture.exercisesPath, 'utf8'), exercisesYAML);
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('upload-thumbnails stores JPEGs at content-addressed thumbnail keys and writes thumbnail_key', async () => {
+  const fixture = await makeFixture({});
+  const thumbnails = join(fixture.root, 'thumbnails');
+  await mkdir(thumbnails);
+  await writeFile(join(thumbnails, 'machine-chest-press.jpg'), 'chest press video');
+  const uploader = new FakeUploader();
+  try {
+    const result = await uploadExerciseThumbnails({
+      source: fixture.source, thumbnails, dryRun: false, uploader, log: silent(),
+    });
+
+    const key = `exercise-thumbnails/machine-chest-press/${chestPressHash}.jpg`;
+    assert.deepEqual(uploader.puts, [`put ${key}`]);
+    assert.equal(uploader.objects.get(key)?.contentType, 'image/jpeg');
+    assert.equal(uploader.objects.get(key)?.cacheControl, 'public, max-age=31536000, immutable');
+    assert.deepEqual(result.keyChanges, [{ exercise: 'machine-chest-press', to: key }]);
+    const text = await readFile(fixture.exercisesPath, 'utf8');
+    assert.equal(text.split('\n').filter(line => !line.startsWith('    thumbnail_key: ')).join('\n'), exercisesYAML);
+    const exercises = await readExercises(fixture.exercisesPath);
+    assert.equal(exercises[0].thumbnail_key, key);
+    assert.equal(exercises[0].video_key, undefined);
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('upload-thumbnails refuses files that are not <exercise-key>.jpg', async () => {
+  const fixture = await makeFixture({});
+  const thumbnails = join(fixture.root, 'thumbnails');
+  await mkdir(thumbnails);
+  await writeFile(join(thumbnails, 'machine-chest-press.png'), 'png');
+  try {
+    await assert.rejects(
+      uploadExerciseThumbnails({ source: fixture.source, thumbnails, dryRun: false, uploader: new FakeUploader(), log: silent() }),
+      /not named <exercise-key>\.jpg/,
+    );
   } finally {
     await rm(fixture.root, { recursive: true, force: true });
   }

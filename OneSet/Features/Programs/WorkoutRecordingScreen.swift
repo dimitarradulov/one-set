@@ -108,7 +108,8 @@ struct WorkoutRecordingScreen: View {
           exercise: exercise,
           library: model.catalog.exerciseLibrary.values.sorted {
             $0.name.localizedStandardCompare($1.name) == .orderedAscending
-          }
+          },
+          thumbnails: model.exerciseThumbnails
         ) { key in
           Task {
             if await model.applyWorkoutEdit(sessionID: session.id, slotID: exercise.slotID, action: {

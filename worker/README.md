@@ -101,6 +101,24 @@ Uploads finish before the command writes each exercise's `video_key` into `catal
 
 After keys change, regenerate the bundled catalog with `generate-bundled`, because the catalog source tests compare it with the checked-in Swift fallback. Commit both files, then preview and publish as usual.
 
+## Exercise thumbnails
+
+Each exercise can have a square thumbnail, shown beside its name when a lifter replaces an exercise. Thumbnails are cropped from the MoveKit exercise library posters and stored like videos (see [ADR 0003](../docs/adr/0003-public-content-addressed-exercise-videos.md)): public, content-addressed objects at `exercise-thumbnails/<exercise-key>/<sha256>.jpg` in the `oneset-videos` bucket, with `Content-Type: image/jpeg` and the same immutable `Cache-Control`. The catalog links them with `thumbnail_key`, and the app downloads `<media base URL>/<thumbnail_key>`.
+
+[`catalog/movekit.yaml`](catalog/movekit.yaml) records the MoveKit slug behind each exercise. The links were made by comparing the first frame of each exercise video with the MoveKit posters, so they name the clip the video actually uses. Add a line there when an exercise gets a MoveKit clip.
+
+From `worker/` on macOS, crop the posters for every linked exercise, then upload them:
+
+```sh
+swift scripts/crop-exercise-thumbnails.swift --posters /path/to/movekit/posters --output /path/to/thumbnails
+npm run catalog -- upload-thumbnails --thumbnails /path/to/thumbnails --dry-run
+# Review the planned uploads and thumbnail_key changes, then:
+npm run catalog -- upload-thumbnails --thumbnails /path/to/thumbnails
+npm run catalog -- generate-bundled
+```
+
+`upload-thumbnails` behaves exactly like `upload-videos`, for `<exercise-key>.jpg` files and the `thumbnail_key` field. The crop tool writes 320-pixel JPEGs centred on the figure and keeps the poster's background. Commit `catalog/exercises.yaml` and the regenerated Swift fallback, then preview and publish.
+
 ## Production environment
 
 The `production` environment in `wrangler.jsonc` deploys the Worker as `oneset-api` at `https://oneset-api.dimitarradulovv.workers.dev`, the URL the Release build calls. It is configured but not deployed. It needs a production Clerk instance and a production database, which do not exist yet. Set it up in this order:

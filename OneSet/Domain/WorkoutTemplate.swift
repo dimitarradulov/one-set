@@ -61,6 +61,8 @@ struct WorkoutExercise: Codable, Hashable, Identifiable, Sendable {
   let restSeconds: Int?
   let defaultRepTarget: RepTarget?
   let videoKey: String?
+  /// The catalog `thumbnail_key`: a square poster of the exercise served from the media host.
+  let thumbnailKey: String?
 
   init(
     id: String? = nil,
@@ -72,7 +74,8 @@ struct WorkoutExercise: Codable, Hashable, Identifiable, Sendable {
     warmupGuidance: String = "",
     restSeconds: Int? = nil,
     defaultRepTarget: RepTarget? = nil,
-    videoKey: String? = nil
+    videoKey: String? = nil,
+    thumbnailKey: String? = nil
   ) {
     self.id = id ?? name
     self.exerciseKey = exerciseKey ?? name
@@ -84,6 +87,7 @@ struct WorkoutExercise: Codable, Hashable, Identifiable, Sendable {
     self.restSeconds = restSeconds
     self.defaultRepTarget = defaultRepTarget
     self.videoKey = videoKey
+    self.thumbnailKey = thumbnailKey
   }
 
   /// The same exercise with a different exercise video.
@@ -91,7 +95,8 @@ struct WorkoutExercise: Codable, Hashable, Identifiable, Sendable {
     Self(
       id: id, exerciseKey: exerciseKey, name: name, repTarget: repTarget,
       instructions: instructions, stoppingGuidance: stoppingGuidance, warmupGuidance: warmupGuidance,
-      restSeconds: restSeconds, defaultRepTarget: defaultRepTarget, videoKey: videoKey
+      restSeconds: restSeconds, defaultRepTarget: defaultRepTarget, videoKey: videoKey,
+      thumbnailKey: thumbnailKey
     )
   }
 
@@ -102,7 +107,8 @@ struct WorkoutExercise: Codable, Hashable, Identifiable, Sendable {
     return Self(
       id: id, exerciseKey: exerciseKey, name: name, repTarget: target,
       instructions: instructions, stoppingGuidance: stoppingGuidance, warmupGuidance: warmupGuidance,
-      restSeconds: restSeconds, defaultRepTarget: target, videoKey: videoKey
+      restSeconds: restSeconds, defaultRepTarget: target, videoKey: videoKey,
+      thumbnailKey: thumbnailKey
     )
   }
 }

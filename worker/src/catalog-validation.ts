@@ -84,6 +84,24 @@ function exerciseVideoKeyError(value: unknown, exerciseKey: unknown): string | u
   return undefined;
 }
 
+const exerciseThumbnailKeyPattern = /^exercise-thumbnails\/([a-z0-9][a-z0-9_-]*)\/[0-9a-f]{64}\.jpg$/;
+
+/** The content-addressed key of an exercise thumbnail, stored and served like a video (ADR 0003). */
+export function exerciseThumbnailKey(exerciseKey: string, sha256: string): string {
+  return `exercise-thumbnails/${exerciseKey}/${sha256}.jpg`;
+}
+
+/** An exercise thumbnail key is `exercise-thumbnails/<exercise key>/<sha256 hex>.jpg`, or absent. */
+function exerciseThumbnailKeyError(value: unknown, exerciseKey: unknown): string | undefined {
+  if (value === undefined || value === null) return undefined;
+  const expected = `thumbnail_key must be ${exerciseThumbnailKey(String(exerciseKey), '<64 lowercase hex>')} when supplied`;
+  if (typeof value !== 'string') return expected;
+  const match = exerciseThumbnailKeyPattern.exec(value);
+  if (!match) return expected;
+  if (match[1] !== exerciseKey) return `thumbnail_key belongs to exercise ${match[1]}; ${expected}`;
+  return undefined;
+}
+
 function asObjects(value: unknown): JsonObject[] | undefined {
   return Array.isArray(value) && value.every(isObject) ? value : undefined;
 }
@@ -212,6 +230,8 @@ export function validateCatalogSource(
     if (!range(exercise.default_reps)) errors.push(`${label} needs positive default_reps bounds (maximum 100)`);
     const videoKeyError = exerciseVideoKeyError(exercise.video_key, exercise.key);
     if (videoKeyError) errors.push(`${label} ${videoKeyError}`);
+    const thumbnailKeyError = exerciseThumbnailKeyError(exercise.thumbnail_key, exercise.key);
+    if (thumbnailKeyError) errors.push(`${label} ${thumbnailKeyError}`);
   }
 
   const programs: CatalogProgram[] = [];

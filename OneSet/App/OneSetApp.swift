@@ -53,6 +53,7 @@ struct OneSetApp: App {
     model.trainingDays = launch.trainingDays
     model.accountDeletion = dependencies.accountDeletion
     model.exerciseVideos = dependencies.exerciseVideos
+    model.exerciseThumbnails = dependencies.exerciseThumbnails
     #if DEBUG
     if arguments.contains("--ui-welcome-account-deleted") { model.noteAccountDeleted() }
     #endif
@@ -128,6 +129,7 @@ struct OneSetApp: App {
       )
       onboarding.accountDeletion = dependencies.accountDeletion
       onboarding.exerciseVideos = dependencies.exerciseVideos
+      onboarding.exerciseThumbnails = dependencies.exerciseThumbnails
       authentication = AuthenticationModel(service: dependencies.authentication)
       subscriptionSettings = Self.subscriptionSettings(for: dependencies)
       let accounts = dependencies.subscriptionAccess as? any SubscriptionAccountSelecting
@@ -155,6 +157,7 @@ struct OneSetApp: App {
       )
       onboarding.accountDeletion = dependencies.accountDeletion
       onboarding.exerciseVideos = dependencies.exerciseVideos
+      onboarding.exerciseThumbnails = dependencies.exerciseThumbnails
       authentication = AuthenticationModel(service: dependencies.authentication)
       subscriptionSettings = Self.subscriptionSettings(for: dependencies)
       let accounts = dependencies.subscriptionAccess as? any SubscriptionAccountSelecting
