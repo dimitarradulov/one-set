@@ -225,7 +225,7 @@ extension OnboardingJourneyTests {
     XCTAssertTrue(techniqueDisclosure.waitForExistence(timeout: 3))
     techniqueDisclosure.tap()
     XCTAssertTrue(app.staticTexts["exerciseDetail.techniqueGuidance"].waitForExistence(timeout: 3))
-    XCTAssertTrue(app.staticTexts["exerciseDetail.techniqueGuidance"].label.contains("Lower the weight under control"))
+    XCTAssertTrue(app.staticTexts["exerciseDetail.techniqueGuidance"].label.contains("Step 3. Pull yourself up by driving the elbows down toward your ribs"))
     XCTAssertFalse(app.buttons["exerciseDetail.warmupDisclosure"].exists)
     XCTAssertFalse(app.staticTexts["exerciseDetail.warmupGuidance"].exists)
     app.scrollViews.firstMatch.swipeUp()
@@ -287,7 +287,7 @@ extension OnboardingJourneyTests {
     XCTAssertTrue(app.staticTexts["exerciseDetail.videoPlaceholder"].label.contains("No exercise video yet"))
     app.buttons["exerciseDetail.techniqueDisclosure"].tap()
     XCTAssertTrue(app.staticTexts["exerciseDetail.techniqueGuidance"].waitForExistence(timeout: 3))
-    XCTAssertTrue(app.staticTexts["exerciseDetail.techniqueGuidance"].label.contains("handles start around mid-chest"))
+    XCTAssertTrue(app.staticTexts["exerciseDetail.techniqueGuidance"].label.contains("handles line up with the middle of your chest"))
 
     navigationBack().tap()
     XCTAssertTrue(app.staticTexts["workoutPreview.title"].waitForExistence(timeout: 3))

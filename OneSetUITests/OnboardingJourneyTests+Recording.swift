@@ -26,7 +26,7 @@ extension OnboardingJourneyTests {
         XCTAssertTrue(exercise.waitForExistence(timeout: 3))
         exercise.tap()
         XCTAssertEqual(app.staticTexts["exerciseDetail.title"].label, "Hack Squat Machine")
-        XCTAssertTrue(app.staticTexts["exerciseDetail.techniqueGuidance"].label.contains("Set the machine so your back remains supported"))
+        XCTAssertTrue(app.staticTexts["exerciseDetail.techniqueGuidance"].label.contains("Step 1. Load the machine and step onto the platform under the shoulder pads."))
         XCTAssertTrue(app.staticTexts["exerciseDetail.videoPlaceholder"].exists)
         attachScreenshot(named: "recording-exercise-instructions")
         XCTAssertFalse(app.buttons["exerciseDetail.warmupDisclosure"].exists)
