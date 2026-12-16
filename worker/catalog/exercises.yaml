@@ -820,6 +820,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/cable-curl/7fffb886232004a70ab5b3f907dfc87a0458a0651216bb54fdc2fad2af8b8d2f.mp4
   - key: cable-high-to-low-fly
     name: Cable High-to-Low Fly
     video_key: exercise-videos/cable-high-to-low-fly/d78eee7cafadb3c7431558171bf2889a740f3826cbb7fc15f1add2ee32e7b67d.mp4
@@ -857,6 +858,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/cable-lateral-raise/35f0cf5a261fd2e4a6dce7fd001de40cd0726d29e190fcd77be81c04ac3fb2fb.mp4
   - key: cable-pallof-press
     name: Cable Pallof Press
     video_key: exercise-videos/cable-pallof-press/fd474adf49919803b4cd37df9cb74826d66269dd421b68304a87baef7b6ea81b.mp4
@@ -969,6 +971,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4
   - key: captains-chair-knee-raise
     name: Captain's Chair Knee Raise
     video_key: exercise-videos/captains-chair-knee-raise/d1ab115cd227576cea08b2b911ad5e35cdef92455e35a909e444811135c5e70b.mp4
@@ -1960,6 +1963,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Stop when you cannot complete another rep without losing position or changing your form.
+    video_key: exercise-videos/dumbbell-romanian-deadlift/20d269ec8c24094e48f62525e75dcb966d05afe7610a2d6e3001d285c57117a2.mp4
   - key: dumbbell-russian-twist
     name: Dumbbell Russian Twist
     video_key: exercise-videos/dumbbell-russian-twist/3d67f2d7d344870743a86e25e4c63d712b60595577831a73bcf8d2d1a49cd24f.mp4
@@ -2532,6 +2536,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Stop when you cannot complete another rep without losing position or changing your form.
+    video_key: exercise-videos/front-squat/cb78789b92a01f9bfe73af604cf62b2a37646ea2c735a1a6bfc34a6abc3ac905.mp4
   - key: glute-bridge
     name: Glute Bridge
     video_key: exercise-videos/glute-bridge/3a1a6ac0ede42becc3b8d014291d696529d73f32d1578506c0a1c6db737a3ab2.mp4
@@ -2828,6 +2833,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Stop when you cannot complete another rep without losing position or changing your form.
+    video_key: exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4
   - key: inverted-row
     name: Inverted Row
     video_key: exercise-videos/inverted-row/040dc93e51075db87be7de9185f57b7bcd29d089873b1079cc43733f4ab7f182.mp4
@@ -3341,6 +3347,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4
   - key: leg-extension-static-hold
     name: Leg Extension Hold (10–25 sec)
     default_reps:
@@ -3353,6 +3360,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: End the hold when you can no longer maintain the position with control, then lower the pad slowly.
+    video_key: exercise-videos/leg-extension-static-hold/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4
   - key: leg-press
     name: Leg Press
     video_key: exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4
@@ -3401,6 +3409,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/lying-leg-curl/882bf2a4f7921f8ad9455971103e022a35c8c0fafc7446890c1feb87d7e7c108.mp4
   - key: lying-single-arm-lateral-raise
     name: Side-Lying Single-Arm Lateral Raise
     video_key: exercise-videos/lying-single-arm-lateral-raise/f6e74911749db675573ab7dfff66607f3652f028dcdd4d481ae1dbf54d2bebcb.mp4
@@ -3539,8 +3548,9 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4
   - key: machine-neck-extension
-    name: Neck Extension
+    name: Machine Neck Extension
     default_reps:
       maximum: 20
       minimum: 12
@@ -3552,7 +3562,7 @@ exercises:
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
   - key: machine-neck-flexion
-    name: Neck Flexion
+    name: Machine Neck Flexion
     default_reps:
       maximum: 20
       minimum: 12
@@ -3588,6 +3598,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/machine-preacher-curl/9dc95dd427f93a60b1a4497516e9b65cb5f870c06329ead6cc48e564d9295f90.mp4
   - key: machine-shoulder-press
     name: Machine Shoulder Press
     video_key: exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4
@@ -3665,6 +3676,32 @@ exercises:
     warmup_guidance: Warm up with a few easy reps or an easier variation before your first working set. Do not
       take warm-up sets to failure.
     stopping_guidance: Stop when you cannot complete another rep without losing position or changing your form.
+  - key: neck-extension
+    name: Neck Extension
+    default_reps:
+      maximum: 20
+      minimum: 12
+    instructions: Lower the weight under control, use a comfortable full range, and lift without bouncing.
+      Powerhouse guidance calls for conservative neck work, controlled repetitions, and modest loading.
+    rest_seconds: 120
+    warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
+      weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
+      unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
+    stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/neck-extension/df3967efbd0305ee858ee5939c45fd42bd4a5dd89f23a93e809c9b6741f34ed3.mp4
+  - key: neck-flexion
+    name: Neck Flexion
+    default_reps:
+      maximum: 20
+      minimum: 12
+    instructions: Lower the weight under control, use a comfortable full range, and lift without bouncing.
+      Powerhouse guidance calls for conservative neck work, controlled repetitions, and modest loading.
+    rest_seconds: 120
+    warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
+      weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
+      unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
+    stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/neck-flexion/8226ed40c29ac78a20d2579377b5d2c013b1aa18c2967e69e459f8834afadc08.mp4
   - key: neutral-grip-dumbbell-bench-press
     name: Neutral-Grip Dumbbell Bench Press
     video_key: exercise-videos/neutral-grip-dumbbell-bench-press/16c8d68fe68e4c3ee3ba2807a70d7247eb78f5dfbbf5bbc021b4c966172bcc04.mp4
@@ -3774,6 +3811,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4
   - key: pause-squat
     name: Pause Squat
     video_key: exercise-videos/pause-squat/0b742aebca031bc1557d02005f3897e529048d4da48d9a10478fd9ee2d91f4e9.mp4
@@ -3797,6 +3835,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/pec-deck/2fb287e9c6469f05550060d3d4206569149ed66a7da935192a373ce188335632.mp4
   - key: pendulum-squat
     name: Pendulum Squat
     video_key: exercise-videos/pendulum-squat/81042b55a344453d59702bfd06f8954364c19576239e4f864e98bb3131258f44.mp4
@@ -4145,6 +4184,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Stop when you cannot complete another rep without losing position or changing your form.
+    video_key: exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4
   - key: romanian-deadlift-hamstring-sweep
     name: Hamstring Sweep
     video_key: exercise-videos/romanian-deadlift-hamstring-sweep/7a93ead33f591326be39fc456cf8ebdcee490aee3a558e88fc8a75942098ab6d.mp4
@@ -4323,6 +4363,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4
   - key: seated-pelvic-tilt
     name: Seated Pelvic Tilt
     video_key: exercise-videos/seated-pelvic-tilt/31bc82488f46f7aa0b198953bd59ea32eae9b05598099607db04ddbd45033c6b.mp4
@@ -4656,6 +4697,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Stop when you cannot complete another rep without losing position or changing your form.
+    video_key: exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4
   - key: smith-machine-bench-press
     name: Smith-Machine Bench Press
     video_key: exercise-videos/smith-machine-bench-press/e76f864073ba3917034cb9bd075359710c163578ee4869756aa861807eb88354.mp4
@@ -4890,6 +4932,7 @@ exercises:
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
+    video_key: exercise-videos/standing-calf-raise/2fd0b65883a24fd9531da57837a470e5e652b8dd19554fac016b95917f759408.mp4
   - key: standing-dumbbell-shoulder-press
     name: Standing Dumbbell Shoulder Press
     video_key: exercise-videos/standing-dumbbell-shoulder-press/d93f90359c98d02523f2481d6e063aa9002706d9dfc1ba1afd5bfc7691c1af27.mp4

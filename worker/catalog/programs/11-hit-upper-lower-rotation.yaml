@@ -26,6 +26,7 @@ workouts:
         reps:
           maximum: 10
           minimum: 6
+        removed: true
         exercise: close-grip-supinated-lat-pulldown
         position: 3
       - key: hit-upper-lower-rotation-chest-back-conventional-deadlift
@@ -33,7 +34,7 @@ workouts:
           maximum: 8
           minimum: 5
         exercise: conventional-deadlift
-        position: 4
+        position: 3
         stopping_guidance: Stop near failure while you can still maintain your technique.
     supersets:
       - first_slot_id: hit-upper-lower-rotation-chest-back-pec-deck

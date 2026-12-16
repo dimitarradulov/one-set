@@ -682,7 +682,7 @@ Repeat the rotation from Week 3 onward. The [authored program](../worker/catalog
 **Best for:** Lifters who want a heavy, imposing upper body with thick traps, neck and upper back on two sessions a week, leaving room for other training such as boxing.<br>
 **Visual goal:** A big yoke over a thick chest, rounded shoulders and strong forearms.
 
-Each workout has six working sets. Traps, neck and upper back get the most direct work; legs are trained through the deadlift and one leg press, and there is no direct calf work. Leave at least two days between the workouts, and avoid neck work to failure in the 48 hours before contact sport.
+Back, Traps & Neck has five working sets and Shoulders, Chest & Arms has six. Traps, neck and upper back get the most direct work; legs are trained through the deadlift and one leg press, and there is no direct calf work. Leave at least two days between the workouts, and avoid neck work to failure in the 48 hours before contact sport.
 
 ## Back, Traps & Neck
 
@@ -690,10 +690,9 @@ Each workout has six working sets. Traps, neck and upper back get the most direc
 |---:|---|---:|---|
 | 1 | Conventional Deadlift | 5–8 | TF |
 | 2 | Dumbbell Shrug | 8–12 | TF |
-| 3 | Close-Grip Palms-Up Pulldown | 6–10 | MMF |
-| 4 | Chest-Supported Machine Row | 8–12 | MMF |
-| 5 | Neck Extension | 12–20 | MMF |
-| 6 | Neck Flexion | 12–20 | MMF |
+| 3 | Chest-Supported Machine Row | 8–12 | MMF |
+| 4 | Neck Extension | 12–20 | MMF |
+| 5 | Neck Flexion | 12–20 | MMF |
 
 ## Shoulders, Chest & Arms
 

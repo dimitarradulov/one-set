@@ -31,8 +31,8 @@ test('the authored programs generate the bundled catalog without losing prescrip
       'classic-physique': 19,
       'free-weight-full-body': 18,
       'machine-full-body': 22,
-      'hit-upper-lower-rotation': 15,
-      'heavy-upper-mass': 12,
+      'hit-upper-lower-rotation': 14,
+      'heavy-upper-mass': 11,
     };
     const programFiles = (await readdir('catalog/programs')).filter(file => file.endsWith('.yaml')).sort();
     assert.equal(programFiles.length, Object.keys(expectedCounts).length);
@@ -53,7 +53,7 @@ test('the authored programs generate the bundled catalog without losing prescrip
     const exerciseDocument = parse(await readFile('catalog/exercises.yaml', 'utf8')) as {
       exercises: Array<Record<string, unknown>>;
     };
-    assert.equal(exerciseDocument.exercises.length, 439);
+    assert.equal(exerciseDocument.exercises.length, 441);
     for (const exercise of exerciseDocument.exercises) {
       assert.equal(typeof exercise.instructions, 'string');
       assert.equal(typeof exercise.stopping_guidance, 'string');
@@ -169,7 +169,7 @@ test('program metadata, workout order, slot order, rep ranges, and unilateral sc
     }
     // The library already reflects the published Powerhouse updates; removed slots are catalog-only.
     if (key === 'powerhouse') {
-      assert.equal(program.workouts.flatMap(workout => workout.exercises).filter(slot => slot.removed).length, 5);
+      assert.equal(program.workouts.flatMap(workout => workout.exercises).filter(slot => slot.removed).length, 7);
     }
     assert.deepEqual(program.workouts.map(workout => workout.name), [...sourceWorkouts.keys()]);
     for (const workout of program.workouts) {
