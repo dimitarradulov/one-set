@@ -53,7 +53,7 @@ Authoring rules:
 - Set `week_parity: odd` or `week_parity: even` on a workout for alternating training weeks (both variants must have the same number of active days, 1-5). Apply [migration 013](../docs/database/migrations/013_alternating_training_weeks.sql) before publishing the first alternating program.
 - Pair two adjacent active slots as a superset with `supersets: [{ first_slot_id, second_slot_id }]`. Each slot belongs to at most one pair.
 - To remove a program, set `removed: true` explicitly (omitting a published program fails validation). Remove `removed: true` to restore it with the same key and database identity.
-- To delete a shared exercise, first replace it in every active slot, publish those slots as `removed: true`, then delete the exercise and those removed slots from the YAML. Publication deletes the database rows ([migration 014](../docs/database/migrations/014_catalog_exercise_deletion.sql)) and fails if any logged session set still references them.
+- To delete a shared exercise, first replace it in every active slot, publish those slots as `removed: true`, then delete the exercise and those removed slots from the YAML. Publication deletes the database rows ([migration 014](../docs/database/migrations/014_catalog_exercise_deletion.sql)) and fails if any logged session set still references them. Workouts finished offline but not yet uploaded are not protected: their upload is rejected if it names a deleted exercise.
 
 Export publisher credentials in your shell (or git-ignored `worker/.env.catalog`):
 
