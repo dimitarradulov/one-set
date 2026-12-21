@@ -335,16 +335,19 @@ export function validateCatalogSource(
     }
     for (const [key, entry] of before.slots) {
       const replacement = after.slots.get(key);
-      if (!replacement) errors.push(`previously published slot ${key} is missing; mark it removed explicitly`);
-      else if (replacement.slot.exercise !== entry.slot.exercise) {
+      if (!replacement) {
+        // A slot may disappear only with its deleted exercise, after an earlier publication removed it.
+        if (entry.slot.removed !== true || after.exercises.has(entry.slot.exercise)) {
+          errors.push(`previously published slot ${key} is missing; mark it removed explicitly`);
+        }
+      } else if (replacement.slot.exercise !== entry.slot.exercise) {
         errors.push(`slot key ${key} cannot be reused for a different exercise`);
       } else if (replacement.workout.key !== entry.workout.key) {
         errors.push(`slot key ${key} cannot move to a different workout`);
       }
     }
-    for (const [key] of before.exercises) {
-      if (!after.exercises.has(key)) errors.push(`previously published exercise ${key} is missing`);
-    }
+    // Deleting a shared exercise is allowed; slot validation above rejects any remaining reference to it,
+    // and publication refuses the deletion while logged sets still reference it.
   }
 
   return { catalog, errors };
@@ -451,7 +454,8 @@ export function diffCatalog(previous: CatalogSource | undefined, next: CatalogSo
   for (const [key, entry] of before.slots) {
     if (!after.slots.has(key)) {
       const parent = before.workouts.get(entry.workout.key);
-      addChange('remove exercise slot', parent?.program, entry.workout, entry.slot.key,
+      addChange(entry.slot.removed === true ? 'delete exercise slot' : 'remove exercise slot',
+        parent?.program, entry.workout, entry.slot.key,
         `Exercise ${entry.slot.exercise}`);
     }
   }
@@ -493,6 +497,12 @@ export function diffCatalog(previous: CatalogSource | undefined, next: CatalogSo
       else for (const program of impacted.values()) {
         addChange('update shared exercise', program, undefined, exercise.name, detail);
       }
+    }
+  }
+
+  for (const [key, oldExercise] of before.exercises) {
+    if (!after.exercises.has(key)) {
+      addChange('delete shared exercise', undefined, undefined, oldExercise.name, `Deleted shared exercise ${key}`);
     }
   }
 

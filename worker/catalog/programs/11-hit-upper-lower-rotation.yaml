@@ -22,13 +22,6 @@ workouts:
           minimum: 1
         exercise: incline-machine-chest-press
         position: 2
-      - key: hit-upper-lower-rotation-chest-back-close-grip-supinated-lat-pulldown
-        reps:
-          maximum: 10
-          minimum: 6
-        removed: true
-        exercise: close-grip-supinated-lat-pulldown
-        position: 3
       - key: hit-upper-lower-rotation-chest-back-conventional-deadlift
         reps:
           maximum: 8

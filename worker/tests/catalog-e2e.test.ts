@@ -7,6 +7,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { createHash } from 'node:crypto';
 import { PGlite } from '@electric-sql/pglite';
 import { exportSPKI, generateKeyPair, SignJWT } from 'jose';
 import { handleCatalogRequest, type CatalogDatabase } from '../src/catalog.ts';
@@ -67,7 +68,7 @@ await engine.exec(await readFile('../docs/database/migrations/011_catalog_reposi
 await engine.exec(await readFile('../docs/database/migrations/004_offered_program_onboarding.sql', 'utf8'));
 for (const migration of [
   '005_cycle_workout_boundaries', '006_completed_session_write', '007_completed_session_day_history',
-  '012_cycle_workout_integrity', '013_alternating_training_weeks',
+  '012_cycle_workout_integrity', '013_alternating_training_weeks', '014_catalog_exercise_deletion',
 ]) {
   await engine.exec(await readFile(`../docs/database/migrations/${migration}.sql`, 'utf8'));
 }
@@ -173,7 +174,7 @@ workouts:
     const machineProgram = result.catalog.programs.find(program => program.key === 'machine-full-body');
     assert.equal(machineProgram?.recommended_weeks, 8);
     assert.equal(machineProgram?.workouts.length, 3);
-    assert.equal(result.catalog.exercises.length, 441);
+    assert.equal(result.catalog.exercises.length, 436);
     const hackSquat = result.catalog.exercises.find(exercise => exercise.key === 'hack-squat-machine');
     assert.equal(typeof hackSquat?.instructions, 'string');
     assert.equal(typeof hackSquat?.stopping_guidance, 'string');
@@ -352,4 +353,87 @@ workouts:
     await once(server, 'close');
     await rm(reviewDirectory, { recursive: true, force: true });
   }
+});
+
+async function publishSource(source: unknown): Promise<{ preview: Response; publication?: Response }> {
+  const sourceFingerprint = createHash('sha256').update(JSON.stringify(source)).digest('hex');
+  const maintenance = (path: string, body: unknown) => new Request(`https://api.oneset.test${path}`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${environment.CATALOG_PUBLISH_TOKEN}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  const preview = await handleCatalogRequest(maintenance('/v1/maintenance/catalog/preview',
+    { source, source_fingerprint: sourceFingerprint }), environment, database);
+  if (preview.status !== 200) return { preview };
+  const review = await preview.clone().json() as { preview_id: string; backend_fingerprint: string };
+  const publication = await handleCatalogRequest(maintenance('/v1/maintenance/catalog/publish',
+    { source, source_fingerprint: sourceFingerprint, ...review }), environment, database);
+  return { preview, publication };
+}
+
+type Source = {
+  exercises: Array<Record<string, unknown> & { key: string }>;
+  programs: Array<{ removed?: boolean; workouts: Array<{ key: string; removed?: boolean;
+    exercises: Array<Record<string, unknown> & { key: string; exercise: string; removed?: boolean }> }> }>;
+};
+
+test('publication deletes unused exercises with their removed slots, but never logged history', async () => {
+  const [state] = await database.query('SELECT source_document FROM catalog_state WHERE singleton = true');
+  const published = state!.source_document as Source;
+  const workout = published.programs.find(program => !program.removed)!.workouts.find(item => !item.removed)!;
+  const template = published.exercises.find(exercise => exercise.key === workout.exercises[0]!.exercise)!;
+  const extra = (key: string) => ({ ...template, key, name: `Deletable ${key}`, video_key: undefined, thumbnail_key: undefined });
+  const withExtras = structuredClone(published);
+  const extrasWorkout = withExtras.programs.flatMap(program => program.workouts).find(item => item.key === workout.key)!;
+  withExtras.exercises.push(
+    JSON.parse(JSON.stringify(extra('deletable-unused'))),
+    JSON.parse(JSON.stringify(extra('deletable-slotted'))),
+    JSON.parse(JSON.stringify(extra('deletable-logged'))),
+  );
+  for (const key of ['deletable-slotted', 'deletable-logged']) {
+    extrasWorkout.exercises.push({ ...extrasWorkout.exercises[0]!, key: `${workout.key}-${key}`, exercise: key,
+      removed: true, supersets: undefined });
+  }
+  const added = await publishSource(JSON.parse(JSON.stringify(withExtras)));
+  assert.equal(added.publication?.status, 200, JSON.stringify(await (added.publication ?? added.preview).clone().json()));
+
+  // An active slot cannot lose its exercise.
+  const activeReference = structuredClone(withExtras);
+  activeReference.programs.flatMap(program => program.workouts).find(item => item.key === workout.key)!
+    .exercises.find(slot => slot.key === `${workout.key}-deletable-slotted`)!.removed = false;
+  activeReference.exercises = activeReference.exercises.filter(exercise => exercise.key !== 'deletable-slotted');
+  const rejected = await publishSource(activeReference);
+  assert.equal(rejected.preview.status, 422);
+
+  // Logged sets keep their exercise and slot.
+  const [ids] = await database.query(`SELECT slot.id AS slot_id, exercise.id AS exercise_id, membership.workout_id
+    FROM workout_exercises slot JOIN exercises exercise ON exercise.id = slot.exercise_id
+    JOIN program_workouts membership ON membership.workout_id = slot.workout_id
+    WHERE slot.authoring_key = $1 LIMIT 1`, [`${workout.key}-deletable-logged`]);
+  await engine.query(`INSERT INTO workout_sessions (id, user_program_id, workout_id, week_number, workout_name, started_at)
+    VALUES ('44444444-4444-4444-8444-444444444444', '11111111-1111-4111-8111-111111111111', $1, 1, 'Logged', now())`,
+  [ids!.workout_id]);
+  await engine.query(`INSERT INTO workout_session_sets (workout_session_id, position, workout_exercise_id, exercise_id,
+      prescription, unit) VALUES ('44444444-4444-4444-8444-444444444444', 1, $1, $2, '{}', 'kg')`,
+  [ids!.slot_id, ids!.exercise_id]);
+  const withoutLogged = structuredClone(withExtras);
+  withoutLogged.exercises = withoutLogged.exercises.filter(exercise => exercise.key !== 'deletable-logged');
+  for (const program of withoutLogged.programs) for (const item of program.workouts) {
+    item.exercises = item.exercises.filter(slot => slot.exercise !== 'deletable-logged');
+  }
+  const blocked = await publishSource(withoutLogged);
+  assert.equal(blocked.publication?.status, 422);
+  assert.deepEqual(await database.query(`SELECT count(*)::integer AS count FROM exercises
+    WHERE authoring_key = 'deletable-logged'`), [{ count: 1 }]);
+  await engine.query(`DELETE FROM workout_sessions WHERE id = '44444444-4444-4444-8444-444444444444'`);
+
+  const deleted = await publishSource(JSON.parse(JSON.stringify(published)));
+  assert.equal(deleted.publication?.status, 200, JSON.stringify(await deleted.preview.clone().json()));
+  const kinds = (await deleted.preview.json() as { changes: Array<{ kind: string }> }).changes.map(change => change.kind);
+  assert.equal(kinds.filter(kind => kind === 'delete shared exercise').length, 3);
+  assert.equal(kinds.filter(kind => kind === 'delete exercise slot').length, 2);
+  assert.deepEqual(await database.query(`SELECT
+      (SELECT count(*)::integer FROM exercises WHERE authoring_key LIKE 'deletable-%') AS exercises,
+      (SELECT count(*)::integer FROM workout_exercises WHERE authoring_key LIKE '%-deletable-%') AS slots`),
+  [{ exercises: 0, slots: 0 }]);
 });

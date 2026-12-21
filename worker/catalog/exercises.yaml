@@ -1517,30 +1517,6 @@ exercises:
     warmup_guidance: No warm-up is needed. Start gently and increase the range as the movement loosens up.
     stopping_guidance: Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.
     thumbnail_key: exercise-thumbnails/cat-camel/68a4c5aae9a744873a38c04cd5df44ee1ae5ae29d770532c0aec43621d2e924e.jpg
-  - key: chest-supported-dumbbell-press
-    name: Chest-Supported Dumbbell Press
-    default_reps:
-      maximum: 20
-      minimum: 12
-    instructions: Lie face down on an incline bench holding dumbbells under your shoulders. Press them forward
-      until your arms are straight, then return.
-    rest_seconds: 120
-    warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
-      weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
-      unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
-    stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
-  - key: chest-supported-dumbbell-rear-delt-row
-    name: Chest-Supported Dumbbell Rear-Delt Row
-    default_reps:
-      maximum: 15
-      minimum: 10
-    instructions: Lie face down on an incline bench. Row the dumbbells with your elbows flared wide, squeeze your
-      upper back, and lower under control.
-    rest_seconds: 120
-    warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
-      weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
-      unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
-    stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
   - key: chest-supported-dumbbell-row
     name: Chest-Supported Dumbbell Row
     video_key: exercise-videos/chest-supported-dumbbell-row/28d3d8a04f5ff3f4c40594b98b72b1710d511ac7704cb0b81dffb7393530020a.mp4
@@ -1696,18 +1672,6 @@ exercises:
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Stop when you cannot complete another rep without losing position or changing your form.
     thumbnail_key: exercise-thumbnails/close-grip-smith-machine-bench-press/86cba94d9a8e194ee815ab1938795f69968813a4c28ff46c42d679e1e3c5f52d.jpg
-  - key: close-grip-supinated-lat-pulldown
-    name: Close-Grip Palms-Up Pulldown
-    default_reps:
-      maximum: 10
-      minimum: 6
-    instructions: Use a narrow underhand grip and keep your torso steady. Pull the bar toward your upper chest,
-      then return under control.
-    rest_seconds: 150
-    warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
-      weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
-      unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
-    stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
   - key: conventional-deadlift
     name: Conventional Deadlift
     video_key: exercise-videos/conventional-deadlift/e3755d12c83d309ff27ff7366114145d796e0652ba25c0bddc00d51f2b5028d8.mp4
@@ -5423,30 +5387,6 @@ exercises:
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
     video_key: exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4
     thumbnail_key: exercise-thumbnails/machine-lateral-raise/2dd7ccf7b907d0cfc90b586aadf5fb8667f6c7a1afe52d21323b87df871a881c.jpg
-  - key: machine-neck-extension
-    name: Machine Neck Extension
-    default_reps:
-      maximum: 20
-      minimum: 12
-    instructions: Lower the weight under control, use a comfortable full range, and lift without bouncing.
-      Powerhouse guidance calls for conservative neck work, controlled repetitions, and modest loading.
-    rest_seconds: 120
-    warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
-      weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
-      unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
-    stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
-  - key: machine-neck-flexion
-    name: Machine Neck Flexion
-    default_reps:
-      maximum: 20
-      minimum: 12
-    instructions: Lower the weight under control, use a comfortable full range, and lift without bouncing.
-      Powerhouse guidance calls for conservative neck work, controlled repetitions, and modest loading.
-    rest_seconds: 120
-    warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
-      weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
-      unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
-    stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
   - key: machine-neutral-grip-row
     name: Machine Neutral-Grip Row
     video_key: exercise-videos/machine-neutral-grip-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4

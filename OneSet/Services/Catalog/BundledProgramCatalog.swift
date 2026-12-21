@@ -2978,24 +2978,6 @@ extension ProgramCatalog {
       thumbnailKey: "exercise-thumbnails/cat-camel/68a4c5aae9a744873a38c04cd5df44ee1ae5ae29d770532c0aec43621d2e924e.jpg"
     ),
     WorkoutExercise(
-      id: "chest-supported-dumbbell-press", name: "Chest-Supported Dumbbell Press",
-      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-      instructions: "Lie face down on an incline bench holding dumbbells under your shoulders. Press them forward until your arms are straight, then return.",
-      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
-      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: nil,
-      thumbnailKey: nil
-    ),
-    WorkoutExercise(
-      id: "chest-supported-dumbbell-rear-delt-row", name: "Chest-Supported Dumbbell Rear-Delt Row",
-      repTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-      instructions: "Lie face down on an incline bench. Row the dumbbells with your elbows flared wide, squeeze your upper back, and lower under control.",
-      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
-      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: nil,
-      thumbnailKey: nil
-    ),
-    WorkoutExercise(
       id: "chest-supported-dumbbell-row", name: "Chest-Supported Dumbbell Row",
       repTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
       instructions: "Set an adjustable bench to roughly 45 degrees and pick up two dumbbells.\nLie face down on the pad with your chest supported and your arms hanging.\nHold the dumbbells with palms facing each other and neutral wrists.\nRetract your shoulder blades and pull your elbows behind your body.\nStop when your elbows reach or just pass the line of your torso.\nLower the dumbbells slowly to full arm extension and repeat.",
@@ -3048,15 +3030,6 @@ extension ProgramCatalog {
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
       restSeconds: 120, videoKey: "exercise-videos/close-grip-push-up/f02920c2ebfb6b7bc85796e34dd363153950520102f73f67443fe9183afe217e.mp4",
       thumbnailKey: "exercise-thumbnails/close-grip-push-up/804bb4309c4e3de28a31fa5fa2c20bce3182ffbdb1fb0424899f8dff5a39c432.jpg"
-    ),
-    WorkoutExercise(
-      id: "close-grip-supinated-lat-pulldown", name: "Close-Grip Palms-Up Pulldown",
-      repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-      instructions: "Use a narrow underhand grip and keep your torso steady. Pull the bar toward your upper chest, then return under control.",
-      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
-      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: nil,
-      thumbnailKey: nil
     ),
     WorkoutExercise(
       id: "cossack-squat", name: "Cossack Squat",
@@ -4605,24 +4578,6 @@ extension ProgramCatalog {
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
       restSeconds: 120, videoKey: "exercise-videos/machine-lat-pullover/920f321deac6271ae9e7bc5a4abd33b3e7be35ff620b3ee037b4b51f3d800174.mp4",
       thumbnailKey: "exercise-thumbnails/machine-lat-pullover/616688594a80424edc77a53ad2467c2416fb4c801b67c9f29159f33ed27e1854.jpg"
-    ),
-    WorkoutExercise(
-      id: "machine-neck-extension", name: "Machine Neck Extension",
-      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-      instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing. Powerhouse guidance calls for conservative neck work, controlled repetitions, and modest loading.",
-      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
-      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: nil,
-      thumbnailKey: nil
-    ),
-    WorkoutExercise(
-      id: "machine-neck-flexion", name: "Machine Neck Flexion",
-      repTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-      instructions: "Lower the weight under control, use a comfortable full range, and lift without bouncing. Powerhouse guidance calls for conservative neck work, controlled repetitions, and modest loading.",
-      stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
-      warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: nil,
-      thumbnailKey: nil
     ),
     WorkoutExercise(
       id: "machine-neutral-grip-row", name: "Machine Neutral-Grip Row",

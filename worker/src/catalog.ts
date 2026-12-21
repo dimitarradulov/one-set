@@ -237,6 +237,11 @@ async function publishCatalog(
     const message = caught instanceof Error ? caught.message : String(caught);
     if (message.includes('STALE_PREVIEW')) return error('STALE_PREVIEW', 409);
     if (message.includes('SLOT_IDENTITY_REPURPOSED')) return error('INVALID_CATALOG', 422);
+    if (message.includes('CATALOG_DELETION_HAS_HISTORY')) {
+      return json({ error: { code: 'INVALID_CATALOG', details: [
+        'a deleted exercise or slot is referenced by logged session sets; keep it in the catalog',
+      ] } }, 422);
+    }
     console.error(JSON.stringify({ event: 'catalog_publish_failed' }));
     return error('TEMPORARY_FAILURE', 503);
   }

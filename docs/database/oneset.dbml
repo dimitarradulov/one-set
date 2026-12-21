@@ -52,7 +52,7 @@ Table exercises {
   checks {
     `reps_min > 0 AND reps_max >= reps_min`
   }
-  Note: 'Shared exercise guidance and default rep targets for replacements.'
+  Note: 'Shared exercise guidance and default rep targets for replacements. Publication deletes rows the catalog source no longer lists unless logged sets reference them (migration 014).'
 }
 
 Table workout_exercises {
