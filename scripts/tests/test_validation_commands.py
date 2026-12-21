@@ -91,46 +91,64 @@ swiftlint() { echo "swiftlint $*"; }
         with tempfile.TemporaryDirectory() as path:
             environment = os.environ.copy()
             environment["ONESET_TEST_ARTIFACTS"] = path
-            selectors = ["OneSetUITests/OnboardingJourneyTests/testLoginOffersEmailCodeFlowAndReturnsToWelcome",
+            selectors = ["OneSetUITests/OnboardingJourneyTests/testEmailSignInCompletesOnboardingAndSignsOut",
                          "OneSetTests/AppStorageTests"]
-            for arguments in ([], ["--ci"], ["--ios-ci"], ["--ios-pr"], ["--focused", *selectors]):
+            for arguments in ([], ["--ios"], ["--ios-unit"], ["--focused", *selectors]):
                 with self.subTest(arguments=arguments):
                     result = subprocess.run(["bash", "-c", harness, "validate.sh", *arguments],
                                             env=environment, capture_output=True, text=True, timeout=10)
                     self.assertEqual(result.returncode, 0, result.stderr)
                     self.assertIn("<test>", result.stdout)
+                    self.assertNotIn("<build>", result.stdout)
                     self.assertIn("<-destination> <platform=iOS Simulator,id=test-device>", result.stdout)
-                    if arguments in (["--ci"], ["--ios-ci"], ["--ios-pr"]):
+                    if arguments == ["--ios"]:
                         self.assertIn("<CODE_SIGNING_ALLOWED=NO>", result.stdout)
-                        self.assertNotIn("<build>", result.stdout)
-                    else:
-                        self.assertIn("<build>", result.stdout)
+                        self.assertIn("<-clonedSourcePackagesDirPath>", result.stdout)
+                        self.assertIn("<-parallel-testing-enabled> <YES>", result.stdout)
+                        self.assertNotIn("-only-testing:", result.stdout)
+                        self.assertIn("python-checks", result.stdout)
+                        self.assertIn("/build/validation>", result.stdout)
+                        self.assertNotIn("npm ", result.stdout)
+                        self.assertNotIn("swiftlint ", result.stdout)
+                    elif arguments == ["--ios-unit"]:
                         self.assertNotIn("CODE_SIGNING_ALLOWED", result.stdout)
-                    if arguments and arguments[0] == "--focused":
+                        self.assertIn("<-clonedSourcePackagesDirPath>", result.stdout)
+                        self.assertIn("<-parallel-testing-enabled> <NO>", result.stdout)
+                        self.assertEqual(result.stdout.count("<-only-testing:"), 1)
+                        self.assertIn("<-only-testing:OneSetTests>", result.stdout)
+                        self.assertIn("/build/focused>", result.stdout)
+                        self.assertNotIn("python-checks", result.stdout)
+                        self.assertNotIn("npm ", result.stdout)
+                        self.assertNotIn("swiftlint ", result.stdout)
+                    elif arguments and arguments[0] == "--focused":
+                        self.assertNotIn("CODE_SIGNING_ALLOWED", result.stdout)
+                        self.assertIn("<-clonedSourcePackagesDirPath>", result.stdout)
+                        self.assertIn("<-parallel-testing-enabled> <NO>", result.stdout)
                         for selector in selectors:
                             self.assertIn(f"<-only-testing:{selector}>", result.stdout)
-                        self.assertIn("/build/focused/test-device>", result.stdout)
+                        self.assertIn("/build/focused>", result.stdout)
                         self.assertNotIn("python-checks", result.stdout)
                         self.assertNotIn("swiftlint ", result.stdout)
                         self.assertNotIn("npm ", result.stdout)
-                    elif arguments in (["--ios-ci"], ["--ios-pr"]):
-                        if arguments == ["--ios-pr"]:
-                            self.assertEqual(result.stdout.count("<-only-testing:"), 3)
-                            self.assertIn("<-only-testing:OneSetTests>", result.stdout)
-                            self.assertIn(f"<-only-testing:{selectors[0]}>", result.stdout)
-                            self.assertIn("testRecordingDiscardZeroSetFinishSignOutGuardAndRestRecovery>", result.stdout)
-                        else:
-                            self.assertNotIn("-only-testing:", result.stdout)
-                        self.assertIn("python-checks", result.stdout)
-                        self.assertNotIn("npm ", result.stdout)
-                        self.assertNotIn("swiftlint ", result.stdout)
                     else:
-                        self.assertIn("/build/validation/test-device>", result.stdout)
+                        self.assertNotIn("CODE_SIGNING_ALLOWED", result.stdout)
+                        self.assertIn("<-clonedSourcePackagesDirPath>", result.stdout)
+                        self.assertIn("<-parallel-testing-enabled> <YES>", result.stdout)
+                        self.assertIn("/build/validation>", result.stdout)
                         self.assertIn("python-checks", result.stdout)
                         self.assertIn("swiftlint lint --no-cache", result.stdout)
                         self.assertIn("npm --prefix worker run typecheck", result.stdout)
                         self.assertIn("npm --prefix worker test", result.stdout)
+                        self.assertNotIn("npm ci --prefix admin", result.stdout)
                         self.assertNotIn("-only-testing:", result.stdout)
+
+            dashboard_result = subprocess.run(["bash", "-c", harness, "validate.sh", "--dashboard"],
+                                              env=environment, capture_output=True, text=True, timeout=10)
+            self.assertEqual(dashboard_result.returncode, 0, dashboard_result.stderr)
+            self.assertNotIn("npm ci", dashboard_result.stdout)
+            self.assertIn("npm --prefix admin run check", dashboard_result.stdout)
+            self.assertIn("npm --prefix admin run build", dashboard_result.stdout)
+            self.assertIn("npm --prefix admin test", dashboard_result.stdout)
 
             environment["ONESET_TEST_RESULT"] = "65"
             result = subprocess.run(["bash", "-c", harness, "validate.sh"],

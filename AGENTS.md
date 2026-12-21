@@ -15,8 +15,11 @@ DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild \
 # Full validation; choose the scope using docs/agents/validation.md.
 ./scripts/validate.sh
 
+# Unit tests only (fast iOS feedback).
+./scripts/validate.sh --ios-unit
+
 # Focused validation for a small iOS change.
-./scripts/validate.sh --focused OneSetUITests/OnboardingJourneyTests/testLoginOffersEmailCodeFlowAndReturnsToWelcome
+./scripts/validate.sh --focused OneSetUITests/OnboardingJourneyTests/testEmailSignInCompletesOnboardingAndSignsOut
 ```
 
 ## Sources of truth
@@ -66,6 +69,8 @@ Use the Wrangler binary in `worker/` for Workers, CDN, and R2 object storage. Do
 
 ## Task completion and Git workflow
 
+- Always work on a new branch in a dedicated sibling Git worktree created from the intended base (usually `main`), so multiple features can be developed in parallel without stepping on each other (for example, `git worktree add -b <branch-name> ../one-set-<task-name> main`). Run all edits, builds, and validation from that worktree, leaving the primary checkout clean on `main`.
+- Always clean up the task worktree and local branch when done: once commits are preserved in the delivery target or remote branch, run `git worktree remove <path>`, `git branch -d <branch>` (or `-D` only after verifying squash/rebase delivery), and `git worktree prune` from the primary checkout, then verify with `git worktree list` that it is gone. If changes are still uncommitted or only local, keep the worktree and report what remains.
 - Finish all requested edits and required validation before handing back an action request. Report the outcome, checks performed, and any remaining blocker.
 - Before committing, run `git diff --check`. Stage explicit paths or hunks so unrelated work stays separate.
 - Editing alone does not require committing, pushing, or merging. In PRs, summarize affected requirements/decisions, validation performed, screenshots for UI changes, and migration/data impact.

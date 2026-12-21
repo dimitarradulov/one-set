@@ -1,5 +1,8 @@
 import SwiftUI
 import ClerkKit
+#if DEBUG
+import UIKit
+#endif
 
 @main
 struct OneSetApp: App {
@@ -16,6 +19,11 @@ struct OneSetApp: App {
   #endif
 
   init() {
+    #if DEBUG
+    if ProcessInfo.processInfo.environment["ONESET_UI_TEST_ID"] != nil {
+      UIView.setAnimationsEnabled(false)
+    }
+    #endif
     // Without a key Clerk stays unconfigured, so sign-in is unavailable instead of using the wrong instance.
     if let publishableKey = AppLaunchConfiguration.clerkPublishableKey() {
       Clerk.configure(publishableKey: publishableKey)

@@ -4,7 +4,7 @@ Choose local feedback by the affected behavior before finishing a code change. S
 
 | Change | Required validation |
 | --- | --- |
-| Localized iOS behavior with a clear affected workflow, such as removing a button or adjusting input validation | `./scripts/validate.sh --focused OneSetUITests/Class/testMethod` or `--focused OneSetTests/Suite/test` with existing tests covering the affected behavior. Supply multiple selectors when needed. |
+| Localized iOS behavior with a clear affected workflow, such as removing a button or adjusting input validation | `./scripts/validate.sh --ios-unit` for unit tests, or `./scripts/validate.sh --focused OneSetUITests/Class/testMethod` / `--focused OneSetTests/Suite/test` with existing tests covering the affected behavior. Supply multiple selectors when needed. |
 | Appearance-only iOS change, such as copy, spacing, or color | `./scripts/validate-ui.sh --ui-<affected-route>` and screenshot inspection; its app build is sufficient when interaction and navigation are unchanged. |
 | Dashboard-only change | `npm --prefix admin run check`, `npm --prefix admin run build`, and `npm --prefix admin test`; include Worker checks when its source-read or authorization boundary changes. |
 | Worker-only change | Worker typecheck and relevant API tests using the scripts in `worker/package.json`. |
@@ -13,7 +13,7 @@ Choose local feedback by the affected behavior before finishing a code change. S
 
 For a localized iOS change without a relevant existing test, build and exercise the affected behavior in the simulator; add a test when it protects meaningful behavior. When the affected workflows cannot be bounded confidently, run the full suite. Follow the UI verification requirements below when appearance or navigation changes.
 
-Focused validation builds the app and runs only the supplied iOS test selectors. It skips Worker and simulator-tooling tests, reuses `.codex/build/focused/<simulator-UUID>/` for incremental builds, and retains each run's logs and `.xcresult`. The default invocation still runs the full suite and reuses `.codex/build/validation/<simulator-UUID>/` for incremental builds. Logs and `.xcresult` results remain separate for each run.
+Focused validation builds and tests only the supplied iOS test selectors in a single `xcodebuild test` pass. It skips Worker, dashboard, SwiftLint, and simulator-tooling tests, reuses `.codex/build/focused/<simulator-UUID>/` for incremental builds, and retains each run's logs and `.xcresult`. `--ios-unit` runs all of `OneSetTests` with the same fast local profile. The default invocation runs the full suite and reuses `.codex/build/validation/<simulator-UUID>/` for incremental builds. Logs and `.xcresult` results remain separate for each run.
 
 For tasks limited to documentation, agent instructions, configuration examples, or other non-code files that do not affect compilation or execution, review the changed files and any relevant links or examples. Skip build/test scripts and simulator validation for these tasks. For mixed tasks, apply validation to the code or UI changes they include.
 
@@ -21,7 +21,7 @@ For tasks limited to documentation, agent instructions, configuration examples, 
 - Inspect the final diff for accidental or unrelated changes.
 - Report the chosen scope, why it fits the change, and which checks actually ran and their outcomes. Describe an interrupted run as incomplete. If validation cannot be performed, state exactly what remains unvalidated.
 
-For full or Worker validation, install Worker dependencies first with `npm ci --prefix worker` (Node 22 or later). Full validation also installs the dashboard dependencies with `npm ci --prefix admin`, then runs Astro checks/build/request integration alongside Worker typechecking/API contract tests. It also runs SwiftLint, simulator discovery and recovery regression tests, and the `OneSetTests` and `OneSetUITests` targets. No coverage threshold is defined. Build logs and `.xcresult` results are retained under `.codex/validation/` by default.
+For full, Worker, or dashboard validation, install dependencies first with `npm ci --prefix worker && npm ci --prefix admin` (Node 22 or later). Full validation runs Astro checks/build/request integration alongside Worker typechecking/API contract tests, SwiftLint, simulator discovery and recovery regression tests, `OneSetTests`, and the core E2E journeys in `OneSetUITests`. Keep `OneSetUITests` reserved for high-value end-to-end simulator flows; test state, validation, formatting, and error-matrix logic in `OneSetTests`. No coverage threshold is defined. Build logs and `.xcresult` results are retained under `.codex/validation/` by default.
 
 All simulator scripts select an available compatible device by UUID, wait for boot readiness and create a replacement when automatic selection cannot boot an existing device. A particular model name is not required. For device overrides, iPad validation, artifact paths, missing runtimes and host/agent permissions, follow [simulator validation and recovery](../simulator-validation.md).
 
@@ -31,7 +31,7 @@ Derive application workflow acceptance checks from the approved [requirements](.
 
 ## Final validation
 
-Pull requests targeting `main` and pushes to `main` run SwiftLint, Worker, dashboard, and iOS checks independently. The required OneSet validation job checks all four results. On PRs, `./scripts/validate.sh --ios-pr` runs all unit tests plus the email sign-in and workout recording smoke tests. Run affected UI journeys outside that pair locally with `--focused` before merging. Pushes to `main` and manual workflow runs use `--ios-ci` for the full simulator suite. Both modes upload the Xcode log and result bundle. Keep the local focused checks, manual acceptance checks, and screenshot review called for above.
+Pull requests targeting `main` and pushes to `main` run SwiftLint, Worker, dashboard, and iOS checks independently. The required OneSet validation job checks all four results. `./scripts/validate.sh --ios` runs simulator-tooling tests, all `OneSetTests`, and the core E2E journeys in `OneSetUITests` on both PRs and pushes to `main`, uploading the Xcode log and result bundle. Keep the local focused checks, manual acceptance checks, and screenshot review called for above.
 
 After integration and review fixes, push the final revision. Wait for the **OneSet validation** check on the current PR head, and verify it passed before merging. Use the PR checks view or `gh pr checks <PR> --watch`. Confirm the PR head still matches the revision you validated before merging. If CI fails, inspect its logs and artifacts, verify the fix with the narrowest relevant check, then push and wait for the new revision's result.
 

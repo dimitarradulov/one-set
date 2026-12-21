@@ -12,7 +12,6 @@ lint() {
 }
 
 dashboard() {
-  npm ci --prefix admin
   npm --prefix admin run check
   npm --prefix admin run build
   npm --prefix admin test
@@ -37,7 +36,7 @@ if [[ "${1:-}" == --focused ]]; then
   VALIDATION_MODE=focused
   shift
   if [[ "$#" -eq 0 ]]; then
-      echo "Focused validation requires at least one OneSetTests/Suite[/test] or OneSetUITests/Class[/testMethod] selector." >&2
+    echo "Focused validation requires at least one OneSetTests/Suite[/test] or OneSetUITests/Class[/testMethod] selector." >&2
     exit 1
   fi
   for selector in "$@"; do
@@ -47,39 +46,35 @@ if [[ "${1:-}" == --focused ]]; then
     fi
     TEST_FILTERS+=("-only-testing:$selector")
   done
-elif [[ "$#" -eq 1 && "$1" == --ios-pr ]]; then
-  VALIDATION_MODE=ci
-  TEST_FILTERS=(
-    "-only-testing:OneSetTests"
-    "-only-testing:OneSetUITests/OnboardingJourneyTests/testLoginOffersEmailCodeFlowAndReturnsToWelcome"
-    "-only-testing:OneSetUITests/OnboardingJourneyTests/testRecordingDiscardZeroSetFinishSignOutGuardAndRestRecovery"
-  )
-elif [[ "$#" -eq 1 && ( "$1" == --ci || "$1" == --ios-ci ) ]]; then
-  VALIDATION_MODE=ci
+elif [[ "$#" -eq 1 && "$1" == --ios-unit ]]; then
+  VALIDATION_MODE=ios-unit
+  TEST_FILTERS=("-only-testing:OneSetTests")
+elif [[ "$#" -eq 1 && "$1" == --ios ]]; then
+  VALIDATION_MODE=ios
 elif [[ "$#" -ne 0 ]]; then
-  echo "Usage: ./scripts/validate.sh [--lint | --dashboard | --worker | --ios-pr | --ios-ci | --ci | --focused OneSetTests/Suite[/test] or OneSetUITests/Class[/testMethod] ...]" >&2
+  echo "Usage: ./scripts/validate.sh [--lint | --dashboard | --worker | --ios-unit | --ios | --focused OneSetTests/Suite[/test] or OneSetUITests/Class[/testMethod] ...]" >&2
   exit 1
 fi
 export VALIDATION_MODE
 
 oneset_toolchain
 oneset_artifacts
-if [[ "$VALIDATION_MODE" == full || "${1:-}" == --ci ]]; then
+if [[ "$VALIDATION_MODE" == full ]]; then
   lint
   dashboard
   worker
 fi
 
-if [[ "$VALIDATION_MODE" != focused ]]; then
+if [[ "$VALIDATION_MODE" == full || "$VALIDATION_MODE" == ios ]]; then
   python3 -m unittest discover -s scripts/tests -v
 fi
 
 oneset_run() {
   DESTINATION="platform=iOS Simulator,id=$SIMULATOR_UDID"
   RUN_DIR="$ONESET_ARTIFACTS_DIR/validation/$(date +%Y%m%d-%H%M%S)-$$"
-  BUILD_DIR="$ONESET_ARTIFACTS_DIR/build/validation/$SIMULATOR_UDID"
-  if [[ "$VALIDATION_MODE" == focused ]]; then
-    BUILD_DIR="$ONESET_ARTIFACTS_DIR/build/focused/$SIMULATOR_UDID"
+  BUILD_DIR="$ONESET_ARTIFACTS_DIR/build/validation"
+  if [[ "$VALIDATION_MODE" == focused || "$VALIDATION_MODE" == ios-unit ]]; then
+    BUILD_DIR="$ONESET_ARTIFACTS_DIR/build/focused"
   fi
 
   local xcode_args=(
@@ -87,18 +82,21 @@ oneset_run() {
     -scheme OneSet
     -destination "$DESTINATION"
     -derivedDataPath "$BUILD_DIR"
+    -clonedSourcePackagesDirPath "$ONESET_ARTIFACTS_DIR/spm"
   )
-  if [[ "$VALIDATION_MODE" == ci ]]; then
+  if [[ "$VALIDATION_MODE" == ios ]]; then
     xcode_args+=(CODE_SIGNING_ALLOWED=NO)
-  else
-    echo "==> Building"
-    oneset_xcodebuild "$RUN_DIR/build.log" "${xcode_args[@]}" build
   fi
 
-  echo "==> Running tests"
+  local parallel_args=(-parallel-testing-enabled NO)
+  if [[ "$VALIDATION_MODE" == full || "$VALIDATION_MODE" == ios ]]; then
+    parallel_args=(-parallel-testing-enabled YES -parallel-testing-worker-count "${ONESET_TEST_WORKERS:-2}")
+  fi
+
+  echo "==> Building and running tests"
   local test_status=0
   oneset_xcodebuild "$RUN_DIR/test.log" "${xcode_args[@]}" \
-    -parallel-testing-enabled NO \
+    "${parallel_args[@]}" \
     -resultBundlePath "$RUN_DIR/tests.xcresult" \
     "$@" test || test_status=$?
 

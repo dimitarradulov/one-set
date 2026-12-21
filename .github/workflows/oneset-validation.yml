@@ -55,6 +55,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci --prefix worker
+      - run: npm ci --prefix admin
       - run: ./scripts/validate.sh --dashboard
         env:
           DASHBOARD_CHROME_BIN: /usr/bin/google-chrome
@@ -62,16 +63,27 @@ jobs:
   ios:
     name: iOS simulator
     runs-on: macos-26
-    timeout-minutes: 60
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+      - name: Cache Swift packages
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/oneset-artifacts/spm
+          key: spm-${{ runner.os }}-${{ hashFiles('OneSet.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved') }}
+      - name: Cache DerivedData
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/oneset-artifacts/build
+          key: derived-data-${{ runner.os }}-${{ hashFiles('OneSet.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved') }}-${{ github.sha }}
+          restore-keys: |
+            derived-data-${{ runner.os }}-${{ hashFiles('OneSet.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved') }}-
       - name: Run iOS tests
-        run: ./scripts/validate.sh "$IOS_TEST_SCOPE"
-        timeout-minutes: 55
+        run: ./scripts/validate.sh --ios
+        timeout-minutes: 25
         env:
-          IOS_TEST_SCOPE: ${{ github.event_name == 'pull_request' && '--ios-pr' || '--ios-ci' }}
           ONESET_ARTIFACTS_DIR: ${{ runner.temp }}/oneset-artifacts
       - name: Upload simulator test results
         if: ${{ !cancelled() }}

@@ -14,7 +14,7 @@ oneset_artifacts
 oneset_run() {
   UI_ROUTE="$1"
   RUN_DIR="$ONESET_ARTIFACTS_DIR/validation/ui-$(date +%Y%m%d-%H%M%S)-$$"
-  BUILD_DIR="$ONESET_ARTIFACTS_DIR/build/ui/$(basename "$RUN_DIR")"
+  BUILD_DIR="$ONESET_ARTIFACTS_DIR/build/ui/$SIMULATOR_UDID"
   BUNDLE_ID="com.oneset.OneSet"
   SCREENSHOT_NAME="${UI_ROUTE#--ui-}-${ONESET_SIMULATOR_FAMILY:-iphone}"
 

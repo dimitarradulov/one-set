@@ -41,8 +41,11 @@ DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild \
   -project OneSet.xcodeproj -scheme OneSet \
   -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
 
-# Full validation (SwiftLint, Worker, dashboard, simulator tests, UI tests).
+# Full validation (SwiftLint, Worker, dashboard, unit tests, core E2E UI tests).
 ./scripts/validate.sh
+
+# Unit tests only (fast iOS feedback).
+./scripts/validate.sh --ios-unit
 
 # Focused validation for a localized iOS change.
 ./scripts/validate.sh --focused OneSetUITests/Class/testMethod
