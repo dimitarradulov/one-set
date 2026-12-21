@@ -7,7 +7,13 @@ struct ExerciseThumbnailImage: View {
   let store: (any ExerciseThumbnailStore)?
 
   @Environment(\.accessibilityReduceMotion) private var reduceMotion
-  @State private var image: UIImage?
+  @State private var loaded: (key: String, image: UIImage)?
+
+  /// Only an image loaded for the current key is shown, so a changed key never keeps the old poster.
+  private var image: UIImage? {
+    guard let loaded, loaded.key == thumbnailKey else { return nil }
+    return loaded.image
+  }
 
   var body: some View {
     ZStack {
@@ -27,20 +33,23 @@ struct ExerciseThumbnailImage: View {
     .accessibilityHidden(true)
     .task(id: thumbnailKey) {
       guard let thumbnailKey, let store else {
-        image = nil
+        loaded = nil
         return
       }
       // Cached images appear at once. A download waits until the row has stayed on screen briefly,
       // so rows that only flash past during a fast scroll or while typing a search never fetch.
       // Leaving the screen cancels this task and, with it, the download.
       if let cached = await store.cachedThumbnail(for: thumbnailKey) {
-        image = cached
+        guard !Task.isCancelled else { return }
+        loaded = (thumbnailKey, cached)
         return
       }
       do { try await Task.sleep(for: Self.downloadDelay) } catch { return }
-      let loaded = await store.thumbnail(for: thumbnailKey)
+      let downloaded = await store.thumbnail(for: thumbnailKey)
       guard !Task.isCancelled else { return }
-      withAnimation(reduceMotion ? nil : .easeOut(duration: 0.2)) { image = loaded }
+      withAnimation(reduceMotion ? nil : .easeOut(duration: 0.2)) {
+        loaded = downloaded.map { (thumbnailKey, $0) }
+      }
     }
   }
 

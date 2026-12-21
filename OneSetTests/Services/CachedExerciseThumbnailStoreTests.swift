@@ -79,9 +79,9 @@ struct CachedExerciseThumbnailStoreTests {
     let leaving = Task { await store.thumbnail(for: key) }
     await gate.waitUntilStarted(1)
     let staying = Task { await store.thumbnail(for: key) }
-    try? await Task.sleep(for: .milliseconds(50))
+    await Self.waitUntil { await store.downloadWaiterCount(for: key) == 2 }
     leaving.cancel()
-    try? await Task.sleep(for: .milliseconds(50))
+    await Self.waitUntil { await store.downloadWaiterCount(for: key) == 1 }
     await gate.finish(with: Self.jpeg)
 
     #expect(await staying.value != nil)
@@ -106,6 +106,11 @@ struct CachedExerciseThumbnailStoreTests {
     }
     #expect(await store.thumbnail(for: "not-a-key") == nil)
     #expect(await store.thumbnail(for: Self.key(for: Self.jpeg)) == nil)
+  }
+
+  /// Yields until the condition holds, so tests wait on state rather than on elapsed time.
+  private static func waitUntil(_ condition: () async -> Bool) async {
+    while await !condition() { await Task.yield() }
   }
 }
 

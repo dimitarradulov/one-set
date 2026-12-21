@@ -209,3 +209,32 @@ test('every MoveKit link names a catalog exercise once', async () => {
     assert.match(String(slug), /^[a-z0-9][a-z0-9-]*$/, `movekit.yaml has a malformed slug for ${exercise}`);
   }
 });
+
+test('a removed workout may lose its last slot when that slot\'s exercise is deleted', async () => {
+  const exercises = parse(await readFile('catalog/exercises.yaml', 'utf8')).exercises;
+  const program = parse(await readFile('catalog/programs/01-full-body.yaml', 'utf8'));
+  const [template] = program.workouts;
+  const retired = { ...exercises[0], key: 'retired-exercise', name: 'Retired Exercise' };
+  delete retired.video_key;
+  delete retired.thumbnail_key;
+  const retiredWorkout = {
+    ...template, key: 'full-body-retired', name: 'Retired', removed: true, supersets: undefined,
+    exercises: [{ ...template.exercises[0], key: 'full-body-retired-slot', exercise: 'retired-exercise',
+      position: 1, removed: true }],
+  };
+  delete retiredWorkout.supersets;
+  const previous = validateCatalogSource({
+    exercises: [...exercises, retired],
+    programs: [{ ...program, workouts: [...program.workouts, retiredWorkout] }],
+  });
+  assert.deepEqual(previous.errors, []);
+
+  const emptied = { ...retiredWorkout, exercises: [] };
+  assert.deepEqual(validateCatalogSource({ exercises, programs: [{ ...program,
+    workouts: [...program.workouts, emptied] }] }, previous.catalog).errors, []);
+
+  const activeEmpty = { ...emptied, removed: false };
+  assert.ok(validateCatalogSource({ exercises, programs: [{ ...program,
+    workouts: [...program.workouts, activeEmpty] }] }).errors
+    .some(error => error.includes('needs a non-empty exercises list')));
+});

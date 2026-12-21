@@ -71,6 +71,12 @@ actor CachedExerciseThumbnailStore: ExerciseThumbnailStore {
     return image
   }
 
+  /// How many callers are waiting on the download for a key. Lets tests wait for a caller to join or leave.
+  func downloadWaiterCount(for thumbnailKey: String) -> Int {
+    guard let key = ExerciseThumbnailKey(thumbnailKey) else { return 0 }
+    return downloads[key.contentHash]?.waiters.count ?? 0
+  }
+
   /// Stops waiting for a download, and cancels it once nobody is waiting.
   private func leave(_ hash: String, waiter: UUID) {
     guard var entry = downloads[hash], entry.waiters.remove(waiter) != nil else { return }
@@ -90,7 +96,7 @@ actor CachedExerciseThumbnailStore: ExerciseThumbnailStore {
       guard let (data, response) = try? await fetch(URLRequest(url: url)), !Task.isCancelled,
             (response as? HTTPURLResponse)?.statusCode == 200,
             Self.sha256(of: data) == hash,
-            let image = await Self.decoded(data) else { return nil }
+            let image = await Self.decoded(data), !Task.isCancelled else { return nil }
       try? FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
       try? data.write(to: file, options: .atomic)
       return image

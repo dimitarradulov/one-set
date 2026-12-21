@@ -68,7 +68,7 @@ _Avoid_: Workout template
 **Training frequency**: The number of days per week a lifter plans to train. It decides which programs are presented as matching their schedule and never changes their current program.
 _Avoid_: Schedule, training days (when meaning the program's own frequency)
 
-**Rest alert**: A signal on the training device that a rest has ended, meant to be heard even when the device is silenced or in a Focus mode, and sent only when the lifter has turned rest alerts on for that device.
+**Rest alert**: A signal on the training device that a rest has ended: a sound, or a vibration when the silent switch is on. It is delivered through Focus modes and sent only when the lifter has turned rest alerts on for that device.
 
 **Session Live Activity**: A view of the active session shown outside OneSet, on the Lock Screen and in the Dynamic Island. It shows the rest countdown during a rest and the session duration otherwise. It is never a rest alert.
 _Avoid_: Rest widget, rest timer notification

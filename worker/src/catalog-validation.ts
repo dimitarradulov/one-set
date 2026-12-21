@@ -269,7 +269,8 @@ export function validateCatalogSource(
         errors.push(`${workoutLabel} week_parity must be odd or even when supplied`);
       }
       const rawSlots = asObjects(workout.exercises);
-      if (!rawSlots || rawSlots.length === 0) {
+      // A removed workout may lose its last slot when that slot's exercise is deleted.
+      if (!rawSlots || (rawSlots.length === 0 && workout.removed !== true)) {
         errors.push(`${workoutLabel} needs a non-empty exercises list`);
         continue;
       }

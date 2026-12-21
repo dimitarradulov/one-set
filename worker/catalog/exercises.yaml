@@ -184,7 +184,7 @@ exercises:
       Curl both hands up toward your shoulders by squeezing the biceps, keeping the elbows pinned in place.
       Pause briefly at the top with the biceps fully contracted, feeling the band's tension at peak resistance.
       Lower both handles back to your sides under control over about one second.
-      Repeat for 10 to 15 reps, focusing on the squeeze at the top rather than the speed of the movement.
+      Repeat for the prescribed reps, focusing on the squeeze at the top rather than the speed of the movement.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -259,7 +259,7 @@ exercises:
       Pull both hands toward your face, leading with your elbows and keeping them at or above shoulder height.
       Squeeze your shoulder blades together at the end of the pull, feeling the rear delts and mid-back engage.
       Slowly return to the starting position over 2 to 3 seconds, keeping tension on the band the whole time.
-      Repeat for 12 to 20 reps, prioritizing a clean squeeze over heavy band tension.
+      Repeat for the prescribed reps, prioritizing a clean squeeze over heavy band tension.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -278,7 +278,7 @@ exercises:
       Shift your weight onto your supporting leg and press your working leg straight out to the side against the band.
       Pause briefly at the top of the lift, feeling the squeeze in the side of your working hip.
       Lower the working leg back to the starting position with control, keeping tension on the band throughout.
-      Complete 12 to 15 reps per side, alternating legs once the working glute is fully fatigued.
+      Complete the prescribed reps per side, alternating legs once the working glute is fully fatigued.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -297,7 +297,7 @@ exercises:
       Pull both elbows down and slightly back toward your ribs, leading with the elbows rather than the hands.
       Squeeze your shoulder blades down and together at the bottom, feeling the lats fully contract.
       Slowly return to the starting position over 2 to 3 seconds, fighting the band the whole way up.
-      Repeat for 10 to 15 reps, prioritizing a strong lat squeeze at the bottom of every rep.
+      Repeat for the prescribed reps, prioritizing a strong lat squeeze at the bottom of every rep.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -316,7 +316,7 @@ exercises:
       Keep that bend as you lift both arms out to the sides until your hands reach shoulder height, leading with the elbows.
       Pause briefly at the top, feeling the side delts squeeze under the band's peak tension.
       Lower your arms back down with control over a 2 to 3 second eccentric, fighting the band the whole way.
-      Repeat for 12 to 15 reps, prioritizing strict form over band tension.
+      Repeat for the prescribed reps, prioritizing strict form over band tension.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -410,7 +410,7 @@ exercises:
       Sweep your hands down in an arc toward the fronts of your upper thighs and let your elbows bend along the way.
       Squeeze your lats hard at the bottom, feeling the contraction across the sides of your back.
       Slowly return your arms overhead with control over 2 to 3 seconds, fighting the band the whole way up.
-      Repeat for 12 to 15 reps, focusing on the lat stretch at the top and the squeeze at the bottom.
+      Repeat for the prescribed reps, focusing on the lat stretch at the top and the squeeze at the bottom.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -429,7 +429,7 @@ exercises:
       Push your hips back and let the handles descend just in front of your thighs to about knee height, keeping your arms long.
       Stop when you feel a strong stretch in your hamstrings — depth matters less than tension.
       Drive your hips forward to return to standing, squeezing your glutes at the top of the movement.
-      Repeat for 10 to 12 reps, focusing on the hip-hinge pattern rather than band tension.
+      Repeat for the prescribed reps, focusing on the hip-hinge pattern rather than band tension.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -448,7 +448,7 @@ exercises:
       Pull both handles toward your ribs, keeping your elbows tucked close to your sides.
       Squeeze your shoulder blades together at the end of the pull, feeling the mid-back engage.
       Slowly return your hands forward over 2 to 3 seconds, fighting the band's pull the whole way.
-      Repeat for 10 to 15 reps, prioritizing the squeeze at the back rather than the speed of the pull.
+      Repeat for the prescribed reps, prioritizing the squeeze at the back rather than the speed of the pull.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -467,7 +467,7 @@ exercises:
       Pull both elbows down toward your ribs, leading with the elbows rather than the hands.
       Squeeze your shoulder blades down and together at the bottom, fully contracting the lats.
       Slowly return your arms overhead with control over 2 to 3 seconds, keeping band tension throughout.
-      Repeat for 10 to 15 reps, focusing on a clean lat squeeze at the bottom of every pull.
+      Repeat for the prescribed reps, focusing on a clean lat squeeze at the bottom of every pull.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -503,7 +503,7 @@ exercises:
       Lift both shoulders straight up toward your ears, keeping your arms straight and elbows soft.
       Pause briefly at the top, squeezing the upper traps under the band's peak tension.
       Lower your shoulders back down with control over a 2 to 3 second eccentric, fighting the band.
-      Repeat for 12 to 20 reps, focusing on the trap squeeze at the top rather than the speed.
+      Repeat for the prescribed reps, focusing on the trap squeeze at the top rather than the speed.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -522,7 +522,7 @@ exercises:
       Lift your working arm straight out to the side until your hand reaches shoulder height.
       Pause briefly at the top, feeling the side delt squeeze under the band's peak tension.
       Lower your arm back down with control over a 2 to 3 second eccentric, fighting the band the whole way.
-      Complete 10 to 12 reps per arm, switching sides once the working delt is fully fatigued.
+      Complete the prescribed reps per arm, switching sides once the working delt is fully fatigued.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -599,7 +599,7 @@ exercises:
       Pull the handle across your body away from the anchor at chest-to-shoulder height, rotating through the torso.
       Keep both feet planted as you rotate through the trunk to load the obliques explosively.
       Slowly return to the starting position over 2 to 3 seconds, fighting the band's pull the whole way.
-      Complete 8 to 12 reps per side, then switch the anchor and work the opposite direction.
+      Complete the prescribed reps per side, then switch the anchor and work the opposite direction.
 
       Count each side as one rep.
     rest_seconds: 90
@@ -714,7 +714,7 @@ exercises:
       Hold the bar behind your hips with your arms straight, and keep your torso upright throughout the shrug.
       Shrug both shoulders up toward your ears to lift the bar behind your hips.
       Lower the shoulders back down with control over a 2-second eccentric, keeping the bar path stable.
-      Repeat for 8 to 12 reps, focusing on lifting both shoulders toward the ears.
+      Repeat for the prescribed reps, focusing on lifting both shoulders toward the ears.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -1192,7 +1192,7 @@ exercises:
       Pull the bar toward your forehead with the elbows flaring wide and high, leading with the back of the upper arms.
       Squeeze your rear delts and upper back at the end of the pull, keeping your wrists in line with your forearms.
       Slowly let the bar travel back to full arm extension over 2 to 3 seconds, keeping the chest tall.
-      Repeat for 12 to 20 reps, prioritizing the squeeze and elbow path over loading heavy weight.
+      Repeat for the prescribed reps, prioritizing the squeeze and elbow path over loading heavy weight.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -1400,7 +1400,7 @@ exercises:
       Let your free hand hang beside your thigh and start upright with the handle held at your side.
       Bend sideways away from the stack by contracting the obliques on the far side of your body.
       Pause at the end of the bend with a hard oblique squeeze, keeping the hips square and chest tall.
-      Return slowly to the start over 2 seconds, then repeat for 12 to 15 reps before switching sides.
+      Return slowly to the start over 2 seconds, then repeat for the prescribed reps before switching sides.
     rest_seconds: 90
     warmup_guidance: No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or
       a short practice hold first.
@@ -1418,7 +1418,7 @@ exercises:
       Brace your core and rest your non-working hand against the front of your abdomen.
       Pull the handle toward your lower ribs, keeping the elbow close to your side and leading with the elbow.
       Squeeze your shoulder blade back and down at the end of the pull, feeling the lat engage.
-      Slowly let the handle travel back to full arm extension over 2 to 3 seconds, then repeat for 10 to 15 reps per side.
+      Slowly let the handle travel back to full arm extension over 2 to 3 seconds, then repeat for the prescribed reps per side.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -1437,7 +1437,7 @@ exercises:
       Brace your core and let your non-working arm hang naturally beside your body.
       Pull the handle toward your lower ribs with the elbow tucked tight to your side, palm facing up.
       Squeeze the lat hard at the end of the pull, keeping the chest tall and the shoulder packed down.
-      Slowly let the handle travel back to full arm extension over 2 to 3 seconds, then repeat for 10 to 15 reps per side.
+      Slowly let the handle travel back to full arm extension over 2 to 3 seconds, then repeat for the prescribed reps per side.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -1474,7 +1474,7 @@ exercises:
       Extend your elbows to press the bar down in an arc toward your thighs, keeping your upper arms steady.
       Squeeze the triceps hard at the bottom with the arms straight and the bar near your thighs.
       Let the bar travel back up slowly over 2 seconds, stopping when your forearms are angled upward toward your chest.
-      Repeat for 10 to 15 reps, keeping a steady forward torso lean and avoiding using bodyweight to muscle the bar down.
+      Repeat for the prescribed reps, keeping a steady forward torso lean and avoiding using bodyweight to muscle the bar down.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -3574,7 +3574,7 @@ exercises:
       Curl the dumbbells back up by flexing only at the wrists, keeping your forearms pinned to your thighs.
       Squeeze hard at the top with both wrists flexed, holding the contraction for a brief count.
       Lower both dumbbells together with control until both wrists extend again.
-      Repeat for 12 to 20 reps with both arms working together.
+      Repeat for the prescribed reps with both arms working together.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -3934,7 +3934,7 @@ exercises:
       Pull the rope toward your forehead with the elbows flaring wide and high, leading with the upper arms.
       Separate the rope ends as you pull, finishing with hands by your ears and elbows above your shoulders near head height.
       Squeeze the rear delts and mid-back hard at the end of the pull, keeping the chest tall.
-      Slowly let the rope travel back to the start over 2 seconds and repeat for 12 to 20 reps.
+      Slowly let the rope travel back to the start over 2 seconds and repeat for the prescribed reps.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -5285,7 +5285,7 @@ exercises:
       Push the handles down and slightly forward by extending the elbows and engaging the chest and triceps.
       Lock out at the bottom without slamming the joints, holding the squeeze for a beat.
       Let the handles return slowly over 2 to 3 seconds to lower-chest height, letting your elbows travel back and bend past 90 degrees as far as comfortable.
-      Reset your posture and repeat for 8 to 12 reps, keeping the chest tall the whole set.
+      Reset your posture and repeat for the prescribed reps, keeping the chest tall the whole set.
     rest_seconds: 150
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -5916,7 +5916,7 @@ exercises:
       Brace your core and press the handles overhead along the machine’s guided arc, exhaling as you drive.
       Lock out softly at the top with the arms extended, keeping the shoulders down away from the ears.
       Lower the handles slowly over 2 to 3 seconds until they return to shoulder level.
-      Reset the breath and repeat for 8 to 12 reps, keeping the chest proud the whole set.
+      Reset the breath and repeat for the prescribed reps, keeping the chest proud the whole set.
     rest_seconds: 150
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -6455,7 +6455,7 @@ exercises:
       Sit tall with feet planted, brace your core, and start with no slack in the cable.
       Pull the rope toward your forehead with elbows flaring wide and high, leading with the upper arms.
       Separate the rope ends and squeeze the rear delts and upper back hard at the end of the pull.
-      Slowly let the rope travel back to the start over 2 seconds and repeat for 12 to 20 reps.
+      Slowly let the rope travel back to the start over 2 seconds and repeat for the prescribed reps.
     rest_seconds: 120
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -7411,7 +7411,7 @@ exercises:
       Start with the handles by your chest, elbows tucked at about 60 to 75 degrees from your torso.
       Press both handles forward and slightly downward until your arms reach full extension in front of your chest, keeping the handles about shoulder width apart.
       Squeeze the chest at the top, then return the handles slowly to the start over 2 to 3 seconds.
-      Repeat for 10 to 15 reps, keeping the torso upright and the staggered stance locked the whole set.
+      Repeat for the prescribed reps, keeping the torso upright and the staggered stance locked the whole set.
     rest_seconds: 150
     warmup_guidance: For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working
       weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels
@@ -7657,7 +7657,7 @@ exercises:
       Lift your arms, chest, and legs off the floor at the same time.
       Hold the top position for a full 1 to 2 seconds, squeezing the lower back and glutes tight.
       Lower everything back to the floor slowly over 2 to 3 seconds, keeping the neck in line with the spine.
-      Repeat for 10 to 15 reps, prioritizing a smooth lift and squeeze over how high you go.
+      Repeat for the prescribed reps, prioritizing a smooth lift and squeeze over how high you go.
     rest_seconds: 90
     warmup_guidance: No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or
       a short practice hold first.

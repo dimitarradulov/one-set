@@ -50,26 +50,32 @@ for link in links {
   }
   let width = poster.width, height = poster.height
   var pixels = [UInt8](repeating: 0, count: width * height * 4)
-  let reading = CGContext(
-    data: &pixels, width: width, height: height, bitsPerComponent: 8, bytesPerRow: width * 4,
-    space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue
-  )!
-  reading.draw(poster, in: CGRect(x: 0, y: 0, width: width, height: height))
+  // Draw and scan inside the closure that vends the buffer, so its pointer never outlives it.
+  let scan = pixels.withUnsafeMutableBytes { buffer -> (background: (Int, Int, Int), bounds: (Int, Int, Int, Int)) in
+    let reading = CGContext(
+      data: buffer.baseAddress, width: width, height: height, bitsPerComponent: 8, bytesPerRow: width * 4,
+      space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue
+    )!
+    reading.draw(poster, in: CGRect(x: 0, y: 0, width: width, height: height))
 
-  // The top-left corner is always empty background.
-  let corner = (10 * width + 10) * 4
-  let background = (Int(pixels[corner]), Int(pixels[corner + 1]), Int(pixels[corner + 2]))
-  var minX = width, minY = height, maxX = 0, maxY = 0
-  for y in stride(from: 0, to: height, by: 2) {
-    for x in stride(from: 0, to: width, by: 2) {
-      let index = (y * width + x) * 4
-      let difference = abs(Int(pixels[index]) - background.0) + abs(Int(pixels[index + 1]) - background.1)
-        + abs(Int(pixels[index + 2]) - background.2)
-      if difference > figureThreshold {
-        minX = min(minX, x); maxX = max(maxX, x); minY = min(minY, y); maxY = max(maxY, y)
+    // The top-left corner is always empty background.
+    let corner = (10 * width + 10) * 4
+    let background = (Int(buffer[corner]), Int(buffer[corner + 1]), Int(buffer[corner + 2]))
+    var minX = width, minY = height, maxX = 0, maxY = 0
+    for y in stride(from: 0, to: height, by: 2) {
+      for x in stride(from: 0, to: width, by: 2) {
+        let index = (y * width + x) * 4
+        let difference = abs(Int(buffer[index]) - background.0) + abs(Int(buffer[index + 1]) - background.1)
+          + abs(Int(buffer[index + 2]) - background.2)
+        if difference > figureThreshold {
+          minX = min(minX, x); maxX = max(maxX, x); minY = min(minY, y); maxY = max(maxY, y)
+        }
       }
     }
+    return (background, (minX, minY, maxX, maxY))
   }
+  let background = scan.background
+  var (minX, minY, maxX, maxY) = scan.bounds
   if minX > maxX { minX = 0; maxX = width - 1; minY = 0; maxY = height - 1 }
 
   let side = Double(max(maxX - minX, maxY - minY)) * (1 + margin)
