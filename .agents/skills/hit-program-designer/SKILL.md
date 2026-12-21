@@ -42,8 +42,7 @@ Treat the existing programs as a reference, not a template. Check them so the ne
 Then read:
 
 - [references/hit-principles.md](references/hit-principles.md): lineage, house rules, design heuristics and goal mapping.
-- The "Global Training Rules" section of [the program library](../../../docs/HIT_Workout_Program_Library.md).
-- [Catalog publishing](../../../docs/catalog-publishing.md), if you haven't already this session.
+- [Catalog authoring and publishing](../../../worker/README.md#catalog-authoring-and-publishing), if you haven't already this session.
 
 ## 3. Draft the program
 
@@ -68,7 +67,7 @@ Ask for design approval. Iterate until the user explicitly approves. Only a clea
 
 ## 4. Author
 
-1. **Branch:** start from an up-to-date `main` with `git fetch origin && git status`. If the checkout has unrelated uncommitted changes, create a sibling worktree per [Git workflow](../../../docs/agents/git-workflow.md). Otherwise create `claude/program-<key>` from `origin/main`. Dashboard publications commit to `main`, so starting behind it makes the preview show unrelated changes.
+1. **Branch:** start from an up-to-date `main` with `git fetch origin && git status`. If the checkout has unrelated uncommitted changes, create a sibling worktree per [AGENTS.md](../../../AGENTS.md#task-completion-and-git-workflow). Otherwise create `claude/program-<key>` from `origin/main`. Dashboard publications commit to `main`, so starting behind it makes the preview show unrelated changes.
 2. **Program file:** create `worker/catalog/programs/<NN>-<key>.yaml`.
    - Mirror the structure of [11-hit-upper-lower-rotation.yaml](../../../worker/catalog/programs/11-hit-upper-lower-rotation.yaml).
    - Workout keys are `<program-key>-<workout-slug>`.
@@ -83,12 +82,7 @@ Ask for design approval. Iterate until the user explicitly approves. Only a clea
    - Use the matching standard `stopping_guidance`: the MMF sentence ("Continue until you cannot complete another full rep...") or the TF sentence ("Stop when you cannot complete another rep without losing position...").
    - Pick `rest_seconds` from the band in the reference and set `default_reps`.
    - Do not write movement-specific technique claims.
-   - Add the exercise name to the list in [catalog content review](../../../docs/catalog-content-review.md) and update its count.
-4. **Library document:** in [the program library](../../../docs/HIT_Workout_Program_Library.md):
-   - Add a row to the Program Selection Guide.
-   - Add an unnumbered `# <Program name>` section at the end, like the HIT Upper / Lower Rotation, with frequency, emphasis and the workout tables. The numbered `# N. Name` headings are pinned by tests to the original ten.
-   - Follow [documentation conventions](../../../docs/agents/documentation.md) and avoid em dashes.
-5. **Generate and test,** from `worker/`:
+4. **Generate and test,** from `worker/`:
 
    ```sh
    npm ci                      # only if node_modules is missing
@@ -113,7 +107,7 @@ The publisher needs `ONESET_CATALOG_API_DEVELOPMENT` and `ONESET_CATALOG_PUBLISH
 test -n "$ONESET_CATALOG_API_DEVELOPMENT" && test -n "$ONESET_CATALOG_PUBLISH_TOKEN_DEVELOPMENT" && echo set
 ```
 
-If they're missing, tell the user to export them in their shell (placeholders are in [catalog publishing](../../../docs/catalog-publishing.md)). Never ask for the token in chat, never write it to a file, and never echo it. Then stop until they confirm.
+If they're missing, tell the user to export them in their shell (placeholders are in [worker/README.md](../../../worker/README.md#catalog-authoring-and-publishing)). Never ask for the token in chat, never write it to a file, and never echo it. Then stop until they confirm.
 
 From `worker/`:
 
@@ -147,8 +141,6 @@ Stage explicit paths only:
 - `exercises.yaml` (if changed)
 - `.publication.json`
 - `OneSet/Services/Catalog/BundledProgramCatalog.swift`
-- the library document
-- the content review register (if changed)
 - the two test files
 
 Commit on the task branch with a message describing the new program and the attribution line from the current conversation instructions. Ask before pushing or opening a pull request. Merge promptly: the published catalog already contains this program, so the next dashboard publication will commit it to `main` anyway, and an unmerged branch would then conflict.

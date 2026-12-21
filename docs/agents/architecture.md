@@ -1,6 +1,6 @@
 # iOS architecture
 
-OneSet uses native SwiftUI with feature-level observable models, domain values, and injected repositories/services. This is lightweight MVVM: one model coordinates a workflow that can span multiple screens. The [architecture research](../swiftui-architecture-research.md) records the alternatives and rationale. [Requirements](../requirements.md) govern behavior; [system design](../system-design.md) and [sync and recovery](../sync-and-recovery.md) define the proposed storage and service design.
+OneSet uses native SwiftUI with feature-level observable models, domain values, and injected repositories/services. This is lightweight MVVM: one model coordinates a workflow that can span multiple screens. [Requirements](../requirements.md) govern behavior; [system design](../system-design.md) defines the storage, sync, and service design.
 
 ## Placement and dependency direction
 

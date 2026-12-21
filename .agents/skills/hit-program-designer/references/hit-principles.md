@@ -1,6 +1,6 @@
 # HIT principles and OneSet house rules
 
-Distilled from the November 2026 HIT research review. Use this to ground design choices. The approved source for global rules is [the program library](../../../../docs/HIT_Workout_Program_Library.md); if the two disagree, the library wins.
+Distilled from the November 2026 HIT research review. Use this to ground design choices alongside the live catalog in [worker/catalog/](../../../../worker/catalog/).
 
 ## Lineage, by what each contributes to a design
 

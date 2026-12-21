@@ -162,7 +162,7 @@ The family may use different kinds of cues: training-structure marks for workout
 
 #### Approved program icon brief
 
-Apply the set to the ten programs on Choose Your Program, within the existing icon tiles and card layout. Use the [program library](docs/HIT_Workout_Program_Library.md) as the source for each program's identity.
+Apply the set to the ten programs on Choose Your Program, within the existing icon tiles and card layout. Use the [program catalog](worker/catalog/) as the source for each program's identity.
 
 | Program | Pictogram concept |
 | --- | --- |

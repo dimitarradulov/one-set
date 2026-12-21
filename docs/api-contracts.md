@@ -1,6 +1,6 @@
 # API contracts
 
-HTTPS/JSON interface, aligned with [oneset.dbml](database/oneset.dbml) and [sync rules](sync-and-recovery.md). The catalog and catalog-maintenance, account setup lookup and save, completed-session write, previous-performance read, progress read, cycle discovery/creation/activation, and paginated session-history read routes below are implemented; rows not marked implemented remain proposals. API version prefix `/v1`. Authenticate private routes with Clerk bearer token; derive account ID server-side. Stable entity IDs govern creation retries, without a server operation ledger. The proposed sync envelope adds UUID operation IDs for correlation and session revisions to protect workout updates. Use opaque pagination cursors and structured errors. Avoid personal data in URLs/logs.
+HTTPS/JSON interface, aligned with [oneset.dbml](database/oneset.dbml) and [system design](system-design.md). The catalog and catalog-maintenance, account setup lookup and save, completed-session write, previous-performance read, progress read, cycle discovery/creation/activation, and paginated session-history read routes below are implemented; rows not marked implemented remain proposals. API version prefix `/v1`. Authenticate private routes with Clerk bearer token; derive account ID server-side. Stable entity IDs govern creation retries, without a server operation ledger. The proposed sync envelope adds UUID operation IDs for correlation and session revisions to protect workout updates. Use opaque pagination cursors and structured errors. Avoid personal data in URLs/logs.
 
 ## Operations
 
@@ -16,13 +16,13 @@ HTTPS/JSON interface, aligned with [oneset.dbml](database/oneset.dbml) and [sync
 | GET /v1/maintenance/catalog/publications | Implemented: publication history for the dashboard; Cloudflare Access assertion |
 | GET /v1/maintenance/catalog/publications/{id} | Implemented: one retained publication's source for history and correction; Cloudflare Access assertion |
 | POST /v1/maintenance/catalog/publications/{id}/repository-sync | Implemented: record repository-sync status (`in_progress`, `synchronized`, `failed`, `superseded`) and commit SHA for the current publication; maintenance bearer secret |
-| GET /me/setup | Implemented owner-scoped completed setup lookup; [contract](account-setup.md) |
-| PUT /me/setup | Implemented first completed-setup save; [contract](account-setup.md#completed-setup-save) |
+| GET /me/setup | Implemented owner-scoped completed setup lookup; [contract](#account-setup-and-preferences) |
+| PUT /me/setup | Implemented first completed-setup save; [contract](#account-setup-and-preferences) |
 | GET /me/previous-performance | Implemented compact owner-scoped latest-result summaries for recording |
 | GET /me/progress | Implemented owner-scoped compact progress restore, independent of paginated session history |
 | POST /sessions/completed | Implemented first-write contract for completed sessions and occurrence progress |
 | GET /me/bootstrap | Deferred full-snapshot proposal; training readiness uses `/me/progress`, while full sessions use paginated `/sessions` |
-| PATCH /me | Implemented unit/frequency changes; latest saved values take effect; [contract](account-setup.md#preference-updates); account profile edits go through Clerk |
+| PATCH /me | Implemented unit/frequency changes; latest saved values take effect; [contract](#account-setup-and-preferences); account profile edits go through Clerk |
 | GET /me/cycles | Implemented complete owner-scoped latest cycle discovery |
 | POST /cycles | Implemented first-cycle creation and selection; equal retries do not reactivate |
 | POST /cycles/{id}/activate | Implemented owner-scoped activation of the latest offered program cycle |
@@ -39,6 +39,49 @@ HTTPS/JSON interface, aligned with [oneset.dbml](database/oneset.dbml) and [sync
 Catalog reads and account setup require Clerk authentication. Catalog preview, publication, and repository-sync updates require the separate `CATALOG_PUBLISH_TOKEN`; a Clerk session cannot publish. The dashboard's source and history reads require a verified Cloudflare Access assertion for the approved email. Program preview is available after account creation without subscription. No export, public sharing, custom exercise creation, or soft-delete recovery endpoint.
 
 `GET /v1/me/previous-performance` requires a verified Clerk session and returns `{ results: [...] }` with `Cache-Control: private, no-store`. The Worker derives ownership from the verified subject and does not require active subscription access. For each actual exercise and original workout slot, it returns the latest completed working-set result in each owned program workout. Each result includes `exercise_key`, `program_key`, `workout_key`, `slot_key`, `week_number`, captured `workout_name`, original decimal `weight`, original `unit`, `reps`, `completed_at`, and `session_id`. This compact read is independent of History pages; it does not return complete sessions, notes, drafts, warmups, or unperformed slots. The client stores these results separately from session rows and upload queues, merges them with locally completed sessions, prefers the exact original slot when available, then the same actual exercise in the same program workout, and otherwise labels the latest result elsewhere. A failed read preserves cached/local results and keeps an unavailable state distinct from confirmed absence.
+
+## Account setup and preferences
+
+Implemented by [the Worker](../worker/src/setup.ts) and [HTTPAccountSetupService](../OneSet/Services/Account/HTTPAccountSetupService.swift). All routes below require `Authorization: Bearer YOUR_CLERK_SESSION_TOKEN`, derive ownership solely from the verified `sub`, and respond with `Cache-Control: private, no-store`.
+
+### `GET /v1/me/setup`
+
+Returns completed setup:
+
+```json
+{
+  "setup": {
+    "preferred_unit": "lb",
+    "training_days": 5,
+    "program_id": "machine-full-body",
+    "cycle_id": "11111111-1111-4111-8111-111111111111"
+  }
+}
+```
+
+A confirmed new/unfinished account returns `200 {"setup":null}`. Invalid authentication returns `401 AUTH_REQUIRED`; database/config errors return `503 TEMPORARY_FAILURE`; inconsistent active-cycle ownership or unresolved program key returns `503 SETUP_UNAVAILABLE`.
+
+After authentication, lookup ensures a `users` row exists (`INSERT ... ON CONFLICT (clerk_user_id) DO NOTHING`) with default onboarding preferences (`kg`, 3 training days) and no active cycle, then performs one consistent owner-scoped read of `users` and its active `user_programs` cycle. Names and email remain in Clerk.
+
+### `PUT /v1/me/setup`
+
+Saves first completed setup atomically under an account-row lock (`complete_onboarding()`). Send only `preferred_unit` (`kg`/`lb`), `training_days` (integer 2-5), `program_id` (offered stable key), and device-generated UUID `cycle_id`. Body limit is 2 KiB; unknown/invalid fields return `400 INVALID_SETUP`, and an unavailable program returns `409 PROGRAM_UNAVAILABLE`. If the account already has an active or historical cycle, existing setup is preserved and returned.
+
+If the response returns a different established cycle than the pending local setup, the app persists a setup-cycle conflict for that local cycle before acknowledging setup. Completed sessions tied to the local cycle stay queued with their original IDs and bodies; the Worker rejects them with `403 FORBIDDEN`.
+
+### `PATCH /v1/me`
+
+Updates `preferred_unit` (`kg`/`lb`) and `training_days` (integer 2-5) after setup. Body limit is 2 KiB; unknown/missing/invalid fields return `400 INVALID_SETTINGS`. Returns `200` with the saved values. An account without completed setup returns `409 SETUP_REQUIRED`. Latest saved values win with no revision.
+
+### Client onboarding, local persistence, and sign-out
+
+- Intermediate onboarding steps save locally in [FileOnboardingProgressStore](../OneSet/Persistence/FileOnboardingProgressStore.swift) (versioned atomic JSON in Application Support, excluded from backups, keyed by account ID). Unreadable or unsupported files surface an error and are never deleted automatically.
+- Completed setup saves locally with a pending-upload flag before opening overview, then retries immediately, on restoration, on foreground, and every 15 seconds while signed in.
+- Preference changes save locally first. While setup is pending upload, they update that pending payload; afterward they are stored as `pendingPreferenceUpdate` with a sequence number. Temporary failures (including `409 SETUP_REQUIRED`) retry; a `400` marks the update rejected and stops retrying until replaced. On restoration, server values win unless an unsent update exists on device.
+- Account changes cancel active tasks and invalidate in-flight responses via request-generation checks.
+- Sign-out is blocked while a workout is active. With queued program changes or completed workouts, sign-out explains that they stay on this device and retains the queue (plus any pending setup they depend on). With only pending setup or an unsent preference update, sign-out warns and offers Cancel or Sign out and discard. Failed sign-out restores discarded local progress.
+
+Debug-only visual/test flags: `--ui-account-setup-error`, `--ui-auth-test --ui-auth-restored --ui-setup-completed`, `--ui-progress-keep`, `--ui-progress-reset`, `--ui-setup-offline`, `--ui-progress-save-error`, `--ui-setup-upload-pending`, `--ui-setup-upload-discard`, `--ui-session-signout-confirmation`, `--ui-session-signout-error`.
 
 ## Cycle discovery and first-cycle creation
 
@@ -179,7 +222,7 @@ Validate full prescription structure, finite decimal weight, positive reps when 
 
 The former full bootstrap proposal is deferred. Completed-history deletion below is proposed and has no handler yet. Compact training progress is restored separately through `/me/progress`; full sessions are retrieved only through bounded history pages. Neither the visible History cache nor a partial page is a complete account snapshot. Preserve local pending work and ignore responses overtaken by newer local saves.
 
-Completed-history DELETE requires online confirmation and resolved pending uploads. Delete the owned session and its sets, retain completion marks, then acknowledge so the device can clear its copy. Repeated deletion of an absent session succeeds. Discarded drafts remain hidden locally during refresh until server deletion is confirmed. See [sync and recovery](sync-and-recovery.md) for retry ordering.
+Completed-history DELETE requires online confirmation and resolved pending uploads. Delete the owned session and its sets, retain completion marks, then acknowledge so the device can clear its copy. Repeated deletion of an absent session succeeds. Discarded drafts remain hidden locally during refresh until server deletion is confirmed. See [system design](system-design.md#sync-and-recovery) for retry ordering.
 
 ## Account deletion
 
