@@ -29,6 +29,9 @@ _Avoid_: Session
 **Exercise video**: A short, silent demonstration of an exercise's movement, shared wherever that exercise appears. An exercise without one still shows its instructions and can be logged.
 _Avoid_: Clip, demo
 
+**Exercise thumbnail**: A small still picture of an exercise, shown beside its name so a lifter can recognise the movement at a glance. An exercise without one shows a placeholder.
+_Avoid_: Poster, icon
+
 **Workout occurrence**: A particular workout day within a particular training week and cycle.
 
 **Session**: An actual attempt to perform a workout occurrence, including its recorded performance.
@@ -65,7 +68,7 @@ _Avoid_: Workout template
 **Training frequency**: The number of days per week a lifter plans to train. It decides which programs are presented as matching their schedule and never changes their current program.
 _Avoid_: Schedule, training days (when meaning the program's own frequency)
 
-**Rest alert**: A notification on the training device that a rest has ended, sent only when the lifter has turned rest alerts on for that device.
+**Rest alert**: A signal on the training device that a rest has ended, meant to be heard even when the device is silenced or in a Focus mode, and sent only when the lifter has turned rest alerts on for that device.
 
 **Session Live Activity**: A view of the active session shown outside OneSet, on the Lock Screen and in the Dynamic Island. It shows the rest countdown during a rest and the session duration otherwise. It is never a rest alert.
 _Avoid_: Rest widget, rest timer notification

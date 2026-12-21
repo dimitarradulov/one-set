@@ -10,6 +10,11 @@ enum CatalogValueValidation {
     ExerciseVideoKey(value)?.exerciseKey == exerciseKey
   }
 
+  /// A well-formed exercise thumbnail key that names the same exercise.
+  static func isExerciseThumbnailKey(_ value: String, forExercise exerciseKey: String) -> Bool {
+    ExerciseThumbnailKey(value)?.exerciseKey == exerciseKey
+  }
+
   static func isValidRepRange(minimum: Int, maximum: Int) -> Bool {
     minimum > 0 && maximum >= minimum && maximum <= 100
   }

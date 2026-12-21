@@ -7,7 +7,9 @@ import { pathToFileURL } from 'node:url';
 import { validateCatalogSource } from '../src/catalog-validation.js';
 import { generateBundledSwift } from '../src/catalog-generation.js';
 import { readCatalog } from './catalog-source.js';
-import { setExerciseVideo, uploadExerciseVideos, wranglerVideoUploader } from './exercise-videos.js';
+import {
+  setExerciseVideo, uploadExerciseThumbnails, uploadExerciseVideos, wranglerVideoUploader,
+} from './exercise-videos.js';
 
 interface PreviewResult {
   preview_id: string;
@@ -54,6 +56,7 @@ function usage(): string {
     '  npm run catalog -- preview --environment <name> [--source <directory>] [--preview-file <path>]',
     '  npm run catalog -- publish --environment <name> [--source <directory>] [--preview-file <path>]',
     '  npm run catalog -- upload-videos --videos <directory> [--source <directory>] [--dry-run]',
+    '  npm run catalog -- upload-thumbnails --thumbnails <directory> [--source <directory>] [--dry-run]',
     '  npm run catalog -- set-video --exercise <key> --file <clip.mp4> [--encode] [--publish <environment>]',
   ].join('\n');
 }
@@ -171,6 +174,17 @@ async function main(args: string[]): Promise<void> {
     await uploadExerciseVideos({
       source: resolve(options.get('source') ?? 'catalog'),
       videos: resolve(videos),
+      dryRun: options.get('dry-run') === 'true',
+      uploader: wranglerVideoUploader(),
+    });
+    return;
+  }
+  if (command === 'upload-thumbnails') {
+    const thumbnails = options.get('thumbnails');
+    if (!thumbnails) throw new Error(usage());
+    await uploadExerciseThumbnails({
+      source: resolve(options.get('source') ?? 'catalog'),
+      thumbnails: resolve(thumbnails),
       dryRun: options.get('dry-run') === 'true',
       uploader: wranglerVideoUploader(),
     });

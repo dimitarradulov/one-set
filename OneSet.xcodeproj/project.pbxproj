@@ -448,7 +448,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = OneSet;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				MARKETING_VERSION = 0.1.0;
-				EXCLUDED_SOURCE_FILE_NAMES = "exercise-video-preview.mp4";
+				EXCLUDED_SOURCE_FILE_NAMES = "exercise-video-preview.mp4 exercise-thumbnail-preview.jpg";
 				ONESET_API_BASE_URL = "https://oneset-api.dimitarradulovv.workers.dev";
 				ONESET_MEDIA_BASE_URL = "https://media.oneset.dev";
 				PRODUCT_BUNDLE_IDENTIFIER = com.oneset.OneSet;

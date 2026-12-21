@@ -31,8 +31,8 @@ test('the authored programs generate the bundled catalog without losing prescrip
       'classic-physique': 19,
       'free-weight-full-body': 18,
       'machine-full-body': 22,
-      'hit-upper-lower-rotation': 15,
-      'heavy-upper-mass': 12,
+      'hit-upper-lower-rotation': 14,
+      'heavy-upper-mass': 11,
     };
     const programFiles = (await readdir('catalog/programs')).filter(file => file.endsWith('.yaml')).sort();
     assert.equal(programFiles.length, Object.keys(expectedCounts).length);
@@ -53,7 +53,7 @@ test('the authored programs generate the bundled catalog without losing prescrip
     const exerciseDocument = parse(await readFile('catalog/exercises.yaml', 'utf8')) as {
       exercises: Array<Record<string, unknown>>;
     };
-    assert.equal(exerciseDocument.exercises.length, 439);
+    assert.equal(exerciseDocument.exercises.length, 441);
     for (const exercise of exerciseDocument.exercises) {
       assert.equal(typeof exercise.instructions, 'string');
       assert.equal(typeof exercise.stopping_guidance, 'string');
@@ -160,4 +160,52 @@ test('exercise video keys must name the same exercise and a content hash', async
 
   delete exercise.video_key;
   assert.deepEqual(validateCatalogSource(source).errors, []);
+});
+
+test('exercise thumbnail keys must name the same exercise and a content hash', async () => {
+  const exercises = parse(await readFile('catalog/exercises.yaml', 'utf8')).exercises;
+  const program = parse(await readFile('catalog/programs/01-full-body.yaml', 'utf8'));
+  const source = { exercises, programs: [program] };
+  const [exercise, other] = exercises;
+  const hash = 'b'.repeat(32) + '0123456789abcdef'.repeat(2);
+
+  exercise.thumbnail_key = `exercise-thumbnails/${exercise.key}/${hash}.jpg`;
+  const validation = validateCatalogSource(source);
+  assert.deepEqual(validation.errors, []);
+  assert.ok(generateBundledSwift(validation.catalog!)
+    .includes(`thumbnailKey: "exercise-thumbnails/${exercise.key}/${hash}.jpg"`));
+
+  for (const invalid of [
+    '',
+    `exercise-videos/${exercise.key}/${hash}.jpg`,
+    `exercise-thumbnails/${exercise.key}/${hash}.png`,
+    `exercise-thumbnails/${exercise.key}/${hash.toUpperCase()}.jpg`,
+    `exercise-thumbnails/${exercise.key}/${hash.slice(1)}.jpg`,
+    `https://media.oneset.dev/exercise-thumbnails/${exercise.key}/${hash}.jpg`,
+    42,
+  ]) {
+    exercise.thumbnail_key = invalid;
+    const errors = validateCatalogSource(source).errors;
+    assert.ok(
+      errors.some(error => error.startsWith(`exercise ${exercise.key} thumbnail_key`)),
+      `expected ${JSON.stringify(invalid)} to be rejected, got ${JSON.stringify(errors)}`,
+    );
+  }
+
+  exercise.thumbnail_key = `exercise-thumbnails/${other.key}/${hash}.jpg`;
+  assert.ok(validateCatalogSource(source).errors.some(error => error.includes(`belongs to exercise ${other.key}`)));
+
+  delete exercise.thumbnail_key;
+  assert.deepEqual(validateCatalogSource(source).errors, []);
+});
+
+test('every MoveKit link names a catalog exercise once', async () => {
+  const exercises = parse(await readFile('catalog/exercises.yaml', 'utf8')).exercises as Array<{ key: string }>;
+  const links = parse(await readFile('catalog/movekit.yaml', 'utf8')).exercises as Record<string, unknown>;
+  const keys = new Set(exercises.map(exercise => exercise.key));
+  assert.ok(Object.keys(links).length > 0);
+  for (const [exercise, slug] of Object.entries(links)) {
+    assert.ok(keys.has(exercise), `movekit.yaml links unknown exercise ${exercise}`);
+    assert.match(String(slug), /^[a-z0-9][a-z0-9-]*$/, `movekit.yaml has a malformed slug for ${exercise}`);
+  }
 });
