@@ -36,10 +36,7 @@ struct ExerciseDetailScreen: View {
         VStack(alignment: .leading, spacing: 12) {
           DisclosureGroup(isExpanded: $guidanceExpanded) {
             VStack(alignment: .leading, spacing: 16) {
-              Text(exercise.instructions)
-                .font(OneSetTypography.body)
-                .foregroundStyle(OneSetColors.textPrimary)
-                .fixedSize(horizontal: false, vertical: true)
+              ExerciseInstructionsView(instructions: exercise.instructions)
                 .accessibilityIdentifier("exerciseDetail.techniqueGuidance")
 
               VStack(alignment: .leading, spacing: 4) {

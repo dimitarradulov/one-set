@@ -53,6 +53,7 @@ Authoring rules:
 - Set `week_parity: odd` or `week_parity: even` on a workout for alternating training weeks (both variants must have the same number of active days, 1-5). Apply [migration 013](../docs/database/migrations/013_alternating_training_weeks.sql) before publishing the first alternating program.
 - Pair two adjacent active slots as a superset with `supersets: [{ first_slot_id, second_slot_id }]`. Each slot belongs to at most one pair.
 - To remove a program, set `removed: true` explicitly (omitting a published program fails validation). Remove `removed: true` to restore it with the same key and database identity.
+- To delete a shared exercise, first replace it in every active slot, publish those slots as `removed: true`, then delete the exercise and those removed slots from the YAML. Publication deletes the database rows ([migration 014](../docs/database/migrations/014_catalog_exercise_deletion.sql)) and fails if any logged session set still references them. Workouts finished offline but not yet uploaded are not protected: their upload is rejected if it names a deleted exercise.
 
 Export publisher credentials in your shell (or git-ignored `worker/.env.catalog`):
 
@@ -100,6 +101,24 @@ npm run catalog -- publish --environment development --source catalog
 ```
 
 Every file must be named `<exercise-key>.mp4`. Existing objects are never overwritten or deleted; rerunning is safe.
+
+## Exercise thumbnails
+
+Each exercise can have a square thumbnail, shown beside its name when a lifter replaces an exercise. Thumbnails are cropped from the MoveKit exercise library posters and stored like videos (see [ADR 0003](../docs/adr/0003-public-content-addressed-exercise-videos.md)): public, content-addressed objects at `exercise-thumbnails/<exercise-key>/<sha256>.jpg` in the `oneset-videos` bucket, with `Content-Type: image/jpeg` and the same immutable `Cache-Control`. The catalog links them with `thumbnail_key`, and the app downloads `<media base URL>/<thumbnail_key>`.
+
+[`catalog/movekit.yaml`](catalog/movekit.yaml) records the MoveKit slug behind each exercise. The links were made by comparing the first frame of each exercise video with the MoveKit posters, so they name the clip the video actually uses. Add a line there when an exercise gets a MoveKit clip.
+
+From `worker/` on macOS, crop the posters for every linked exercise, then upload them:
+
+```sh
+swift scripts/crop-exercise-thumbnails.swift --posters /path/to/movekit/posters --output /path/to/thumbnails
+npm run catalog -- upload-thumbnails --thumbnails /path/to/thumbnails --dry-run
+# Review the planned uploads and thumbnail_key changes, then:
+npm run catalog -- upload-thumbnails --thumbnails /path/to/thumbnails
+npm run catalog -- generate-bundled
+```
+
+`upload-thumbnails` behaves exactly like `upload-videos`, for `<exercise-key>.jpg` files and the `thumbnail_key` field. The crop tool writes 320-pixel JPEGs centred on the figure and keeps the poster's background. Commit `catalog/exercises.yaml` and the regenerated Swift fallback, then preview and publish.
 
 ## Production environment
 

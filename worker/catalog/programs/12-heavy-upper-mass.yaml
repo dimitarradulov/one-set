@@ -22,30 +22,24 @@ workouts:
           minimum: 8
         exercise: dumbbell-shrug
         position: 2
-      - key: heavy-upper-mass-back-traps-neck-close-grip-supinated-lat-pulldown
-        reps:
-          maximum: 10
-          minimum: 6
-        exercise: close-grip-supinated-lat-pulldown
-        position: 3
       - key: heavy-upper-mass-back-traps-neck-chest-supported-machine-row
         reps:
           maximum: 12
           minimum: 8
         exercise: chest-supported-machine-row
+        position: 3
+      - key: heavy-upper-mass-back-traps-neck-neck-extension
+        reps:
+          maximum: 20
+          minimum: 12
+        exercise: neck-extension
         position: 4
-      - key: heavy-upper-mass-back-traps-neck-machine-neck-extension
+      - key: heavy-upper-mass-back-traps-neck-neck-flexion
         reps:
           maximum: 20
           minimum: 12
-        exercise: machine-neck-extension
+        exercise: neck-flexion
         position: 5
-      - key: heavy-upper-mass-back-traps-neck-machine-neck-flexion
-        reps:
-          maximum: 20
-          minimum: 12
-        exercise: machine-neck-flexion
-        position: 6
   - key: heavy-upper-mass-shoulders-chest-arms
     name: Shoulders, Chest & Arms
     banner: shoulders

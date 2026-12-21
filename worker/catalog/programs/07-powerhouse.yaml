@@ -94,11 +94,11 @@ workouts:
           minimum: 12
         exercise: dumbbell-wrist-curl
         position: 4
-      - key: powerhouse-day-2-thighs-posterior-chain-traps-machine-neck-extension
+      - key: powerhouse-day-2-thighs-posterior-chain-traps-neck-extension
         reps:
           maximum: 20
           minimum: 12
-        exercise: machine-neck-extension
+        exercise: neck-extension
         position: 5
       - key: powerhouse-day-2-thighs-posterior-chain-traps-cable-crunch
         reps:
@@ -162,11 +162,11 @@ workouts:
           minimum: 8
         exercise: hammer-curl
         position: 5
-      - key: powerhouse-day-3-upper-back-shoulder-girdle-traps-machine-neck-flexion
+      - key: powerhouse-day-3-upper-back-shoulder-girdle-traps-neck-flexion
         reps:
           maximum: 20
           minimum: 12
-        exercise: machine-neck-flexion
+        exercise: neck-flexion
         position: 6
       - key: powerhouse-day-3-upper-back-shoulder-girdle-traps-dumbbell-shrug
         reps:
