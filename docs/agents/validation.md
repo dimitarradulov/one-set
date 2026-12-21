@@ -27,7 +27,7 @@ All simulator scripts select an available compatible device by UUID, wait for bo
 
 When simulator access or a Swift macro plugin reports a host sandbox denial, retry the same validation with permitted host execution when available. Parsing, typechecking and generic builds do not replace the required build and test run. If host execution is unavailable, report the exact blocker and the recovery steps from that guide. Do not claim that visual or accessibility checks passed unless they actually ran.
 
-Derive application workflow acceptance checks from the approved [requirements](../requirements.md). Track unfinished verification and release decisions in GitHub Issues.
+Derive application workflow acceptance checks from the approved [requirements](../requirements.md).
 
 ## Final validation
 
@@ -35,7 +35,7 @@ Pull requests targeting `main` and pushes to `main` run SwiftLint, Worker, dashb
 
 After integration and review fixes, push the final revision. Wait for the **OneSet validation** check on the current PR head, and verify it passed before merging. Use the PR checks view or `gh pr checks <PR> --watch`. Confirm the PR head still matches the revision you validated before merging. If CI fails, inspect its logs and artifacts, verify the fix with the narrowest relevant check, then push and wait for the new revision's result.
 
-For delivery without a PR covered by this workflow, run `./scripts/validate.sh` locally when the change needs the full suite. For a multi-ticket spec, the coordinator owns final validation. Ticket implementers hand off passing checks for their affected behavior and identify integrated validation as pending.
+For delivery without a PR covered by this workflow, run `./scripts/validate.sh` locally when the change needs the full suite.
 
 ## UI test storage
 

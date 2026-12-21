@@ -29,7 +29,7 @@ A separate, laptop-first web dashboard hosted on Cloudflare for the founder's co
 
 Start with [requirements](docs/requirements.md) for the approved product scope. Use [domain language](GLOSSARY.md) when terms such as cycle, occurrence and session are unclear. The [program library](docs/HIT_Workout_Program_Library.md) describes the curated program catalog.
 
-For iOS code structure, follow [iOS architecture](docs/agents/architecture.md). For implementation, read [system design](docs/system-design.md), then the focused [database design](docs/database/README.md), [sync and recovery](docs/sync-and-recovery.md), and [API contracts](docs/api-contracts.md). Follow [validation guidance](docs/agents/validation.md) for checks; track unfinished work and release decisions in GitHub Issues.
+For iOS code structure, follow [iOS architecture](docs/agents/architecture.md). For implementation, read [system design](docs/system-design.md), then the focused [database design](docs/database/README.md), [sync and recovery](docs/sync-and-recovery.md), and [API contracts](docs/api-contracts.md). Follow [validation guidance](docs/agents/validation.md) for checks.
 
 The [DBML schema](docs/database/oneset.dbml) and [applied migration](docs/database/migrations/001_documented_schema.sql) are technical artifacts, not additional product specifications. Requirements govern product behavior; the technical documents describe proposed implementation where no code exists yet.
 

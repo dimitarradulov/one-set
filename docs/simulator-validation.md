@@ -46,8 +46,6 @@ A waiting command reports the UUID, holder PID, command, worktree, and elapsed w
 
 Locks live in `~/Library/Caches/OneSet/simulator-locks/`, independent of the checkout and artifact configuration. Kernel locks release when their owning file descriptors close, including after failure or interruption. A protected shell inherits the descriptor, so an abruptly killed supervisor cannot release a device still used by that shell. Lock files remain in place; their metadata can describe a previous run when unlocked. Do not delete lock files or use metadata to break an active lock. Manual simulator operations and tools outside these scripts do not participate in locking.
 
-For concurrent implementation, follow the [worktree guidance](agents/git-workflow.md#concurrent-implementation).
-
 ## First-time host setup
 
 1. Install full Xcode in `/Applications` and open it once.
