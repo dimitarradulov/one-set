@@ -64,7 +64,7 @@ struct DownloadedVideosModelTests {
     #expect(model.videoCountLabel == "4 videos")
   }
 
-  @Test func removeSingleItemAndRemoveAllUpdateState() async {
+  @Test func removeSingleItemAndRemoveAllUpdateState() async throws {
     let hashA = Self.hash("a")
     let hashB = Self.hash("b")
     let store = StubDownloadedVideosStore(
@@ -85,7 +85,7 @@ struct DownloadedVideosModelTests {
     )
 
     await model.load()
-    let first = try! #require(model.items.first)
+    let first = try #require(model.items.first)
     await model.remove(first)
 
     #expect(model.items.map(\.contentHash) == [hashB])

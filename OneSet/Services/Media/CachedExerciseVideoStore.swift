@@ -23,11 +23,11 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
   private let byteLimit: Int
   private let now: @Sendable () -> Date
   private let download: Download
-  private typealias InFlightDownload = (
-    id: UUID,
-    task: Task<ExerciseVideoAvailability, Never>,
-    priority: ExerciseVideoDownloadPriority
-  )
+  private struct InFlightDownload {
+    let id: UUID
+    let task: Task<ExerciseVideoAvailability, Never>
+    let priority: ExerciseVideoDownloadPriority
+  }
   private var downloads: [String: InFlightDownload] = [:]
 
   init(
@@ -72,7 +72,7 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
     let task = Task { [download] in
       await Self.fetch(request, priority: downloadPriority, hash: hash, into: destination, using: download)
     }
-    downloads[hash] = (downloadID, task, downloadPriority)
+    downloads[hash] = InFlightDownload(id: downloadID, task: task, priority: downloadPriority)
     let result = await task.value
     guard downloads[hash]?.id == downloadID else {
       return .unavailable
