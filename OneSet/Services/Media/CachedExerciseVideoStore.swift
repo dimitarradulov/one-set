@@ -23,7 +23,11 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
   private let byteLimit: Int
   private let now: @Sendable () -> Date
   private let download: Download
-  private typealias InFlightDownload = (task: Task<ExerciseVideoAvailability, Never>, priority: ExerciseVideoDownloadPriority)
+  private struct InFlightDownload {
+    let id: UUID
+    let task: Task<ExerciseVideoAvailability, Never>
+    let priority: ExerciseVideoDownloadPriority
+  }
   private var downloads: [String: InFlightDownload] = [:]
 
   init(
@@ -63,12 +67,16 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
 
     var request = URLRequest(url: baseURL.appending(path: key.path))
     request.cachePolicy = .reloadIgnoringLocalCacheData
+    let downloadID = UUID()
     let downloadPriority = ExerciseVideoDownloadPriority(priority)
     let task = Task { [download] in
       await Self.fetch(request, priority: downloadPriority, hash: hash, into: destination, using: download)
     }
-    downloads[hash] = (task, downloadPriority)
+    downloads[hash] = InFlightDownload(id: downloadID, task: task, priority: downloadPriority)
     let result = await task.value
+    guard downloads[hash]?.id == downloadID else {
+      return .unavailable
+    }
     downloads[hash] = nil
     if case .ready(let inserted) = result {
       markUsed(inserted)
@@ -141,6 +149,7 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
         logger.error("Exercise video \(hash, privacy: .public) failed its SHA-256 check")
         return .unavailable
       }
+      guard !Task.isCancelled else { return .unavailable }
       if !fileManager.fileExists(atPath: destination.path) {
         // Same-volume rename: the cached name only ever refers to a complete, verified file.
         try fileManager.moveItem(at: partial, to: destination)
@@ -163,6 +172,94 @@ actor CachedExerciseVideoStore: ExerciseVideoStore {
   }
 
   private static let logger = Logger(subsystem: "com.oneset.OneSet", category: "ExerciseVideos")
+}
+
+// MARK: - Storage inspection and removal
+
+extension CachedExerciseVideoStore {
+  func cachedVideos(pruningHashesNotIn keptHashes: Set<String>) async -> ExerciseVideoStorageSnapshot {
+    let keys: Set<URLResourceKey> = [.fileSizeKey, .contentModificationDateKey]
+    let contents: [URL]
+    do {
+      contents = try FileManager.default.contentsOfDirectory(
+        at: directory, includingPropertiesForKeys: Array(keys), options: .skipsHiddenFiles
+      )
+    } catch let error as CocoaError where error.code == .fileReadNoSuchFile {
+      return ExerciseVideoStorageSnapshot(byteLimit: byteLimit, videos: [])
+    } catch {
+      Self.logger.error("Could not list cached exercise videos: \(error.localizedDescription)")
+      return ExerciseVideoStorageSnapshot(byteLimit: byteLimit, videos: [])
+    }
+
+    var remaining: [CachedExerciseVideo] = []
+    for file in contents where file.pathExtension == "mp4" {
+      let hash = file.deletingPathExtension().lastPathComponent
+      if !keptHashes.contains(hash), downloads[hash] == nil {
+        do {
+          try FileManager.default.removeItem(at: file)
+        } catch {
+          Self.logger.error("Could not prune superseded exercise video \(hash, privacy: .public): \(error.localizedDescription)")
+          let values = try? file.resourceValues(forKeys: keys)
+          remaining.append(CachedExerciseVideo(
+            contentHash: hash,
+            byteCount: values?.fileSize ?? 0,
+            lastUsed: values?.contentModificationDate ?? .distantPast
+          ))
+        }
+        continue
+      }
+      let values = try? file.resourceValues(forKeys: keys)
+      remaining.append(CachedExerciseVideo(
+        contentHash: hash,
+        byteCount: values?.fileSize ?? 0,
+        lastUsed: values?.contentModificationDate ?? .distantPast
+      ))
+    }
+    return ExerciseVideoStorageSnapshot(byteLimit: byteLimit, videos: remaining)
+  }
+
+  func removeCachedVideo(contentHash: String) async throws {
+    downloads.removeValue(forKey: contentHash)?.task.cancel()
+    try Self.removeFileIfPresent(Self.cachedFile(hash: contentHash, in: directory))
+  }
+
+  func removeAllCachedVideos() async throws {
+    let inFlight = downloads.values.map(\.task)
+    downloads.removeAll()
+    for task in inFlight {
+      task.cancel()
+    }
+    try? FileManager.default.removeItem(at: Self.partialDirectory(in: directory))
+
+    let contents: [URL]
+    do {
+      contents = try FileManager.default.contentsOfDirectory(
+        at: directory, includingPropertiesForKeys: nil, options: .skipsHiddenFiles
+      )
+    } catch let error as CocoaError where error.code == .fileReadNoSuchFile {
+      return
+    }
+
+    var firstError: (any Error)?
+    for file in contents where file.pathExtension == "mp4" {
+      do {
+        try Self.removeFileIfPresent(file)
+      } catch {
+        if firstError == nil { firstError = error }
+      }
+    }
+    if let firstError {
+      throw firstError
+    }
+  }
+
+  private static func removeFileIfPresent(_ url: URL) throws {
+    do {
+      try FileManager.default.removeItem(at: url)
+    } catch let error as CocoaError where error.code == .fileNoSuchFile {
+      return
+    }
+  }
 }
 
 // MARK: - Prefetch

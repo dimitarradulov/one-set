@@ -312,6 +312,77 @@ struct CachedExerciseVideoStoreTests {
   @Test func appBundleConfiguresProductionMediaHost() {
     #expect(CachedExerciseVideoStore.mediaBaseURL()?.absoluteString == "https://media.oneset.dev")
   }
+
+  @Test func cachedVideosPrunesSupersededHashesAndReportsSizes() async {
+    let kept = TestVideo(index: 1, size: 128)
+    let superseded = TestVideo(index: 2, size: 64)
+    let store = makeStore(StubVideoNetwork(serving: [kept, superseded]))
+
+    _ = await store.localVideo(for: kept.key)
+    _ = await store.localVideo(for: superseded.key)
+    #expect(cachedFiles() == [kept.fileName, superseded.fileName])
+
+    let snapshot = await store.cachedVideos(pruningHashesNotIn: [kept.hash])
+
+    #expect(snapshot.byteLimit == CachedExerciseVideoStore.defaultByteLimit)
+    #expect(snapshot.videos.count == 1)
+    #expect(snapshot.videos.first?.contentHash == kept.hash)
+    #expect(snapshot.videos.first?.byteCount == 128)
+    #expect(cachedFiles() == [kept.fileName])
+  }
+
+  @Test func cachedVideosReturnsEmptyWhenDirectoryDoesNotExist() async {
+    let missingDir = directory.appending(path: "does-not-exist", directoryHint: .isDirectory)
+    let store = CachedExerciseVideoStore(baseURL: Self.baseURL, directory: missingDir, download: StubVideoNetwork(.offline).download)
+
+    let snapshot = await store.cachedVideos(pruningHashesNotIn: [])
+
+    #expect(snapshot.byteLimit == CachedExerciseVideoStore.defaultByteLimit)
+    #expect(snapshot.videos.isEmpty)
+  }
+
+  @Test func removeCachedVideoDeletesFileAndIsIdempotent() async throws {
+    let first = TestVideo(index: 1, size: 100)
+    let second = TestVideo(index: 2, size: 200)
+    let store = makeStore(StubVideoNetwork(serving: [first, second]))
+
+    _ = await store.localVideo(for: first.key)
+    _ = await store.localVideo(for: second.key)
+
+    try await store.removeCachedVideo(contentHash: first.hash)
+    #expect(cachedFiles() == [second.fileName])
+
+    // Removing again succeeds without throwing.
+    try await store.removeCachedVideo(contentHash: first.hash)
+    #expect(cachedFiles() == [second.fileName])
+  }
+
+  @Test func removeCachedVideoCancelsInFlightDownloadWithoutCachingIt() async throws {
+    let video = TestVideo(index: 1, size: 100)
+    let store = makeStore(StubVideoNetwork(serving: [video], delay: .milliseconds(150)))
+
+    let lookup = Task { await store.localVideo(for: video.key) }
+    try await Task.sleep(for: .milliseconds(30))
+    try await store.removeCachedVideo(contentHash: video.hash)
+
+    #expect(await lookup.value == .unavailable)
+    #expect(cachedFiles().isEmpty)
+  }
+
+  @Test func removeAllCachedVideosDeletesFilesAndCancelsInFlightDownloads() async throws {
+    let first = TestVideo(index: 1, size: 100)
+    let second = TestVideo(index: 2, size: 200)
+    let store = makeStore(StubVideoNetwork(serving: [first, second]))
+
+    _ = await store.localVideo(for: first.key)
+    _ = await store.localVideo(for: second.key)
+    #expect(cachedFiles().count == 2)
+
+    try await store.removeAllCachedVideos()
+
+    #expect(cachedFiles().isEmpty)
+    #expect(cachedByteCount() == 0)
+  }
 }
 
 /// A video with distinct bytes and its content-addressed key.
@@ -365,8 +436,8 @@ private final class StubVideoNetwork: Sendable {
     self.delay = delay
   }
 
-  convenience init(serving videos: [TestVideo]) {
-    self.init(.library(Dictionary(uniqueKeysWithValues: videos.map { ($0.fileName, $0.data) })))
+  convenience init(serving videos: [TestVideo], delay: Duration = .zero) {
+    self.init(.library(Dictionary(uniqueKeysWithValues: videos.map { ($0.fileName, $0.data) })), delay: delay)
   }
 
   var requests: [URLRequest] { state.withLock { $0.requests } }

@@ -40,6 +40,11 @@ struct AppLaunchConfiguration {
   /// Opens Settings > Rest alerts, optionally with a preset notification state.
   static let restAlertsRoutes: Set<String> = ["--ui-main-settings-rest-alerts", restAlertsTimeSensitiveOffRoute]
 
+  /// Opens Settings > Downloaded videos with seeded cached videos or an empty cache.
+  static let downloadedVideosRoutes: Set<String> = [
+    "--ui-main-settings-downloaded-videos", "--ui-main-settings-downloaded-videos-empty"
+  ]
+
   private static func paywallPreview(arguments: [String]) -> PaywallPreviewState? {
     let routes: [String: PaywallPreviewState] = [
       "--ui-paywall": .ready,
@@ -68,6 +73,7 @@ struct AppLaunchConfiguration {
       || arguments.contains("--ui-main-workout-gated")
       || arguments.contains("--ui-main-settings-units") || arguments.contains("--ui-main-exercise-detail")
       || arguments.containsAny(Self.restAlertsRoutes)
+      || arguments.containsAny(Self.downloadedVideosRoutes)
       || arguments.contains("--ui-setup-cycle-conflict")
       || arguments.contains("--ui-session-signout-confirmation")
       || arguments.contains("--ui-session-signout-error")
@@ -92,6 +98,8 @@ struct AppLaunchConfiguration {
       settingsPath = [.units]
     } else if arguments.containsAny(Self.restAlertsRoutes) {
       settingsPath = [.restAlerts]
+    } else if arguments.containsAny(Self.downloadedVideosRoutes) {
+      settingsPath = [.downloadedVideos]
     } else if arguments.containsAny(Self.accountDeletionRoutes) {
       settingsPath = [.accountDeletion]
     } else {
@@ -122,7 +130,9 @@ struct AppLaunchConfiguration {
       return .history
     }
     if hasSettingsRoute || arguments.containsAny(Self.accountDeletionRoutes)
-      || arguments.containsAny(Self.restAlertsRoutes) || arguments.containsAny(
+      || arguments.containsAny(Self.restAlertsRoutes)
+      || arguments.containsAny(Self.downloadedVideosRoutes)
+      || arguments.containsAny(
         "--ui-signout-confirmation", "--ui-main-settings", "--ui-main-settings-units",
         "--ui-session-signout-confirmation", "--ui-session-signout-error"
       ) {
