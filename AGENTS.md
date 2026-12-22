@@ -69,8 +69,8 @@ Use the Wrangler binary in `worker/` for Workers, CDN, and R2 object storage. Do
 
 ## Task completion and Git workflow
 
-- Always work on a new branch in a dedicated sibling Git worktree created from the intended base (usually `main`), so multiple features can be developed in parallel without stepping on each other (for example, `git worktree add -b <branch-name> ../one-set-<task-name> main`). Run all edits, builds, and validation from that worktree, leaving the primary checkout clean on `main`.
-- Always clean up the task worktree and local branch when done: once commits are preserved in the delivery target or remote branch, run `git worktree remove <path>`, `git branch -d <branch>` (or `-D` only after verifying squash/rebase delivery), and `git worktree prune` from the primary checkout, then verify with `git worktree list` that it is gone. If changes are still uncommitted or only local, keep the worktree and report what remains.
+- Always work on a new branch created from the intended base (usually `main`). Do not create a Git worktree unless the user explicitly asks for one.
+- When a task is done and its commits are preserved in the delivery target or remote branch, clean up the local branch (`git branch -d <branch>`, or `-D` only after verifying squash/rebase delivery). If a worktree was explicitly requested and used, remove it as well (`git worktree remove <path>` and `git worktree prune`) once no uncommitted or local-only changes remain.
 - Finish all requested edits and required validation before handing back an action request. Report the outcome, checks performed, and any remaining blocker.
 - Before committing, run `git diff --check`. Stage explicit paths or hunks so unrelated work stays separate.
 - Editing alone does not require committing, pushing, or merging. In PRs, summarize affected requirements/decisions, validation performed, screenshots for UI changes, and migration/data impact.
