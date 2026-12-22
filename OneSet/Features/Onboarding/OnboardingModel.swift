@@ -136,9 +136,9 @@ final class OnboardingModel {
   @ObservationIgnored var accountDeletion: AccountDeletionServices?
   @ObservationIgnored var exerciseVideos: (any ExerciseVideoStore)?
   @ObservationIgnored var exerciseThumbnails: (any ExerciseThumbnailStore)?
+  @ObservationIgnored var analytics: any AnalyticsService = NoOpAnalyticsService()
   /// Set when the account was just deleted so Welcome confirms it once. In memory only; never survives a relaunch.
   private(set) var accountDeletedNoticePending = false
-
   func noteAccountDeleted() { accountDeletedNoticePending = true }
   func dismissAccountDeletedNotice() { accountDeletedNoticePending = false }
 
@@ -276,12 +276,8 @@ extension OnboardingModel {
           weightUnit: .kilograms, trainingDays: 3, selectedProgramID: nil, nextStep: .preferences
         )
         try progressStore?.save(progress, accountID: user.id)
-        savedProgress = progress
-        weightUnit = .kilograms
-        trainingDays = 3
-        selectedProgramID = nil
-        restoredCycleID = nil
-        path = [.preferences]
+        savedProgress = progress; weightUnit = .kilograms; trainingDays = 3; selectedProgramID = nil; restoredCycleID = nil; path = [.preferences]
+        trackOnboardingStarted()
       }
       resolvedAccountID = user.id
       releaseReofferedCycleOperations()
@@ -826,6 +822,7 @@ extension OnboardingModel {
 
   func showPrograms() {
     guard saveProgress(nextStep: .programs, programID: selectedProgramID) else { return }
+    trackOnboardingStepCompleted(.preferences)
     path.append(.programs)
   }
 
@@ -833,6 +830,7 @@ extension OnboardingModel {
     guard catalog.offeredPrograms.contains(where: { $0.id == id }) else { return }
     guard path.last == .programDetail(id),
           saveProgress(nextStep: .trial, programID: id) else { return }
+    trackOnboardingStepCompleted(.programSelection)
     selectedProgramID = id
     programSelectionMessage = nil
     if path.last == .programDetail(id) {

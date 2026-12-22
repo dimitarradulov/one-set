@@ -175,9 +175,10 @@ extension OnboardingModel {
                            using authentication: AuthenticationModel? = nil) -> Bool {
     guard let session = activeWorkoutSession, let workoutRepository else { return false }
     do {
-      _ = try workoutRepository.finish(sessionID: session.id, accountID: session.accountID, note: note,
+      let finishedSession = try workoutRepository.finish(sessionID: session.id, accountID: session.accountID, note: note,
         rememberSubstitutions: rememberSubstitutions)
       activeWorkoutSession = nil
+      trackSessionCompleted(finishedSession)
       if path.last == .workoutRecording(session.id) { path.removeLast() }
       if programPath.last == .workoutRecording(session.id) { programPath.removeLast() }
       if let last = path.last, case .workoutPreview = last { path.removeLast() }

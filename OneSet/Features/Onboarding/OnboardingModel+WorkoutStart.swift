@@ -146,6 +146,7 @@ extension OnboardingModel {
         weightUnit: weightUnit, startedAt: startedAt)
       let startedSession = try workoutRepository.start(session, exerciseLibrary: catalog.exerciseLibrary)
       activeWorkoutSession = startedSession
+      trackSessionStarted(startedSession, programName: program.name)
       let route = OnboardingRoute.workoutRecording(startedSession.id)
       if hasCompletedSetup { programPath.append(route) } else { path.append(route) }
     } catch {

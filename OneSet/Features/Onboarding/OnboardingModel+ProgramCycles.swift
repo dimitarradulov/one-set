@@ -164,6 +164,7 @@ extension OnboardingModel {
           programID != state.selectedProgramID else { return }
     let existing = state.knownCycles.first(where: { $0.programID == programID })
     let setupCycleID = progress.completed?.setup.programID == programID ? progress.completed?.setup.cycleID : nil
+    let isNewEnrollment = (existing?.cycleID ?? setupCycleID) == nil
     let targetCycleID: UUID
     if let cycleID = existing?.cycleID ?? setupCycleID {
       let trusted = state.locallyKnownProgressCycleIDs?.contains(cycleID) == true
@@ -213,6 +214,7 @@ extension OnboardingModel {
       restoredCycleID = targetCycleID
       programPath = []
       cycleMessage = nil
+      trackProgramSwitchCycleStarted(programID: programID, isNewEnrollment: isNewEnrollment)
       Task { await uploadPendingCycles(using: authentication) }
     } catch {
       cycleMessage = "Your program couldn’t be saved on this device. Please try again."

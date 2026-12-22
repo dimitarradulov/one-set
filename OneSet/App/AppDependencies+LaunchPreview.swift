@@ -140,7 +140,8 @@ extension AppDependencies {
           fileURL: storage.directory.appending(path: "Preview/pending-operations.json"))
       ),
       exerciseVideos: videos.store,
-      exerciseThumbnails: PreviewExerciseThumbnailStore()
+      exerciseThumbnails: PreviewExerciseThumbnailStore(),
+      analytics: NoOpAnalyticsService()
     )
   }
 
