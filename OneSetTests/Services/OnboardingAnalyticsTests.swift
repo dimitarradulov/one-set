@@ -7,17 +7,21 @@ final class RecordingAnalyticsService: AnalyticsService {
   private(set) var identifiedAccountIDs: [String] = []
   private(set) var resetCount = 0
   private(set) var events: [AnalyticsEvent] = []
+  private(set) var timeline: [String] = []
 
   func identify(accountID: String) {
     identifiedAccountIDs.append(accountID)
+    timeline.append("identify:\(accountID)")
   }
 
   func reset() {
     resetCount += 1
+    timeline.append("reset")
   }
 
   func track(_ event: AnalyticsEvent) {
     events.append(event)
+    timeline.append("event:\(event.name)")
   }
 }
 
@@ -50,8 +54,10 @@ struct OnboardingAnalyticsTests {
       workoutRepository: repository
     )
     model.analytics = analytics
+    model.onResolvedAccountChange = { if let id = $0 { analytics.identify(accountID: id) } }
 
     await model.resolveAccountSetup(using: authentication)
+    #expect(analytics.timeline.prefix(2) == ["identify:preview-user", "event:onboarding_started"])
     #expect(analytics.events == [.onboardingStarted])
 
     model.showPrograms()

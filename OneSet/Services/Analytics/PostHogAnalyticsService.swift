@@ -15,6 +15,9 @@ final class PostHogAnalyticsService: AnalyticsService {
     config.captureApplicationLifecycleEvents = false
     config.captureScreenViews = false
     config.sessionReplay = false
+    #if DEBUG
+    config.flushAt = 1
+    #endif
     PostHogSDK.shared.setup(config)
     isConfigured = true
   }
@@ -38,6 +41,12 @@ final class PostHogAnalyticsService: AnalyticsService {
       PostHogSDK.shared.capture(event.name)
     } else {
       PostHogSDK.shared.capture(event.name, properties: properties)
+    }
+    switch event {
+    case .onboardingCompleted, .cycleStarted, .sessionCompleted:
+      PostHogSDK.shared.flush()
+    case .onboardingStarted, .onboardingStepCompleted, .sessionStarted:
+      break
     }
   }
 }

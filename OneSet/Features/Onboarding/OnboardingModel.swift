@@ -262,6 +262,7 @@ extension OnboardingModel {
       let setup = try await setupService.lookup(for: user)
       guard !Task.isCancelled, generation == lookupGeneration,
             authentication.signedInUser?.id == user.id else { return }
+      var startedNewOnboarding = false
       if let setup {
         guard try await applyRestoredSetup(setup, user: user, generation: generation,
           authentication: authentication, discoveryStorageFailure: &discoveryStorageFailure) else { return }
@@ -277,9 +278,10 @@ extension OnboardingModel {
         )
         try progressStore?.save(progress, accountID: user.id)
         savedProgress = progress; weightUnit = .kilograms; trainingDays = 3; selectedProgramID = nil; restoredCycleID = nil; path = [.preferences]
-        trackOnboardingStarted()
+        startedNewOnboarding = true
       }
       resolvedAccountID = user.id
+      if startedNewOnboarding { trackOnboardingStarted() }
       releaseReofferedCycleOperations()
       activeWorkoutSession = try workoutRepository?.activeSession(accountID: user.id)
       if let activeWorkoutSession {
