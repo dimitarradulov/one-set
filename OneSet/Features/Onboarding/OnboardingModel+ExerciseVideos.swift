@@ -8,6 +8,25 @@ extension OnboardingModel {
     ExerciseVideoModel(videoKey: videoKey, store: exerciseVideos)
   }
 
+  /// Exercises whose videos may be kept in the device cache: the current catalog library plus
+  /// the active workout session (so a mid-session superseded video is preserved and named).
+  func cachedVideoReferences() -> [DownloadedVideoReference] {
+    let library = catalog.exerciseLibrary
+    var references = library.values.map {
+      DownloadedVideoReference(name: $0.name, thumbnailKey: $0.thumbnailKey, videoKey: $0.videoKey)
+    }
+    if let activeWorkoutSession {
+      references.append(contentsOf: activeWorkoutSession.exercises.map {
+        DownloadedVideoReference(
+          name: $0.name,
+          thumbnailKey: library[$0.exerciseKey]?.thumbnailKey,
+          videoKey: $0.videoKey
+        )
+      })
+    }
+    return references
+  }
+
   // MARK: Prefetch
 
   /// Prefetches the exercise videos of each workout preview or recording screen that `path` opens.

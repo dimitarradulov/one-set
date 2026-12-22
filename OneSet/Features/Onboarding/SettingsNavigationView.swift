@@ -76,6 +76,8 @@ struct SettingsNavigationView: View {
           TrainingFrequencySettingsScreen(model: model)
         } else if destination == .restAlerts, let restAlerts = model.restAlerts {
           RestAlertsScreen(model: restAlerts)
+        } else if destination == .downloadedVideos {
+          DownloadedVideosRoute(onboarding: model)
         } else {
           SettingsDestinationScreen(destination: destination)
         }
@@ -88,6 +90,23 @@ struct SettingsNavigationView: View {
       Label(destination.title, systemImage: destination.symbol)
     }
     .accessibilityIdentifier(destination.accessibilityIdentifier)
+  }
+}
+
+private struct DownloadedVideosRoute: View {
+  let onboarding: OnboardingModel
+  @State private var model: DownloadedVideosModel
+
+  init(onboarding: OnboardingModel) {
+    self.onboarding = onboarding
+    _model = State(initialValue: DownloadedVideosModel(
+      store: onboarding.exerciseVideos,
+      referencesProvider: { onboarding.cachedVideoReferences() }
+    ))
+  }
+
+  var body: some View {
+    DownloadedVideosScreen(model: model, thumbnailStore: onboarding.exerciseThumbnails)
   }
 }
 
