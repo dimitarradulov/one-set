@@ -14,9 +14,6 @@ struct DownloadedVideosScreen: View {
     Form {
       storageHeroSection
       videosSection
-      if !model.items.isEmpty {
-        removeAllSection
-      }
     }
     .scrollContentBackground(.hidden)
     .background(OneSetColors.background)
@@ -78,6 +75,9 @@ struct DownloadedVideosScreen: View {
         "\(model.formattedTotalSpace) of \(model.formattedByteLimit) used, \(model.videoCountLabel)"
       )
       .accessibilityIdentifier("downloadedVideos.summary")
+      if !model.items.isEmpty {
+        removeAllButton
+      }
     } footer: {
       Text(
         "Exercise videos download automatically when you open a workout. "
@@ -157,22 +157,19 @@ struct DownloadedVideosScreen: View {
     .accessibilityIdentifier("downloadedVideos.row.\(item.id)")
   }
 
-  private var removeAllSection: some View {
-    Section {
-      Button(role: .destructive) {
-        confirmingRemoveAll = true
-      } label: {
-        HStack {
-          Text("Remove all downloaded videos")
-          if model.isRemovingAll {
-            Spacer()
-            ProgressView()
-          }
+  private var removeAllButton: some View {
+    Button(role: .destructive) {
+      confirmingRemoveAll = true
+    } label: {
+      HStack {
+        Text("Remove all downloaded videos")
+        if model.isRemovingAll {
+          Spacer()
+          ProgressView()
         }
       }
-      .disabled(model.isRemovingAll)
-      .accessibilityIdentifier("downloadedVideos.removeAll")
     }
-    .listRowBackground(OneSetColors.surface)
+    .disabled(model.isRemovingAll)
+    .accessibilityIdentifier("downloadedVideos.removeAll")
   }
 }
