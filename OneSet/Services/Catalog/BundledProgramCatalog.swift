@@ -20,7 +20,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4", thumbnailKey: "exercise-thumbnails/weighted-chin-up/a3fee00acb9261c466ecf3445beb79cd40d72b85911fbfd390f84bd1e749be82.jpg"
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-a-vertical-pull-upper-chest-incline-smith-machine-press", exerciseKey: "incline-smith-machine-press",
@@ -29,7 +29,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4", thumbnailKey: "exercise-thumbnails/incline-smith-machine-press/1d8d10ebdca82fa9b23bfb9d5c053d37cad942233f7697d2775c47c763f76b0f.jpg"
+                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-a-vertical-pull-upper-chest-leg-press", exerciseKey: "leg-press",
@@ -38,7 +38,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4", thumbnailKey: "exercise-thumbnails/leg-press/0ba95cd7c45717c24a69a56894e1abcdbb644103f4df22158592b5778262ad19.jpg"
+                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-a-vertical-pull-upper-chest-seated-leg-curl", exerciseKey: "seated-leg-curl",
@@ -47,7 +47,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4", thumbnailKey: "exercise-thumbnails/seated-leg-curl/ebbe97e766398f08683f8d01a09388374a564c773e6a5f7822fab47da3231971.jpg"
+                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-a-vertical-pull-upper-chest-machine-lateral-raise", exerciseKey: "machine-lateral-raise",
@@ -56,7 +56,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4", thumbnailKey: "exercise-thumbnails/machine-lateral-raise/2dd7ccf7b907d0cfc90b586aadf5fb8667f6c7a1afe52d21323b87df871a881c.jpg"
+                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-a-vertical-pull-upper-chest-barbell-curl", exerciseKey: "barbell-curl",
@@ -65,7 +65,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4", thumbnailKey: "exercise-thumbnails/barbell-curl/cec229e2e8b3a786952aa493dae8c48e67ec77ee8df8c4c8e9f77d5f44b29aa0.jpg"
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-a-vertical-pull-upper-chest-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -74,7 +74,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4", thumbnailKey: "exercise-thumbnails/cable-triceps-pressdown/0650feb680a5eafb976d388baf011a59569f0f3c166242e78a1bbda4d196822c.jpg"
+                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4"
                   )
               ]
             ),
@@ -89,7 +89,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4", thumbnailKey: "exercise-thumbnails/smith-machine-barbell-row/deffe47de308717ebddc2efc9bc9e4eb15003e4873f4733f4f5bff46e85d989c.jpg"
+                    videoKey: "exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-b-horizontal-pull-chest-weighted-dip", exerciseKey: "weighted-dip",
@@ -98,7 +98,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4", thumbnailKey: "exercise-thumbnails/weighted-dip/9b4d90a765d1aaf6d22516366826804cc6210d70d7e4f1da318073c9a0640609.jpg"
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-b-horizontal-pull-chest-hack-squat-machine", exerciseKey: "hack-squat-machine",
@@ -107,7 +107,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4", thumbnailKey: "exercise-thumbnails/hack-squat-machine/c36bcc5e0c00bb48f26a7b8b428fb80a90eb676e91044933f72d496640c1f0a4.jpg"
+                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-b-horizontal-pull-chest-romanian-deadlift", exerciseKey: "romanian-deadlift",
@@ -116,7 +116,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4", thumbnailKey: "exercise-thumbnails/romanian-deadlift/30c0cafe234d61da64649fc3ba4236a38a567ff0ea92eb24296c99ef6797c483.jpg"
+                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-b-horizontal-pull-chest-reverse-pec-deck", exerciseKey: "reverse-pec-deck",
@@ -125,7 +125,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4", thumbnailKey: "exercise-thumbnails/reverse-pec-deck/71b5c00a95bbbc40ddac3bef8104504aa6b5a212641f486dfe53a3ab57cb35fb.jpg"
+                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-b-horizontal-pull-chest-incline-dumbbell-curl", exerciseKey: "incline-dumbbell-curl",
@@ -134,7 +134,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/incline-dumbbell-curl/e8004432722a05f64f6c6f2ba9e5dcceb0ee98a8a94e385612ecd613310fe8ab.mp4", thumbnailKey: "exercise-thumbnails/incline-dumbbell-curl/32b17dfd99dbce08e7538d442e867477ca4f9d443cdd449d59e4e96ba76537fd.jpg"
+                    videoKey: "exercise-videos/incline-dumbbell-curl/e8004432722a05f64f6c6f2ba9e5dcceb0ee98a8a94e385612ecd613310fe8ab.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-b-horizontal-pull-chest-overhead-cable-triceps-extension", exerciseKey: "overhead-cable-triceps-extension",
@@ -143,7 +143,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4", thumbnailKey: "exercise-thumbnails/overhead-cable-triceps-extension/ae19859e6229038ac1fcef233a0b482610c19df9f91a328c8e02fbcd89f0709f.jpg"
+                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4"
                   )
               ]
             ),
@@ -158,7 +158,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4", thumbnailKey: "exercise-thumbnails/machine-shoulder-press/15e3b3366ab6df016afbf01b242f6706ee129d7a2989acfd6fcd1a025fde98a7.jpg"
+                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-c-shoulder-girdle-balanced-lower-body-neutral-grip-lat-pulldown", exerciseKey: "neutral-grip-lat-pulldown",
@@ -167,7 +167,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4", thumbnailKey: "exercise-thumbnails/neutral-grip-lat-pulldown/381bddab00b50af9a96f48f5684fdb73f650129bfe30a8a9a10ca660cdce5d2b.jpg"
+                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-c-shoulder-girdle-balanced-lower-body-leg-extension", exerciseKey: "leg-extension",
@@ -176,7 +176,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4", thumbnailKey: "exercise-thumbnails/leg-extension/42c8c289b46712c672c3756db0253bf8dcc0866be7ab6c0aef299c66c5f15c0d.jpg"
+                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-c-shoulder-girdle-balanced-lower-body-lying-leg-curl", exerciseKey: "lying-leg-curl",
@@ -185,7 +185,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/lying-leg-curl/882bf2a4f7921f8ad9455971103e022a35c8c0fafc7446890c1feb87d7e7c108.mp4", thumbnailKey: "exercise-thumbnails/lying-leg-curl/b353d13f8123569d45c574dabbdbc5e79485e8e128c3ea1353a2391397fa9917.jpg"
+                    videoKey: "exercise-videos/lying-leg-curl/882bf2a4f7921f8ad9455971103e022a35c8c0fafc7446890c1feb87d7e7c108.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-c-shoulder-girdle-balanced-lower-body-machine-chest-press", exerciseKey: "machine-chest-press",
@@ -194,7 +194,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/machine-chest-press/aee540f3d4efca14dc8cd1ae13b5f4979ba6e7613c23482b9b9454b7ff1b7c84.mp4", thumbnailKey: "exercise-thumbnails/machine-chest-press/e1a0b176a896811e34b9dce66fdb68ad5fcef11b2e6091db96303da1f9717c7b.jpg"
+                    videoKey: "exercise-videos/machine-chest-press/aee540f3d4efca14dc8cd1ae13b5f4979ba6e7613c23482b9b9454b7ff1b7c84.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-c-shoulder-girdle-balanced-lower-body-dumbbell-shrug", exerciseKey: "dumbbell-shrug",
@@ -203,7 +203,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-shrug/0d6d0c4c077491fdf3c4db8ed83fa5fa1a5648d038ef56e60b8a206458fd510d.jpg"
+                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4"
                   ),
                   WorkoutExercise(
                     id: "full-body-workout-c-shoulder-girdle-balanced-lower-body-cable-crunch", exerciseKey: "cable-crunch",
@@ -212,7 +212,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/cable-crunch/ebe46d3e824215413368cf4640de4a30097f045e9514c13e2c8d1b6f7c89486c.mp4", thumbnailKey: "exercise-thumbnails/cable-crunch/64dd6ad1aa45011a2174b009e6009160dc61bd9e09ee3561ed04332bec751769.jpg"
+                    videoKey: "exercise-videos/cable-crunch/ebe46d3e824215413368cf4640de4a30097f045e9514c13e2c8d1b6f7c89486c.mp4"
                   )
               ]
             )
@@ -234,7 +234,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4", thumbnailKey: "exercise-thumbnails/weighted-chin-up/a3fee00acb9261c466ecf3445beb79cd40d72b85911fbfd390f84bd1e749be82.jpg"
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-a-incline-smith-machine-press", exerciseKey: "incline-smith-machine-press",
@@ -243,7 +243,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4", thumbnailKey: "exercise-thumbnails/incline-smith-machine-press/1d8d10ebdca82fa9b23bfb9d5c053d37cad942233f7697d2775c47c763f76b0f.jpg"
+                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-a-chest-supported-machine-row", exerciseKey: "chest-supported-machine-row",
@@ -252,7 +252,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4", thumbnailKey: "exercise-thumbnails/chest-supported-machine-row/9809800d862e52788784518c642733fa3b9af77d7536a24f0af064ba1d80cd12.jpg"
+                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-a-machine-lateral-raise", exerciseKey: "machine-lateral-raise",
@@ -261,7 +261,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4", thumbnailKey: "exercise-thumbnails/machine-lateral-raise/2dd7ccf7b907d0cfc90b586aadf5fb8667f6c7a1afe52d21323b87df871a881c.jpg"
+                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-a-barbell-curl", exerciseKey: "barbell-curl",
@@ -270,7 +270,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4", thumbnailKey: "exercise-thumbnails/barbell-curl/cec229e2e8b3a786952aa493dae8c48e67ec77ee8df8c4c8e9f77d5f44b29aa0.jpg"
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-a-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -279,7 +279,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4", thumbnailKey: "exercise-thumbnails/cable-triceps-pressdown/0650feb680a5eafb976d388baf011a59569f0f3c166242e78a1bbda4d196822c.jpg"
+                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4"
                   )
               ]
             ),
@@ -294,7 +294,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4", thumbnailKey: "exercise-thumbnails/hack-squat-machine/c36bcc5e0c00bb48f26a7b8b428fb80a90eb676e91044933f72d496640c1f0a4.jpg"
+                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-lower-a-romanian-deadlift", exerciseKey: "romanian-deadlift",
@@ -303,7 +303,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4", thumbnailKey: "exercise-thumbnails/romanian-deadlift/30c0cafe234d61da64649fc3ba4236a38a567ff0ea92eb24296c99ef6797c483.jpg"
+                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-lower-a-leg-extension", exerciseKey: "leg-extension",
@@ -312,7 +312,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4", thumbnailKey: "exercise-thumbnails/leg-extension/42c8c289b46712c672c3756db0253bf8dcc0866be7ab6c0aef299c66c5f15c0d.jpg"
+                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-lower-a-seated-leg-curl", exerciseKey: "seated-leg-curl",
@@ -321,7 +321,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4", thumbnailKey: "exercise-thumbnails/seated-leg-curl/ebbe97e766398f08683f8d01a09388374a564c773e6a5f7822fab47da3231971.jpg"
+                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-lower-a-cable-crunch", exerciseKey: "cable-crunch",
@@ -330,7 +330,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/cable-crunch/ebe46d3e824215413368cf4640de4a30097f045e9514c13e2c8d1b6f7c89486c.mp4", thumbnailKey: "exercise-thumbnails/cable-crunch/64dd6ad1aa45011a2174b009e6009160dc61bd9e09ee3561ed04332bec751769.jpg"
+                    videoKey: "exercise-videos/cable-crunch/ebe46d3e824215413368cf4640de4a30097f045e9514c13e2c8d1b6f7c89486c.mp4"
                   )
               ]
             ),
@@ -345,7 +345,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4", thumbnailKey: "exercise-thumbnails/weighted-dip/9b4d90a765d1aaf6d22516366826804cc6210d70d7e4f1da318073c9a0640609.jpg"
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-b-smith-machine-barbell-row", exerciseKey: "smith-machine-barbell-row",
@@ -354,7 +354,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4", thumbnailKey: "exercise-thumbnails/smith-machine-barbell-row/deffe47de308717ebddc2efc9bc9e4eb15003e4873f4733f4f5bff46e85d989c.jpg"
+                    videoKey: "exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-b-machine-shoulder-press", exerciseKey: "machine-shoulder-press",
@@ -363,7 +363,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4", thumbnailKey: "exercise-thumbnails/machine-shoulder-press/15e3b3366ab6df016afbf01b242f6706ee129d7a2989acfd6fcd1a025fde98a7.jpg"
+                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-b-neutral-grip-lat-pulldown", exerciseKey: "neutral-grip-lat-pulldown",
@@ -372,7 +372,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4", thumbnailKey: "exercise-thumbnails/neutral-grip-lat-pulldown/381bddab00b50af9a96f48f5684fdb73f650129bfe30a8a9a10ca660cdce5d2b.jpg"
+                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-b-incline-dumbbell-curl", exerciseKey: "incline-dumbbell-curl",
@@ -381,7 +381,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/incline-dumbbell-curl/e8004432722a05f64f6c6f2ba9e5dcceb0ee98a8a94e385612ecd613310fe8ab.mp4", thumbnailKey: "exercise-thumbnails/incline-dumbbell-curl/32b17dfd99dbce08e7538d442e867477ca4f9d443cdd449d59e4e96ba76537fd.jpg"
+                    videoKey: "exercise-videos/incline-dumbbell-curl/e8004432722a05f64f6c6f2ba9e5dcceb0ee98a8a94e385612ecd613310fe8ab.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-upper-b-overhead-cable-triceps-extension", exerciseKey: "overhead-cable-triceps-extension",
@@ -390,7 +390,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4", thumbnailKey: "exercise-thumbnails/overhead-cable-triceps-extension/ae19859e6229038ac1fcef233a0b482610c19df9f91a328c8e02fbcd89f0709f.jpg"
+                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4"
                   )
               ]
             ),
@@ -405,7 +405,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4", thumbnailKey: "exercise-thumbnails/leg-press/0ba95cd7c45717c24a69a56894e1abcdbb644103f4df22158592b5778262ad19.jpg"
+                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-lower-b-45-degree-back-extension", exerciseKey: "45-degree-back-extension",
@@ -414,7 +414,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/45-degree-back-extension/fc2fc1425039bfcd19019a1013efb37a83b4340b55117d8d0979ce6b1560aa6d.mp4", thumbnailKey: "exercise-thumbnails/45-degree-back-extension/ebea26463805fb4429da10e8bfc270996822ecb1a34cc7f6654b1292f7317e13.jpg"
+                    videoKey: "exercise-videos/45-degree-back-extension/fc2fc1425039bfcd19019a1013efb37a83b4340b55117d8d0979ce6b1560aa6d.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-lower-b-bulgarian-split-squat", exerciseKey: "bulgarian-split-squat",
@@ -423,7 +423,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/bulgarian-split-squat/36aecb21f2d64f6a13e56d8826f0d7228377467943b81bfb19b05971029b40df.mp4", thumbnailKey: "exercise-thumbnails/bulgarian-split-squat/0472028fed892316d74348fc31df3334a4f40532e0d9b20b800d3fbe70d20ea8.jpg"
+                    videoKey: "exercise-videos/bulgarian-split-squat/36aecb21f2d64f6a13e56d8826f0d7228377467943b81bfb19b05971029b40df.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-lower-b-lying-leg-curl", exerciseKey: "lying-leg-curl",
@@ -432,7 +432,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/lying-leg-curl/882bf2a4f7921f8ad9455971103e022a35c8c0fafc7446890c1feb87d7e7c108.mp4", thumbnailKey: "exercise-thumbnails/lying-leg-curl/b353d13f8123569d45c574dabbdbc5e79485e8e128c3ea1353a2391397fa9917.jpg"
+                    videoKey: "exercise-videos/lying-leg-curl/882bf2a4f7921f8ad9455971103e022a35c8c0fafc7446890c1feb87d7e7c108.mp4"
                   ),
                   WorkoutExercise(
                     id: "upper-lower-lower-b-hanging-knee-raise", exerciseKey: "hanging-knee-raise",
@@ -441,7 +441,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/hanging-knee-raise/c2324a35942040eef1853c093ce0bc243806aad723dcbbc09807b212566e8ad9.mp4", thumbnailKey: "exercise-thumbnails/hanging-knee-raise/7fc08a1b00df13ddb67e524bbb4a74bd847fc2ffea2984bbcc9ef523db0b79c4.jpg"
+                    videoKey: "exercise-videos/hanging-knee-raise/c2324a35942040eef1853c093ce0bc243806aad723dcbbc09807b212566e8ad9.mp4"
                   )
               ]
             )
@@ -463,7 +463,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4", thumbnailKey: "exercise-thumbnails/incline-smith-machine-press/1d8d10ebdca82fa9b23bfb9d5c053d37cad942233f7697d2775c47c763f76b0f.jpg"
+                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-push-weighted-dip", exerciseKey: "weighted-dip",
@@ -472,7 +472,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4", thumbnailKey: "exercise-thumbnails/weighted-dip/9b4d90a765d1aaf6d22516366826804cc6210d70d7e4f1da318073c9a0640609.jpg"
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-push-machine-shoulder-press", exerciseKey: "machine-shoulder-press",
@@ -481,7 +481,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4", thumbnailKey: "exercise-thumbnails/machine-shoulder-press/15e3b3366ab6df016afbf01b242f6706ee129d7a2989acfd6fcd1a025fde98a7.jpg"
+                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-push-machine-lateral-raise", exerciseKey: "machine-lateral-raise",
@@ -490,7 +490,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4", thumbnailKey: "exercise-thumbnails/machine-lateral-raise/2dd7ccf7b907d0cfc90b586aadf5fb8667f6c7a1afe52d21323b87df871a881c.jpg"
+                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-push-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -499,7 +499,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4", thumbnailKey: "exercise-thumbnails/cable-triceps-pressdown/0650feb680a5eafb976d388baf011a59569f0f3c166242e78a1bbda4d196822c.jpg"
+                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-push-overhead-cable-triceps-extension", exerciseKey: "overhead-cable-triceps-extension",
@@ -508,7 +508,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4", thumbnailKey: "exercise-thumbnails/overhead-cable-triceps-extension/ae19859e6229038ac1fcef233a0b482610c19df9f91a328c8e02fbcd89f0709f.jpg"
+                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4"
                   )
               ]
             ),
@@ -523,7 +523,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4", thumbnailKey: "exercise-thumbnails/weighted-chin-up/a3fee00acb9261c466ecf3445beb79cd40d72b85911fbfd390f84bd1e749be82.jpg"
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-pull-smith-machine-barbell-row", exerciseKey: "smith-machine-barbell-row",
@@ -532,7 +532,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4", thumbnailKey: "exercise-thumbnails/smith-machine-barbell-row/deffe47de308717ebddc2efc9bc9e4eb15003e4873f4733f4f5bff46e85d989c.jpg"
+                    videoKey: "exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-pull-neutral-grip-lat-pulldown", exerciseKey: "neutral-grip-lat-pulldown",
@@ -541,7 +541,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4", thumbnailKey: "exercise-thumbnails/neutral-grip-lat-pulldown/381bddab00b50af9a96f48f5684fdb73f650129bfe30a8a9a10ca660cdce5d2b.jpg"
+                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-pull-reverse-pec-deck", exerciseKey: "reverse-pec-deck",
@@ -550,7 +550,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4", thumbnailKey: "exercise-thumbnails/reverse-pec-deck/71b5c00a95bbbc40ddac3bef8104504aa6b5a212641f486dfe53a3ab57cb35fb.jpg"
+                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-pull-dumbbell-shrug", exerciseKey: "dumbbell-shrug",
@@ -559,7 +559,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-shrug/0d6d0c4c077491fdf3c4db8ed83fa5fa1a5648d038ef56e60b8a206458fd510d.jpg"
+                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-pull-barbell-curl", exerciseKey: "barbell-curl",
@@ -568,7 +568,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4", thumbnailKey: "exercise-thumbnails/barbell-curl/cec229e2e8b3a786952aa493dae8c48e67ec77ee8df8c4c8e9f77d5f44b29aa0.jpg"
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-pull-hammer-curl", exerciseKey: "hammer-curl",
@@ -577,7 +577,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/hammer-curl/25bbab701291e066a0f1cd5191316e88d35c57e08a2e13b256b9272457aec36a.mp4", thumbnailKey: "exercise-thumbnails/hammer-curl/0f4e4b9598fc93d002f5006a36a28ec597bac9822f941d33c1001f5cae58a5c1.jpg"
+                    videoKey: "exercise-videos/hammer-curl/25bbab701291e066a0f1cd5191316e88d35c57e08a2e13b256b9272457aec36a.mp4"
                   )
               ]
             ),
@@ -592,7 +592,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4", thumbnailKey: "exercise-thumbnails/hack-squat-machine/c36bcc5e0c00bb48f26a7b8b428fb80a90eb676e91044933f72d496640c1f0a4.jpg"
+                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-legs-romanian-deadlift", exerciseKey: "romanian-deadlift",
@@ -601,7 +601,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4", thumbnailKey: "exercise-thumbnails/romanian-deadlift/30c0cafe234d61da64649fc3ba4236a38a567ff0ea92eb24296c99ef6797c483.jpg"
+                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-legs-leg-press", exerciseKey: "leg-press",
@@ -610,7 +610,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4", thumbnailKey: "exercise-thumbnails/leg-press/0ba95cd7c45717c24a69a56894e1abcdbb644103f4df22158592b5778262ad19.jpg"
+                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-legs-seated-leg-curl", exerciseKey: "seated-leg-curl",
@@ -619,7 +619,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4", thumbnailKey: "exercise-thumbnails/seated-leg-curl/ebbe97e766398f08683f8d01a09388374a564c773e6a5f7822fab47da3231971.jpg"
+                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-legs-leg-extension", exerciseKey: "leg-extension",
@@ -628,7 +628,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4", thumbnailKey: "exercise-thumbnails/leg-extension/42c8c289b46712c672c3756db0253bf8dcc0866be7ab6c0aef299c66c5f15c0d.jpg"
+                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4"
                   ),
                   WorkoutExercise(
                     id: "push-pull-legs-legs-cable-crunch", exerciseKey: "cable-crunch",
@@ -637,7 +637,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/cable-crunch/ebe46d3e824215413368cf4640de4a30097f045e9514c13e2c8d1b6f7c89486c.mp4", thumbnailKey: "exercise-thumbnails/cable-crunch/64dd6ad1aa45011a2174b009e6009160dc61bd9e09ee3561ed04332bec751769.jpg"
+                    videoKey: "exercise-videos/cable-crunch/ebe46d3e824215413368cf4640de4a30097f045e9514c13e2c8d1b6f7c89486c.mp4"
                   )
               ]
             )
@@ -659,7 +659,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4", thumbnailKey: "exercise-thumbnails/incline-smith-machine-press/1d8d10ebdca82fa9b23bfb9d5c053d37cad942233f7697d2775c47c763f76b0f.jpg"
+                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-1-chest-weighted-dip", exerciseKey: "weighted-dip",
@@ -668,7 +668,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4", thumbnailKey: "exercise-thumbnails/weighted-dip/9b4d90a765d1aaf6d22516366826804cc6210d70d7e4f1da318073c9a0640609.jpg"
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-1-chest-machine-chest-press", exerciseKey: "machine-chest-press",
@@ -677,7 +677,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/machine-chest-press/aee540f3d4efca14dc8cd1ae13b5f4979ba6e7613c23482b9b9454b7ff1b7c84.mp4", thumbnailKey: "exercise-thumbnails/machine-chest-press/e1a0b176a896811e34b9dce66fdb68ad5fcef11b2e6091db96303da1f9717c7b.jpg"
+                    videoKey: "exercise-videos/machine-chest-press/aee540f3d4efca14dc8cd1ae13b5f4979ba6e7613c23482b9b9454b7ff1b7c84.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-1-chest-pec-deck", exerciseKey: "pec-deck",
@@ -686,7 +686,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/pec-deck/2fb287e9c6469f05550060d3d4206569149ed66a7da935192a373ce188335632.mp4", thumbnailKey: "exercise-thumbnails/pec-deck/01b75d97954128c84e6b1a42d30bccad07964f60fb4d85b04e5e608746504e10.jpg"
+                    videoKey: "exercise-videos/pec-deck/2fb287e9c6469f05550060d3d4206569149ed66a7da935192a373ce188335632.mp4"
                   )
               ]
             ),
@@ -701,7 +701,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4", thumbnailKey: "exercise-thumbnails/weighted-chin-up/a3fee00acb9261c466ecf3445beb79cd40d72b85911fbfd390f84bd1e749be82.jpg"
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-2-back-smith-machine-barbell-row", exerciseKey: "smith-machine-barbell-row",
@@ -710,7 +710,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4", thumbnailKey: "exercise-thumbnails/smith-machine-barbell-row/deffe47de308717ebddc2efc9bc9e4eb15003e4873f4733f4f5bff46e85d989c.jpg"
+                    videoKey: "exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-2-back-chest-supported-machine-row", exerciseKey: "chest-supported-machine-row",
@@ -719,7 +719,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4", thumbnailKey: "exercise-thumbnails/chest-supported-machine-row/9809800d862e52788784518c642733fa3b9af77d7536a24f0af064ba1d80cd12.jpg"
+                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-2-back-neutral-grip-lat-pulldown", exerciseKey: "neutral-grip-lat-pulldown",
@@ -728,7 +728,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4", thumbnailKey: "exercise-thumbnails/neutral-grip-lat-pulldown/381bddab00b50af9a96f48f5684fdb73f650129bfe30a8a9a10ca660cdce5d2b.jpg"
+                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-2-back-dumbbell-shrug", exerciseKey: "dumbbell-shrug",
@@ -737,7 +737,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-shrug/0d6d0c4c077491fdf3c4db8ed83fa5fa1a5648d038ef56e60b8a206458fd510d.jpg"
+                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4"
                   )
               ]
             ),
@@ -752,7 +752,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4", thumbnailKey: "exercise-thumbnails/hack-squat-machine/c36bcc5e0c00bb48f26a7b8b428fb80a90eb676e91044933f72d496640c1f0a4.jpg"
+                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-3-legs-romanian-deadlift", exerciseKey: "romanian-deadlift",
@@ -761,7 +761,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4", thumbnailKey: "exercise-thumbnails/romanian-deadlift/30c0cafe234d61da64649fc3ba4236a38a567ff0ea92eb24296c99ef6797c483.jpg"
+                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-3-legs-leg-press", exerciseKey: "leg-press",
@@ -770,7 +770,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4", thumbnailKey: "exercise-thumbnails/leg-press/0ba95cd7c45717c24a69a56894e1abcdbb644103f4df22158592b5778262ad19.jpg"
+                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-3-legs-seated-leg-curl", exerciseKey: "seated-leg-curl",
@@ -779,7 +779,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4", thumbnailKey: "exercise-thumbnails/seated-leg-curl/ebbe97e766398f08683f8d01a09388374a564c773e6a5f7822fab47da3231971.jpg"
+                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-3-legs-leg-extension", exerciseKey: "leg-extension",
@@ -788,7 +788,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4", thumbnailKey: "exercise-thumbnails/leg-extension/42c8c289b46712c672c3756db0253bf8dcc0866be7ab6c0aef299c66c5f15c0d.jpg"
+                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4"
                   )
               ]
             ),
@@ -803,7 +803,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4", thumbnailKey: "exercise-thumbnails/machine-shoulder-press/15e3b3366ab6df016afbf01b242f6706ee129d7a2989acfd6fcd1a025fde98a7.jpg"
+                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-4-shoulders-machine-lateral-raise", exerciseKey: "machine-lateral-raise",
@@ -812,7 +812,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4", thumbnailKey: "exercise-thumbnails/machine-lateral-raise/2dd7ccf7b907d0cfc90b586aadf5fb8667f6c7a1afe52d21323b87df871a881c.jpg"
+                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-4-shoulders-cable-lateral-raise", exerciseKey: "cable-lateral-raise",
@@ -821,7 +821,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/cable-lateral-raise/35f0cf5a261fd2e4a6dce7fd001de40cd0726d29e190fcd77be81c04ac3fb2fb.mp4", thumbnailKey: "exercise-thumbnails/cable-lateral-raise/8a6fafb8a50c36e2f84e45cd6b1cee4e4e079ea12c9a8145b7b680f7284444b1.jpg"
+                    videoKey: "exercise-videos/cable-lateral-raise/35f0cf5a261fd2e4a6dce7fd001de40cd0726d29e190fcd77be81c04ac3fb2fb.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-4-shoulders-reverse-pec-deck", exerciseKey: "reverse-pec-deck",
@@ -830,7 +830,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4", thumbnailKey: "exercise-thumbnails/reverse-pec-deck/71b5c00a95bbbc40ddac3bef8104504aa6b5a212641f486dfe53a3ab57cb35fb.jpg"
+                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-4-shoulders-dumbbell-shrug", exerciseKey: "dumbbell-shrug",
@@ -839,7 +839,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-shrug/0d6d0c4c077491fdf3c4db8ed83fa5fa1a5648d038ef56e60b8a206458fd510d.jpg"
+                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4"
                   )
               ]
             ),
@@ -854,7 +854,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4", thumbnailKey: "exercise-thumbnails/barbell-curl/cec229e2e8b3a786952aa493dae8c48e67ec77ee8df8c4c8e9f77d5f44b29aa0.jpg"
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-5-arms-close-grip-smith-machine-bench-press", exerciseKey: "close-grip-smith-machine-bench-press",
@@ -863,7 +863,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/close-grip-smith-machine-bench-press/d1c995271c2b3e2db6035da18a324403f03de2f8a9ad392062044e26f1955d26.mp4", thumbnailKey: "exercise-thumbnails/close-grip-smith-machine-bench-press/86cba94d9a8e194ee815ab1938795f69968813a4c28ff46c42d679e1e3c5f52d.jpg"
+                    videoKey: "exercise-videos/close-grip-smith-machine-bench-press/d1c995271c2b3e2db6035da18a324403f03de2f8a9ad392062044e26f1955d26.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-5-arms-incline-dumbbell-curl", exerciseKey: "incline-dumbbell-curl",
@@ -872,7 +872,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/incline-dumbbell-curl/e8004432722a05f64f6c6f2ba9e5dcceb0ee98a8a94e385612ecd613310fe8ab.mp4", thumbnailKey: "exercise-thumbnails/incline-dumbbell-curl/32b17dfd99dbce08e7538d442e867477ca4f9d443cdd449d59e4e96ba76537fd.jpg"
+                    videoKey: "exercise-videos/incline-dumbbell-curl/e8004432722a05f64f6c6f2ba9e5dcceb0ee98a8a94e385612ecd613310fe8ab.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-5-arms-overhead-cable-triceps-extension", exerciseKey: "overhead-cable-triceps-extension",
@@ -881,7 +881,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4", thumbnailKey: "exercise-thumbnails/overhead-cable-triceps-extension/ae19859e6229038ac1fcef233a0b482610c19df9f91a328c8e02fbcd89f0709f.jpg"
+                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-5-arms-hammer-curl", exerciseKey: "hammer-curl",
@@ -890,7 +890,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/hammer-curl/25bbab701291e066a0f1cd5191316e88d35c57e08a2e13b256b9272457aec36a.mp4", thumbnailKey: "exercise-thumbnails/hammer-curl/0f4e4b9598fc93d002f5006a36a28ec597bac9822f941d33c1001f5cae58a5c1.jpg"
+                    videoKey: "exercise-videos/hammer-curl/25bbab701291e066a0f1cd5191316e88d35c57e08a2e13b256b9272457aec36a.mp4"
                   ),
                   WorkoutExercise(
                     id: "bro-split-day-5-arms-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -899,7 +899,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4", thumbnailKey: "exercise-thumbnails/cable-triceps-pressdown/0650feb680a5eafb976d388baf011a59569f0f3c166242e78a1bbda4d196822c.jpg"
+                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4"
                   )
               ]
             )
@@ -921,7 +921,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4", thumbnailKey: "exercise-thumbnails/leg-press/0ba95cd7c45717c24a69a56894e1abcdbb644103f4df22158592b5778262ad19.jpg"
+                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4"
                   ),
                   WorkoutExercise(
                     id: "minimalist-full-body-workout-a-weighted-chin-up", exerciseKey: "weighted-chin-up",
@@ -930,7 +930,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4", thumbnailKey: "exercise-thumbnails/weighted-chin-up/a3fee00acb9261c466ecf3445beb79cd40d72b85911fbfd390f84bd1e749be82.jpg"
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "minimalist-full-body-workout-a-incline-smith-machine-press", exerciseKey: "incline-smith-machine-press",
@@ -939,7 +939,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4", thumbnailKey: "exercise-thumbnails/incline-smith-machine-press/1d8d10ebdca82fa9b23bfb9d5c053d37cad942233f7697d2775c47c763f76b0f.jpg"
+                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4"
                   ),
                   WorkoutExercise(
                     id: "minimalist-full-body-workout-a-seated-leg-curl", exerciseKey: "seated-leg-curl",
@@ -948,7 +948,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4", thumbnailKey: "exercise-thumbnails/seated-leg-curl/ebbe97e766398f08683f8d01a09388374a564c773e6a5f7822fab47da3231971.jpg"
+                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4"
                   ),
                   WorkoutExercise(
                     id: "minimalist-full-body-workout-a-machine-lateral-raise", exerciseKey: "machine-lateral-raise",
@@ -957,7 +957,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4", thumbnailKey: "exercise-thumbnails/machine-lateral-raise/2dd7ccf7b907d0cfc90b586aadf5fb8667f6c7a1afe52d21323b87df871a881c.jpg"
+                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4"
                   ),
                   WorkoutExercise(
                     id: "minimalist-full-body-workout-a-barbell-curl", exerciseKey: "barbell-curl",
@@ -966,7 +966,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4", thumbnailKey: "exercise-thumbnails/barbell-curl/cec229e2e8b3a786952aa493dae8c48e67ec77ee8df8c4c8e9f77d5f44b29aa0.jpg"
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   )
               ]
             ),
@@ -981,7 +981,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4", thumbnailKey: "exercise-thumbnails/hack-squat-machine/c36bcc5e0c00bb48f26a7b8b428fb80a90eb676e91044933f72d496640c1f0a4.jpg"
+                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4"
                   ),
                   WorkoutExercise(
                     id: "minimalist-full-body-workout-b-smith-machine-barbell-row", exerciseKey: "smith-machine-barbell-row",
@@ -990,7 +990,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4", thumbnailKey: "exercise-thumbnails/smith-machine-barbell-row/deffe47de308717ebddc2efc9bc9e4eb15003e4873f4733f4f5bff46e85d989c.jpg"
+                    videoKey: "exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4"
                   ),
                   WorkoutExercise(
                     id: "minimalist-full-body-workout-b-weighted-dip", exerciseKey: "weighted-dip",
@@ -999,7 +999,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4", thumbnailKey: "exercise-thumbnails/weighted-dip/9b4d90a765d1aaf6d22516366826804cc6210d70d7e4f1da318073c9a0640609.jpg"
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "minimalist-full-body-workout-b-romanian-deadlift", exerciseKey: "romanian-deadlift",
@@ -1008,7 +1008,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4", thumbnailKey: "exercise-thumbnails/romanian-deadlift/30c0cafe234d61da64649fc3ba4236a38a567ff0ea92eb24296c99ef6797c483.jpg"
+                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4"
                   ),
                   WorkoutExercise(
                     id: "minimalist-full-body-workout-b-reverse-pec-deck", exerciseKey: "reverse-pec-deck",
@@ -1017,7 +1017,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4", thumbnailKey: "exercise-thumbnails/reverse-pec-deck/71b5c00a95bbbc40ddac3bef8104504aa6b5a212641f486dfe53a3ab57cb35fb.jpg"
+                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4"
                   ),
                   WorkoutExercise(
                     id: "minimalist-full-body-workout-b-overhead-cable-triceps-extension", exerciseKey: "overhead-cable-triceps-extension",
@@ -1026,7 +1026,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4", thumbnailKey: "exercise-thumbnails/overhead-cable-triceps-extension/ae19859e6229038ac1fcef233a0b482610c19df9f91a328c8e02fbcd89f0709f.jpg"
+                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4"
                   )
               ]
             )
@@ -1048,7 +1048,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4", thumbnailKey: "exercise-thumbnails/weighted-chin-up/a3fee00acb9261c466ecf3445beb79cd40d72b85911fbfd390f84bd1e749be82.jpg"
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-1-lats-upper-chest-incline-smith-machine-press", exerciseKey: "incline-smith-machine-press",
@@ -1057,7 +1057,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4", thumbnailKey: "exercise-thumbnails/incline-smith-machine-press/1d8d10ebdca82fa9b23bfb9d5c053d37cad942233f7697d2775c47c763f76b0f.jpg"
+                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-1-lats-upper-chest-neutral-grip-lat-pulldown", exerciseKey: "neutral-grip-lat-pulldown",
@@ -1066,7 +1066,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4", thumbnailKey: "exercise-thumbnails/neutral-grip-lat-pulldown/381bddab00b50af9a96f48f5684fdb73f650129bfe30a8a9a10ca660cdce5d2b.jpg"
+                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-1-lats-upper-chest-machine-lateral-raise", exerciseKey: "machine-lateral-raise",
@@ -1075,7 +1075,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4", thumbnailKey: "exercise-thumbnails/machine-lateral-raise/2dd7ccf7b907d0cfc90b586aadf5fb8667f6c7a1afe52d21323b87df871a881c.jpg"
+                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-1-lats-upper-chest-incline-dumbbell-curl", exerciseKey: "incline-dumbbell-curl",
@@ -1084,7 +1084,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/incline-dumbbell-curl/e8004432722a05f64f6c6f2ba9e5dcceb0ee98a8a94e385612ecd613310fe8ab.mp4", thumbnailKey: "exercise-thumbnails/incline-dumbbell-curl/32b17dfd99dbce08e7538d442e867477ca4f9d443cdd449d59e4e96ba76537fd.jpg"
+                    videoKey: "exercise-videos/incline-dumbbell-curl/e8004432722a05f64f6c6f2ba9e5dcceb0ee98a8a94e385612ecd613310fe8ab.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-1-lats-upper-chest-overhead-cable-triceps-extension", exerciseKey: "overhead-cable-triceps-extension",
@@ -1093,7 +1093,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4", thumbnailKey: "exercise-thumbnails/overhead-cable-triceps-extension/ae19859e6229038ac1fcef233a0b482610c19df9f91a328c8e02fbcd89f0709f.jpg"
+                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4"
                   )
               ]
             ),
@@ -1108,7 +1108,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4", thumbnailKey: "exercise-thumbnails/hack-squat-machine/c36bcc5e0c00bb48f26a7b8b428fb80a90eb676e91044933f72d496640c1f0a4.jpg"
+                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-2-lower-body-delts-romanian-deadlift", exerciseKey: "romanian-deadlift",
@@ -1117,7 +1117,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4", thumbnailKey: "exercise-thumbnails/romanian-deadlift/30c0cafe234d61da64649fc3ba4236a38a567ff0ea92eb24296c99ef6797c483.jpg"
+                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-2-lower-body-delts-seated-leg-curl", exerciseKey: "seated-leg-curl",
@@ -1126,7 +1126,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4", thumbnailKey: "exercise-thumbnails/seated-leg-curl/ebbe97e766398f08683f8d01a09388374a564c773e6a5f7822fab47da3231971.jpg"
+                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-2-lower-body-delts-machine-shoulder-press", exerciseKey: "machine-shoulder-press",
@@ -1135,7 +1135,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4", thumbnailKey: "exercise-thumbnails/machine-shoulder-press/15e3b3366ab6df016afbf01b242f6706ee129d7a2989acfd6fcd1a025fde98a7.jpg"
+                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-2-lower-body-delts-cable-lateral-raise", exerciseKey: "cable-lateral-raise",
@@ -1144,7 +1144,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/cable-lateral-raise/35f0cf5a261fd2e4a6dce7fd001de40cd0726d29e190fcd77be81c04ac3fb2fb.mp4", thumbnailKey: "exercise-thumbnails/cable-lateral-raise/8a6fafb8a50c36e2f84e45cd6b1cee4e4e079ea12c9a8145b7b680f7284444b1.jpg"
+                    videoKey: "exercise-videos/cable-lateral-raise/35f0cf5a261fd2e4a6dce7fd001de40cd0726d29e190fcd77be81c04ac3fb2fb.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-2-lower-body-delts-cable-crunch", exerciseKey: "cable-crunch",
@@ -1153,7 +1153,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/cable-crunch/ebe46d3e824215413368cf4640de4a30097f045e9514c13e2c8d1b6f7c89486c.mp4", thumbnailKey: "exercise-thumbnails/cable-crunch/64dd6ad1aa45011a2174b009e6009160dc61bd9e09ee3561ed04332bec751769.jpg"
+                    videoKey: "exercise-videos/cable-crunch/ebe46d3e824215413368cf4640de4a30097f045e9514c13e2c8d1b6f7c89486c.mp4"
                   )
               ]
             ),
@@ -1168,7 +1168,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4", thumbnailKey: "exercise-thumbnails/neutral-grip-lat-pulldown/381bddab00b50af9a96f48f5684fdb73f650129bfe30a8a9a10ca660cdce5d2b.jpg"
+                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-3-back-width-shoulder-width-chest-supported-machine-row", exerciseKey: "chest-supported-machine-row",
@@ -1177,7 +1177,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4", thumbnailKey: "exercise-thumbnails/chest-supported-machine-row/9809800d862e52788784518c642733fa3b9af77d7536a24f0af064ba1d80cd12.jpg"
+                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-3-back-width-shoulder-width-machine-lateral-raise", exerciseKey: "machine-lateral-raise",
@@ -1186,7 +1186,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4", thumbnailKey: "exercise-thumbnails/machine-lateral-raise/2dd7ccf7b907d0cfc90b586aadf5fb8667f6c7a1afe52d21323b87df871a881c.jpg"
+                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-3-back-width-shoulder-width-incline-machine-chest-press", exerciseKey: "incline-machine-chest-press",
@@ -1195,7 +1195,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/incline-machine-chest-press/29d938f513f04fb1b01b55da4e1b7272ef4889f10efedc11f9f13197f5abad72.mp4", thumbnailKey: "exercise-thumbnails/incline-machine-chest-press/74ae6090267a19966b0dbc4934930c989a711cd04083e1e41816d31d748b1d1b.jpg"
+                    videoKey: "exercise-videos/incline-machine-chest-press/29d938f513f04fb1b01b55da4e1b7272ef4889f10efedc11f9f13197f5abad72.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-3-back-width-shoulder-width-reverse-pec-deck", exerciseKey: "reverse-pec-deck",
@@ -1204,7 +1204,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4", thumbnailKey: "exercise-thumbnails/reverse-pec-deck/71b5c00a95bbbc40ddac3bef8104504aa6b5a212641f486dfe53a3ab57cb35fb.jpg"
+                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-3-back-width-shoulder-width-barbell-curl", exerciseKey: "barbell-curl",
@@ -1213,7 +1213,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4", thumbnailKey: "exercise-thumbnails/barbell-curl/cec229e2e8b3a786952aa493dae8c48e67ec77ee8df8c4c8e9f77d5f44b29aa0.jpg"
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "v-taper-day-3-back-width-shoulder-width-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -1222,7 +1222,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4", thumbnailKey: "exercise-thumbnails/cable-triceps-pressdown/0650feb680a5eafb976d388baf011a59569f0f3c166242e78a1bbda4d196822c.jpg"
+                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4"
                   )
               ]
             )
@@ -1244,7 +1244,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4", thumbnailKey: "exercise-thumbnails/smith-machine-barbell-row/deffe47de308717ebddc2efc9bc9e4eb15003e4873f4733f4f5bff46e85d989c.jpg"
+                    videoKey: "exercise-videos/smith-machine-barbell-row/80c4c9f5bcac5df19e1f2e2ee432d53eceaf7bae351ee1a755915031df003041.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-1-torso-density-arms-weighted-dip", exerciseKey: "weighted-dip",
@@ -1253,7 +1253,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4", thumbnailKey: "exercise-thumbnails/weighted-dip/9b4d90a765d1aaf6d22516366826804cc6210d70d7e4f1da318073c9a0640609.jpg"
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-1-torso-density-arms-weighted-chin-up", exerciseKey: "weighted-chin-up",
@@ -1262,7 +1262,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4", thumbnailKey: "exercise-thumbnails/weighted-chin-up/a3fee00acb9261c466ecf3445beb79cd40d72b85911fbfd390f84bd1e749be82.jpg"
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-1-torso-density-arms-machine-shoulder-press", exerciseKey: "machine-shoulder-press",
@@ -1271,7 +1271,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4", thumbnailKey: "exercise-thumbnails/machine-shoulder-press/15e3b3366ab6df016afbf01b242f6706ee129d7a2989acfd6fcd1a025fde98a7.jpg"
+                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-1-torso-density-arms-barbell-curl", exerciseKey: "barbell-curl",
@@ -1280,7 +1280,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4", thumbnailKey: "exercise-thumbnails/barbell-curl/cec229e2e8b3a786952aa493dae8c48e67ec77ee8df8c4c8e9f77d5f44b29aa0.jpg"
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-1-torso-density-arms-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -1289,7 +1289,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4", thumbnailKey: "exercise-thumbnails/cable-triceps-pressdown/0650feb680a5eafb976d388baf011a59569f0f3c166242e78a1bbda4d196822c.jpg"
+                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4"
                   ),
                   WorkoutExercise(
                     id: "slot-224df32a3ab745ed837a3c4d139462a4", exerciseKey: "dumbbell-shrug",
@@ -1298,7 +1298,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-shrug/0d6d0c4c077491fdf3c4db8ed83fa5fa1a5648d038ef56e60b8a206458fd510d.jpg"
+                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4"
                   )
               ]
             ),
@@ -1313,7 +1313,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4", thumbnailKey: "exercise-thumbnails/hack-squat-machine/c36bcc5e0c00bb48f26a7b8b428fb80a90eb676e91044933f72d496640c1f0a4.jpg"
+                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-2-thighs-posterior-chain-traps-romanian-deadlift", exerciseKey: "romanian-deadlift",
@@ -1322,7 +1322,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4", thumbnailKey: "exercise-thumbnails/romanian-deadlift/30c0cafe234d61da64649fc3ba4236a38a567ff0ea92eb24296c99ef6797c483.jpg"
+                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-2-thighs-posterior-chain-traps-seated-leg-curl", exerciseKey: "seated-leg-curl",
@@ -1331,7 +1331,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4", thumbnailKey: "exercise-thumbnails/seated-leg-curl/ebbe97e766398f08683f8d01a09388374a564c773e6a5f7822fab47da3231971.jpg"
+                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4"
                   ),
                   WorkoutExercise(
                     id: "slot-ba08b4f06c2348e39d69ec9f5c1a011a", exerciseKey: "dumbbell-wrist-curl",
@@ -1340,7 +1340,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-wrist-curl/b130a80409fa784627089f0af8247c6486ceb6643bace2492faae0cc71062838.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-wrist-curl/cc5106847b395d635b702ec7b6f0ca0f1622ca747a56e717a57d1f4e15e9ad81.jpg"
+                    videoKey: "exercise-videos/dumbbell-wrist-curl/b130a80409fa784627089f0af8247c6486ceb6643bace2492faae0cc71062838.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-2-thighs-posterior-chain-traps-neck-extension", exerciseKey: "neck-extension",
@@ -1349,7 +1349,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/neck-extension/df3967efbd0305ee858ee5939c45fd42bd4a5dd89f23a93e809c9b6741f34ed3.mp4", thumbnailKey: "exercise-thumbnails/neck-extension/edad5a886ffdc19677eb40f81be2586a7120befa4b4ef4818e49422b109fa70f.jpg"
+                    videoKey: "exercise-videos/neck-extension/df3967efbd0305ee858ee5939c45fd42bd4a5dd89f23a93e809c9b6741f34ed3.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-2-thighs-posterior-chain-traps-cable-crunch", exerciseKey: "cable-crunch",
@@ -1358,7 +1358,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/cable-crunch/ebe46d3e824215413368cf4640de4a30097f045e9514c13e2c8d1b6f7c89486c.mp4", thumbnailKey: "exercise-thumbnails/cable-crunch/64dd6ad1aa45011a2174b009e6009160dc61bd9e09ee3561ed04332bec751769.jpg"
+                    videoKey: "exercise-videos/cable-crunch/ebe46d3e824215413368cf4640de4a30097f045e9514c13e2c8d1b6f7c89486c.mp4"
                   )
               ]
             ),
@@ -1373,7 +1373,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4", thumbnailKey: "exercise-thumbnails/chest-supported-machine-row/9809800d862e52788784518c642733fa3b9af77d7536a24f0af064ba1d80cd12.jpg"
+                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-3-upper-back-shoulder-girdle-traps-neutral-grip-lat-pulldown", exerciseKey: "neutral-grip-lat-pulldown",
@@ -1382,7 +1382,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4", thumbnailKey: "exercise-thumbnails/neutral-grip-lat-pulldown/381bddab00b50af9a96f48f5684fdb73f650129bfe30a8a9a10ca660cdce5d2b.jpg"
+                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-3-upper-back-shoulder-girdle-traps-incline-smith-machine-press", exerciseKey: "incline-smith-machine-press",
@@ -1391,7 +1391,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4", thumbnailKey: "exercise-thumbnails/incline-smith-machine-press/1d8d10ebdca82fa9b23bfb9d5c053d37cad942233f7697d2775c47c763f76b0f.jpg"
+                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-3-upper-back-shoulder-girdle-traps-reverse-pec-deck", exerciseKey: "reverse-pec-deck",
@@ -1400,7 +1400,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4", thumbnailKey: "exercise-thumbnails/reverse-pec-deck/71b5c00a95bbbc40ddac3bef8104504aa6b5a212641f486dfe53a3ab57cb35fb.jpg"
+                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-3-upper-back-shoulder-girdle-traps-hammer-curl", exerciseKey: "hammer-curl",
@@ -1409,7 +1409,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/hammer-curl/25bbab701291e066a0f1cd5191316e88d35c57e08a2e13b256b9272457aec36a.mp4", thumbnailKey: "exercise-thumbnails/hammer-curl/0f4e4b9598fc93d002f5006a36a28ec597bac9822f941d33c1001f5cae58a5c1.jpg"
+                    videoKey: "exercise-videos/hammer-curl/25bbab701291e066a0f1cd5191316e88d35c57e08a2e13b256b9272457aec36a.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-3-upper-back-shoulder-girdle-traps-neck-flexion", exerciseKey: "neck-flexion",
@@ -1418,7 +1418,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/neck-flexion/8226ed40c29ac78a20d2579377b5d2c013b1aa18c2967e69e459f8834afadc08.mp4", thumbnailKey: "exercise-thumbnails/neck-flexion/3675e536712da49bc5fa115860a4c1ed5047cdfde9c865537cd40adf5ca74a34.jpg"
+                    videoKey: "exercise-videos/neck-flexion/8226ed40c29ac78a20d2579377b5d2c013b1aa18c2967e69e459f8834afadc08.mp4"
                   ),
                   WorkoutExercise(
                     id: "powerhouse-day-3-upper-back-shoulder-girdle-traps-dumbbell-shrug", exerciseKey: "dumbbell-shrug",
@@ -1427,7 +1427,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-shrug/0d6d0c4c077491fdf3c4db8ed83fa5fa1a5648d038ef56e60b8a206458fd510d.jpg"
+                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4"
                   )
               ]
             )
@@ -1449,7 +1449,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4", thumbnailKey: "exercise-thumbnails/incline-smith-machine-press/1d8d10ebdca82fa9b23bfb9d5c053d37cad942233f7697d2775c47c763f76b0f.jpg"
+                    videoKey: "exercise-videos/incline-smith-machine-press/86cb2562e0f0e556d8cac53ae05a8c1b0898611a22af12f359ba33616f21e189.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-1-upper-chest-back-width-weighted-chin-up", exerciseKey: "weighted-chin-up",
@@ -1458,7 +1458,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4", thumbnailKey: "exercise-thumbnails/weighted-chin-up/a3fee00acb9261c466ecf3445beb79cd40d72b85911fbfd390f84bd1e749be82.jpg"
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-1-upper-chest-back-width-machine-lateral-raise", exerciseKey: "machine-lateral-raise",
@@ -1467,7 +1467,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4", thumbnailKey: "exercise-thumbnails/machine-lateral-raise/2dd7ccf7b907d0cfc90b586aadf5fb8667f6c7a1afe52d21323b87df871a881c.jpg"
+                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-1-upper-chest-back-width-chest-supported-machine-row", exerciseKey: "chest-supported-machine-row",
@@ -1476,7 +1476,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4", thumbnailKey: "exercise-thumbnails/chest-supported-machine-row/9809800d862e52788784518c642733fa3b9af77d7536a24f0af064ba1d80cd12.jpg"
+                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-1-upper-chest-back-width-barbell-curl", exerciseKey: "barbell-curl",
@@ -1485,7 +1485,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4", thumbnailKey: "exercise-thumbnails/barbell-curl/cec229e2e8b3a786952aa493dae8c48e67ec77ee8df8c4c8e9f77d5f44b29aa0.jpg"
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-1-upper-chest-back-width-overhead-cable-triceps-extension", exerciseKey: "overhead-cable-triceps-extension",
@@ -1494,7 +1494,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4", thumbnailKey: "exercise-thumbnails/overhead-cable-triceps-extension/ae19859e6229038ac1fcef233a0b482610c19df9f91a328c8e02fbcd89f0709f.jpg"
+                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4"
                   )
               ]
             ),
@@ -1509,7 +1509,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4", thumbnailKey: "exercise-thumbnails/hack-squat-machine/c36bcc5e0c00bb48f26a7b8b428fb80a90eb676e91044933f72d496640c1f0a4.jpg"
+                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-2-legs-torso-romanian-deadlift", exerciseKey: "romanian-deadlift",
@@ -1518,7 +1518,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4", thumbnailKey: "exercise-thumbnails/romanian-deadlift/30c0cafe234d61da64649fc3ba4236a38a567ff0ea92eb24296c99ef6797c483.jpg"
+                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-2-legs-torso-leg-extension", exerciseKey: "leg-extension",
@@ -1527,7 +1527,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4", thumbnailKey: "exercise-thumbnails/leg-extension/42c8c289b46712c672c3756db0253bf8dcc0866be7ab6c0aef299c66c5f15c0d.jpg"
+                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-2-legs-torso-seated-leg-curl", exerciseKey: "seated-leg-curl",
@@ -1536,7 +1536,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4", thumbnailKey: "exercise-thumbnails/seated-leg-curl/ebbe97e766398f08683f8d01a09388374a564c773e6a5f7822fab47da3231971.jpg"
+                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-2-legs-torso-hanging-knee-raise", exerciseKey: "hanging-knee-raise",
@@ -1545,7 +1545,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/hanging-knee-raise/c2324a35942040eef1853c093ce0bc243806aad723dcbbc09807b212566e8ad9.mp4", thumbnailKey: "exercise-thumbnails/hanging-knee-raise/7fc08a1b00df13ddb67e524bbb4a74bd847fc2ffea2984bbcc9ef523db0b79c4.jpg"
+                    videoKey: "exercise-videos/hanging-knee-raise/c2324a35942040eef1853c093ce0bc243806aad723dcbbc09807b212566e8ad9.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-2-legs-torso-45-degree-back-extension", exerciseKey: "45-degree-back-extension",
@@ -1554,7 +1554,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/45-degree-back-extension/fc2fc1425039bfcd19019a1013efb37a83b4340b55117d8d0979ce6b1560aa6d.mp4", thumbnailKey: "exercise-thumbnails/45-degree-back-extension/ebea26463805fb4429da10e8bfc270996822ecb1a34cc7f6654b1292f7317e13.jpg"
+                    videoKey: "exercise-videos/45-degree-back-extension/fc2fc1425039bfcd19019a1013efb37a83b4340b55117d8d0979ce6b1560aa6d.mp4"
                   )
               ]
             ),
@@ -1569,7 +1569,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4", thumbnailKey: "exercise-thumbnails/machine-shoulder-press/15e3b3366ab6df016afbf01b242f6706ee129d7a2989acfd6fcd1a025fde98a7.jpg"
+                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-3-delts-balanced-upper-body-neutral-grip-lat-pulldown", exerciseKey: "neutral-grip-lat-pulldown",
@@ -1578,7 +1578,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4", thumbnailKey: "exercise-thumbnails/neutral-grip-lat-pulldown/381bddab00b50af9a96f48f5684fdb73f650129bfe30a8a9a10ca660cdce5d2b.jpg"
+                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-3-delts-balanced-upper-body-weighted-dip", exerciseKey: "weighted-dip",
@@ -1587,7 +1587,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4", thumbnailKey: "exercise-thumbnails/weighted-dip/9b4d90a765d1aaf6d22516366826804cc6210d70d7e4f1da318073c9a0640609.jpg"
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-3-delts-balanced-upper-body-cable-lateral-raise", exerciseKey: "cable-lateral-raise",
@@ -1596,7 +1596,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/cable-lateral-raise/35f0cf5a261fd2e4a6dce7fd001de40cd0726d29e190fcd77be81c04ac3fb2fb.mp4", thumbnailKey: "exercise-thumbnails/cable-lateral-raise/8a6fafb8a50c36e2f84e45cd6b1cee4e4e079ea12c9a8145b7b680f7284444b1.jpg"
+                    videoKey: "exercise-videos/cable-lateral-raise/35f0cf5a261fd2e4a6dce7fd001de40cd0726d29e190fcd77be81c04ac3fb2fb.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-3-delts-balanced-upper-body-reverse-pec-deck", exerciseKey: "reverse-pec-deck",
@@ -1605,7 +1605,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4", thumbnailKey: "exercise-thumbnails/reverse-pec-deck/71b5c00a95bbbc40ddac3bef8104504aa6b5a212641f486dfe53a3ab57cb35fb.jpg"
+                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-3-delts-balanced-upper-body-incline-dumbbell-curl", exerciseKey: "incline-dumbbell-curl",
@@ -1614,7 +1614,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/incline-dumbbell-curl/e8004432722a05f64f6c6f2ba9e5dcceb0ee98a8a94e385612ecd613310fe8ab.mp4", thumbnailKey: "exercise-thumbnails/incline-dumbbell-curl/32b17dfd99dbce08e7538d442e867477ca4f9d443cdd449d59e4e96ba76537fd.jpg"
+                    videoKey: "exercise-videos/incline-dumbbell-curl/e8004432722a05f64f6c6f2ba9e5dcceb0ee98a8a94e385612ecd613310fe8ab.mp4"
                   ),
                   WorkoutExercise(
                     id: "classic-physique-day-3-delts-balanced-upper-body-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -1623,7 +1623,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4", thumbnailKey: "exercise-thumbnails/cable-triceps-pressdown/0650feb680a5eafb976d388baf011a59569f0f3c166242e78a1bbda4d196822c.jpg"
+                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4"
                   )
               ]
             )
@@ -1645,7 +1645,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
-                    videoKey: "exercise-videos/front-squat/cb78789b92a01f9bfe73af604cf62b2a37646ea2c735a1a6bfc34a6abc3ac905.mp4", thumbnailKey: "exercise-thumbnails/front-squat/6f5b75394296271a05641977b13824018e74fd6dd8e7517d28a23b024d4852dd.jpg"
+                    videoKey: "exercise-videos/front-squat/cb78789b92a01f9bfe73af604cf62b2a37646ea2c735a1a6bfc34a6abc3ac905.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-a-weighted-chin-up", exerciseKey: "weighted-chin-up",
@@ -1654,7 +1654,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4", thumbnailKey: "exercise-thumbnails/weighted-chin-up/a3fee00acb9261c466ecf3445beb79cd40d72b85911fbfd390f84bd1e749be82.jpg"
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-a-incline-dumbbell-press", exerciseKey: "incline-dumbbell-press",
@@ -1663,7 +1663,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/incline-dumbbell-press/5eefa088e0c76d0cfaca1ae82f2ff499985f24e77c5e39eea592e70dd019eae8.mp4", thumbnailKey: "exercise-thumbnails/incline-dumbbell-press/6743bf1c538d69e02d8bed71aa27fe3c7d2f7b92b9bc8eb4cbc4583a41e572c3.jpg"
+                    videoKey: "exercise-videos/incline-dumbbell-press/5eefa088e0c76d0cfaca1ae82f2ff499985f24e77c5e39eea592e70dd019eae8.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-a-romanian-deadlift", exerciseKey: "romanian-deadlift",
@@ -1672,7 +1672,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4", thumbnailKey: "exercise-thumbnails/romanian-deadlift/30c0cafe234d61da64649fc3ba4236a38a567ff0ea92eb24296c99ef6797c483.jpg"
+                    videoKey: "exercise-videos/romanian-deadlift/feadca3168bfbeddb79db752ca6467b3592055cfaa5e57d536bd227766d93335.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-a-dumbbell-lateral-raise", exerciseKey: "dumbbell-lateral-raise",
@@ -1681,7 +1681,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-lateral-raise/6c5a45038bd61fb22911acc32cb4c23dce8e72f6f123ee7378cda07a5bb3742b.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-lateral-raise/6a67758653ca4779d6b16aa812b87dcf845eaa2e17db441570945e28b7401733.jpg"
+                    videoKey: "exercise-videos/dumbbell-lateral-raise/6c5a45038bd61fb22911acc32cb4c23dce8e72f6f123ee7378cda07a5bb3742b.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-a-barbell-curl", exerciseKey: "barbell-curl",
@@ -1690,7 +1690,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4", thumbnailKey: "exercise-thumbnails/barbell-curl/cec229e2e8b3a786952aa493dae8c48e67ec77ee8df8c4c8e9f77d5f44b29aa0.jpg"
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   )
               ]
             ),
@@ -1705,7 +1705,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
-                    videoKey: "exercise-videos/conventional-deadlift/e3755d12c83d309ff27ff7366114145d796e0652ba25c0bddc00d51f2b5028d8.mp4", thumbnailKey: "exercise-thumbnails/conventional-deadlift/178047ff64764a88c1b248636f4a6a7feca3883b710ac6426dea1c1860f37629.jpg"
+                    videoKey: "exercise-videos/conventional-deadlift/e3755d12c83d309ff27ff7366114145d796e0652ba25c0bddc00d51f2b5028d8.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-b-weighted-dip", exerciseKey: "weighted-dip",
@@ -1714,7 +1714,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4", thumbnailKey: "exercise-thumbnails/weighted-dip/9b4d90a765d1aaf6d22516366826804cc6210d70d7e4f1da318073c9a0640609.jpg"
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-b-barbell-row", exerciseKey: "barbell-row",
@@ -1723,7 +1723,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/barbell-row/c0328791a8c9f6a43d3db376bf7ca3e6cdee10109f63ea884c62f04113f8eda5.mp4", thumbnailKey: "exercise-thumbnails/barbell-row/515a76a9354e31ea218443cdec2f9599119a2341ab4da42a7217eb5110861d2e.jpg"
+                    videoKey: "exercise-videos/barbell-row/c0328791a8c9f6a43d3db376bf7ca3e6cdee10109f63ea884c62f04113f8eda5.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-b-bulgarian-split-squat", exerciseKey: "bulgarian-split-squat",
@@ -1732,7 +1732,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/bulgarian-split-squat/36aecb21f2d64f6a13e56d8826f0d7228377467943b81bfb19b05971029b40df.mp4", thumbnailKey: "exercise-thumbnails/bulgarian-split-squat/0472028fed892316d74348fc31df3334a4f40532e0d9b20b800d3fbe70d20ea8.jpg"
+                    videoKey: "exercise-videos/bulgarian-split-squat/36aecb21f2d64f6a13e56d8826f0d7228377467943b81bfb19b05971029b40df.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-b-dumbbell-rear-delt-raise", exerciseKey: "dumbbell-rear-delt-raise",
@@ -1741,7 +1741,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-rear-delt-raise/be3f220fcc65dc8f97035beffedcfd63fc20bd83a8c593ff881f2f06818b8ff6.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-rear-delt-raise/509fde621dad3706cc4de1d89c26c518325e446a7711078e11a3d836cd05ffa2.jpg"
+                    videoKey: "exercise-videos/dumbbell-rear-delt-raise/be3f220fcc65dc8f97035beffedcfd63fc20bd83a8c593ff881f2f06818b8ff6.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-b-dumbbell-overhead-triceps-extension", exerciseKey: "dumbbell-overhead-triceps-extension",
@@ -1750,7 +1750,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-overhead-triceps-extension/193b793392bb810d3dd94a3ef9b5532d9706d7057fbe14be5bdf2e29655375e2.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-overhead-triceps-extension/b35415f8fd324807747e81861ae87b44a9635cad0c863714610b4f1c9e6600c3.jpg"
+                    videoKey: "exercise-videos/dumbbell-overhead-triceps-extension/193b793392bb810d3dd94a3ef9b5532d9706d7057fbe14be5bdf2e29655375e2.mp4"
                   )
               ]
             ),
@@ -1765,7 +1765,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/goblet-squat/cf08f718a02e1d44a3b55b335c554192dc4a4a2f03764fddbff0116d812a2d66.mp4", thumbnailKey: "exercise-thumbnails/goblet-squat/ef6a7ccef4fd73623cdbb26edcf56a8cf790e975113b77e97dce0161b6cdde41.jpg"
+                    videoKey: "exercise-videos/goblet-squat/cf08f718a02e1d44a3b55b335c554192dc4a4a2f03764fddbff0116d812a2d66.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-c-one-arm-dumbbell-row", exerciseKey: "one-arm-dumbbell-row",
@@ -1774,7 +1774,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/one-arm-dumbbell-row/b4a9beede32a4f97c464c948ed69c2d4e99fbca52265c6a0718d549932c9e335.mp4", thumbnailKey: "exercise-thumbnails/one-arm-dumbbell-row/fce7a7a182f749110687c0a316440f9ed909b6a7059387cda6a7c74a27de4dc3.jpg"
+                    videoKey: "exercise-videos/one-arm-dumbbell-row/b4a9beede32a4f97c464c948ed69c2d4e99fbca52265c6a0718d549932c9e335.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-c-standing-dumbbell-shoulder-press", exerciseKey: "standing-dumbbell-shoulder-press",
@@ -1783,7 +1783,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/standing-dumbbell-shoulder-press/d93f90359c98d02523f2481d6e063aa9002706d9dfc1ba1afd5bfc7691c1af27.mp4", thumbnailKey: "exercise-thumbnails/standing-dumbbell-shoulder-press/e5c6eeb609cba019aeccf1563bae43fb660ccc8ee3738f5da1c15cb42412fb03.jpg"
+                    videoKey: "exercise-videos/standing-dumbbell-shoulder-press/d93f90359c98d02523f2481d6e063aa9002706d9dfc1ba1afd5bfc7691c1af27.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-c-dumbbell-romanian-deadlift", exerciseKey: "dumbbell-romanian-deadlift",
@@ -1792,7 +1792,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-romanian-deadlift/20d269ec8c24094e48f62525e75dcb966d05afe7610a2d6e3001d285c57117a2.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-romanian-deadlift/f4cfe7654ee63677ba7221980bf63b6a109db0b6c14800e42a1ea86dbfcafa5e.jpg"
+                    videoKey: "exercise-videos/dumbbell-romanian-deadlift/20d269ec8c24094e48f62525e75dcb966d05afe7610a2d6e3001d285c57117a2.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-c-dumbbell-lateral-raise", exerciseKey: "dumbbell-lateral-raise",
@@ -1801,7 +1801,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-lateral-raise/6c5a45038bd61fb22911acc32cb4c23dce8e72f6f123ee7378cda07a5bb3742b.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-lateral-raise/6a67758653ca4779d6b16aa812b87dcf845eaa2e17db441570945e28b7401733.jpg"
+                    videoKey: "exercise-videos/dumbbell-lateral-raise/6c5a45038bd61fb22911acc32cb4c23dce8e72f6f123ee7378cda07a5bb3742b.mp4"
                   ),
                   WorkoutExercise(
                     id: "free-weight-full-body-workout-c-hammer-curl", exerciseKey: "hammer-curl",
@@ -1810,7 +1810,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/hammer-curl/25bbab701291e066a0f1cd5191316e88d35c57e08a2e13b256b9272457aec36a.mp4", thumbnailKey: "exercise-thumbnails/hammer-curl/0f4e4b9598fc93d002f5006a36a28ec597bac9822f941d33c1001f5cae58a5c1.jpg"
+                    videoKey: "exercise-videos/hammer-curl/25bbab701291e066a0f1cd5191316e88d35c57e08a2e13b256b9272457aec36a.mp4"
                   )
               ]
             )
@@ -1832,7 +1832,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4", thumbnailKey: "exercise-thumbnails/hack-squat-machine/c36bcc5e0c00bb48f26a7b8b428fb80a90eb676e91044933f72d496640c1f0a4.jpg"
+                    videoKey: "exercise-videos/hack-squat-machine/849c5ff7da4dc79d6f51540683e6ce9ea438cdca8a1743cea7e0a008c15e7887.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-a-machine-chest-press", exerciseKey: "machine-chest-press",
@@ -1841,7 +1841,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/machine-chest-press/aee540f3d4efca14dc8cd1ae13b5f4979ba6e7613c23482b9b9454b7ff1b7c84.mp4", thumbnailKey: "exercise-thumbnails/machine-chest-press/e1a0b176a896811e34b9dce66fdb68ad5fcef11b2e6091db96303da1f9717c7b.jpg"
+                    videoKey: "exercise-videos/machine-chest-press/aee540f3d4efca14dc8cd1ae13b5f4979ba6e7613c23482b9b9454b7ff1b7c84.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-a-neutral-grip-lat-pulldown", exerciseKey: "neutral-grip-lat-pulldown",
@@ -1850,7 +1850,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4", thumbnailKey: "exercise-thumbnails/neutral-grip-lat-pulldown/381bddab00b50af9a96f48f5684fdb73f650129bfe30a8a9a10ca660cdce5d2b.jpg"
+                    videoKey: "exercise-videos/neutral-grip-lat-pulldown/1c34a7ca4828d6bada30d0f46f1c413759977664e145a0f9b0609a763e1fa8f4.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-a-seated-leg-curl", exerciseKey: "seated-leg-curl",
@@ -1859,7 +1859,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4", thumbnailKey: "exercise-thumbnails/seated-leg-curl/ebbe97e766398f08683f8d01a09388374a564c773e6a5f7822fab47da3231971.jpg"
+                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-a-machine-lateral-raise", exerciseKey: "machine-lateral-raise",
@@ -1868,7 +1868,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4", thumbnailKey: "exercise-thumbnails/machine-lateral-raise/2dd7ccf7b907d0cfc90b586aadf5fb8667f6c7a1afe52d21323b87df871a881c.jpg"
+                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-a-machine-preacher-curl", exerciseKey: "machine-preacher-curl",
@@ -1877,7 +1877,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/machine-preacher-curl/9dc95dd427f93a60b1a4497516e9b65cb5f870c06329ead6cc48e564d9295f90.mp4", thumbnailKey: "exercise-thumbnails/machine-preacher-curl/ce6306c9ec89dbc7c67056a02433d44be3e10a4b2f0a8f7ed22cb7774de226f5.jpg"
+                    videoKey: "exercise-videos/machine-preacher-curl/9dc95dd427f93a60b1a4497516e9b65cb5f870c06329ead6cc48e564d9295f90.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-a-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -1886,7 +1886,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4", thumbnailKey: "exercise-thumbnails/cable-triceps-pressdown/0650feb680a5eafb976d388baf011a59569f0f3c166242e78a1bbda4d196822c.jpg"
+                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4"
                   )
               ]
             ),
@@ -1901,7 +1901,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4", thumbnailKey: "exercise-thumbnails/leg-press/0ba95cd7c45717c24a69a56894e1abcdbb644103f4df22158592b5778262ad19.jpg"
+                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-b-chest-supported-machine-row", exerciseKey: "chest-supported-machine-row",
@@ -1910,7 +1910,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4", thumbnailKey: "exercise-thumbnails/chest-supported-machine-row/9809800d862e52788784518c642733fa3b9af77d7536a24f0af064ba1d80cd12.jpg"
+                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-b-incline-machine-chest-press", exerciseKey: "incline-machine-chest-press",
@@ -1919,7 +1919,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/incline-machine-chest-press/29d938f513f04fb1b01b55da4e1b7272ef4889f10efedc11f9f13197f5abad72.mp4", thumbnailKey: "exercise-thumbnails/incline-machine-chest-press/74ae6090267a19966b0dbc4934930c989a711cd04083e1e41816d31d748b1d1b.jpg"
+                    videoKey: "exercise-videos/incline-machine-chest-press/29d938f513f04fb1b01b55da4e1b7272ef4889f10efedc11f9f13197f5abad72.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-b-lying-leg-curl", exerciseKey: "lying-leg-curl",
@@ -1928,7 +1928,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/lying-leg-curl/882bf2a4f7921f8ad9455971103e022a35c8c0fafc7446890c1feb87d7e7c108.mp4", thumbnailKey: "exercise-thumbnails/lying-leg-curl/b353d13f8123569d45c574dabbdbc5e79485e8e128c3ea1353a2391397fa9917.jpg"
+                    videoKey: "exercise-videos/lying-leg-curl/882bf2a4f7921f8ad9455971103e022a35c8c0fafc7446890c1feb87d7e7c108.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-b-reverse-pec-deck", exerciseKey: "reverse-pec-deck",
@@ -1937,7 +1937,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4", thumbnailKey: "exercise-thumbnails/reverse-pec-deck/71b5c00a95bbbc40ddac3bef8104504aa6b5a212641f486dfe53a3ab57cb35fb.jpg"
+                    videoKey: "exercise-videos/reverse-pec-deck/c83cc8555276a8baa4cb689994c5c5970bd3966e5588634fe080e20ba4f730dd.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-b-cable-curl", exerciseKey: "cable-curl",
@@ -1946,7 +1946,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/cable-curl/7fffb886232004a70ab5b3f907dfc87a0458a0651216bb54fdc2fad2af8b8d2f.mp4", thumbnailKey: "exercise-thumbnails/cable-curl/a51f9e54238c02d3621f15142698284a03e78ab40f3814d6663c9f09f5226c27.jpg"
+                    videoKey: "exercise-videos/cable-curl/7fffb886232004a70ab5b3f907dfc87a0458a0651216bb54fdc2fad2af8b8d2f.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-b-overhead-cable-triceps-extension", exerciseKey: "overhead-cable-triceps-extension",
@@ -1955,7 +1955,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4", thumbnailKey: "exercise-thumbnails/overhead-cable-triceps-extension/ae19859e6229038ac1fcef233a0b482610c19df9f91a328c8e02fbcd89f0709f.jpg"
+                    videoKey: "exercise-videos/overhead-cable-triceps-extension/cccb46dcf86887628b20c819d5dbb29e7318bd93f0e457ed3ac685033bd4e72b.mp4"
                   )
               ]
             ),
@@ -1970,7 +1970,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4", thumbnailKey: "exercise-thumbnails/leg-extension/42c8c289b46712c672c3756db0253bf8dcc0866be7ab6c0aef299c66c5f15c0d.jpg"
+                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-c-machine-shoulder-press", exerciseKey: "machine-shoulder-press",
@@ -1979,7 +1979,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4", thumbnailKey: "exercise-thumbnails/machine-shoulder-press/15e3b3366ab6df016afbf01b242f6706ee129d7a2989acfd6fcd1a025fde98a7.jpg"
+                    videoKey: "exercise-videos/machine-shoulder-press/fdabf2c9a1ccf45906238009a347f812d8b3dcbc354498428dabc55c07ddca39.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-c-wide-grip-lat-pulldown", exerciseKey: "wide-grip-lat-pulldown",
@@ -1988,7 +1988,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/wide-grip-lat-pulldown/d0f7f22aadc09a337893d2467d5d2b61d04a79f2062179deec71365b337eea4c.mp4", thumbnailKey: "exercise-thumbnails/wide-grip-lat-pulldown/29dcbd2092709dfea604f68446f8423e83e791492728492aec53429d6707f0d4.jpg"
+                    videoKey: "exercise-videos/wide-grip-lat-pulldown/d0f7f22aadc09a337893d2467d5d2b61d04a79f2062179deec71365b337eea4c.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-c-seated-leg-curl", exerciseKey: "seated-leg-curl",
@@ -1997,7 +1997,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4", thumbnailKey: "exercise-thumbnails/seated-leg-curl/ebbe97e766398f08683f8d01a09388374a564c773e6a5f7822fab47da3231971.jpg"
+                    videoKey: "exercise-videos/seated-leg-curl/e4c9608f39051a936c9d4a43787b7c8be1eb9c9b3dcd3274c2a7e5e127b4b544.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-c-pec-deck", exerciseKey: "pec-deck",
@@ -2006,7 +2006,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/pec-deck/2fb287e9c6469f05550060d3d4206569149ed66a7da935192a373ce188335632.mp4", thumbnailKey: "exercise-thumbnails/pec-deck/01b75d97954128c84e6b1a42d30bccad07964f60fb4d85b04e5e608746504e10.jpg"
+                    videoKey: "exercise-videos/pec-deck/2fb287e9c6469f05550060d3d4206569149ed66a7da935192a373ce188335632.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-c-machine-lateral-raise", exerciseKey: "machine-lateral-raise",
@@ -2015,7 +2015,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4", thumbnailKey: "exercise-thumbnails/machine-lateral-raise/2dd7ccf7b907d0cfc90b586aadf5fb8667f6c7a1afe52d21323b87df871a881c.jpg"
+                    videoKey: "exercise-videos/machine-lateral-raise/fea46345ddeb9125bf5d7ce5979bf987594b9af9dc34b27df1b9b33e307a911d.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-c-machine-preacher-curl", exerciseKey: "machine-preacher-curl",
@@ -2024,7 +2024,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/machine-preacher-curl/9dc95dd427f93a60b1a4497516e9b65cb5f870c06329ead6cc48e564d9295f90.mp4", thumbnailKey: "exercise-thumbnails/machine-preacher-curl/ce6306c9ec89dbc7c67056a02433d44be3e10a4b2f0a8f7ed22cb7774de226f5.jpg"
+                    videoKey: "exercise-videos/machine-preacher-curl/9dc95dd427f93a60b1a4497516e9b65cb5f870c06329ead6cc48e564d9295f90.mp4"
                   ),
                   WorkoutExercise(
                     id: "machine-full-body-workout-c-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -2033,7 +2033,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4", thumbnailKey: "exercise-thumbnails/cable-triceps-pressdown/0650feb680a5eafb976d388baf011a59569f0f3c166242e78a1bbda4d196822c.jpg"
+                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4"
                   )
               ]
             )
@@ -2056,7 +2056,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/pec-deck/2fb287e9c6469f05550060d3d4206569149ed66a7da935192a373ce188335632.mp4", thumbnailKey: "exercise-thumbnails/pec-deck/01b75d97954128c84e6b1a42d30bccad07964f60fb4d85b04e5e608746504e10.jpg"
+                    videoKey: "exercise-videos/pec-deck/2fb287e9c6469f05550060d3d4206569149ed66a7da935192a373ce188335632.mp4"
                   ),
                   WorkoutExercise(
                     id: "hit-upper-lower-rotation-chest-back-incline-machine-chest-press", exerciseKey: "incline-machine-chest-press",
@@ -2065,7 +2065,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/incline-machine-chest-press/29d938f513f04fb1b01b55da4e1b7272ef4889f10efedc11f9f13197f5abad72.mp4", thumbnailKey: "exercise-thumbnails/incline-machine-chest-press/74ae6090267a19966b0dbc4934930c989a711cd04083e1e41816d31d748b1d1b.jpg"
+                    videoKey: "exercise-videos/incline-machine-chest-press/29d938f513f04fb1b01b55da4e1b7272ef4889f10efedc11f9f13197f5abad72.mp4"
                   ),
                   WorkoutExercise(
                     id: "hit-upper-lower-rotation-chest-back-conventional-deadlift", exerciseKey: "conventional-deadlift",
@@ -2074,7 +2074,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop near failure while you can still maintain your technique.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
-                    videoKey: "exercise-videos/conventional-deadlift/e3755d12c83d309ff27ff7366114145d796e0652ba25c0bddc00d51f2b5028d8.mp4", thumbnailKey: "exercise-thumbnails/conventional-deadlift/178047ff64764a88c1b248636f4a6a7feca3883b710ac6426dea1c1860f37629.jpg"
+                    videoKey: "exercise-videos/conventional-deadlift/e3755d12c83d309ff27ff7366114145d796e0652ba25c0bddc00d51f2b5028d8.mp4"
                   )
               ], supersets: [
                 SupersetPair(firstSlotID: "hit-upper-lower-rotation-chest-back-pec-deck", secondSlotID: "hit-upper-lower-rotation-chest-back-incline-machine-chest-press")
@@ -2092,7 +2092,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4", thumbnailKey: "exercise-thumbnails/leg-extension/42c8c289b46712c672c3756db0253bf8dcc0866be7ab6c0aef299c66c5f15c0d.jpg"
+                    videoKey: "exercise-videos/leg-extension/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4"
                   ),
                   WorkoutExercise(
                     id: "hit-upper-lower-rotation-legs-leg-press", exerciseKey: "leg-press",
@@ -2101,7 +2101,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4", thumbnailKey: "exercise-thumbnails/leg-press/0ba95cd7c45717c24a69a56894e1abcdbb644103f4df22158592b5778262ad19.jpg"
+                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4"
                   ),
                   WorkoutExercise(
                     id: "hit-upper-lower-rotation-legs-standing-calf-raise", exerciseKey: "standing-calf-raise",
@@ -2110,7 +2110,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/standing-calf-raise/2fd0b65883a24fd9531da57837a470e5e652b8dd19554fac016b95917f759408.mp4", thumbnailKey: "exercise-thumbnails/standing-calf-raise/44e210bc6df66a63f7370650b5fdbb79a23ec7db4485862733dd94e09e33892a.jpg"
+                    videoKey: "exercise-videos/standing-calf-raise/2fd0b65883a24fd9531da57837a470e5e652b8dd19554fac016b95917f759408.mp4"
                   )
               ], supersets: [
                 SupersetPair(firstSlotID: "hit-upper-lower-rotation-legs-leg-extension", secondSlotID: "hit-upper-lower-rotation-legs-leg-press")
@@ -2128,7 +2128,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-lateral-raise/6c5a45038bd61fb22911acc32cb4c23dce8e72f6f123ee7378cda07a5bb3742b.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-lateral-raise/6a67758653ca4779d6b16aa812b87dcf845eaa2e17db441570945e28b7401733.jpg"
+                    videoKey: "exercise-videos/dumbbell-lateral-raise/6c5a45038bd61fb22911acc32cb4c23dce8e72f6f123ee7378cda07a5bb3742b.mp4"
                   ),
                   WorkoutExercise(
                     id: "hit-upper-lower-rotation-delts-arms-dumbbell-rear-delt-raise", exerciseKey: "dumbbell-rear-delt-raise",
@@ -2137,7 +2137,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-rear-delt-raise/be3f220fcc65dc8f97035beffedcfd63fc20bd83a8c593ff881f2f06818b8ff6.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-rear-delt-raise/509fde621dad3706cc4de1d89c26c518325e446a7711078e11a3d836cd05ffa2.jpg"
+                    videoKey: "exercise-videos/dumbbell-rear-delt-raise/be3f220fcc65dc8f97035beffedcfd63fc20bd83a8c593ff881f2f06818b8ff6.mp4"
                   ),
                   WorkoutExercise(
                     id: "hit-upper-lower-rotation-delts-arms-barbell-curl", exerciseKey: "barbell-curl",
@@ -2146,7 +2146,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4", thumbnailKey: "exercise-thumbnails/barbell-curl/cec229e2e8b3a786952aa493dae8c48e67ec77ee8df8c4c8e9f77d5f44b29aa0.jpg"
+                    videoKey: "exercise-videos/barbell-curl/5182a7ecb9d5062b3a1007e4d86ac458ca039b4defba84b485dea0b76bcb8819.mp4"
                   ),
                   WorkoutExercise(
                     id: "hit-upper-lower-rotation-delts-arms-cable-triceps-pressdown", exerciseKey: "cable-triceps-pressdown",
@@ -2155,7 +2155,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4", thumbnailKey: "exercise-thumbnails/cable-triceps-pressdown/0650feb680a5eafb976d388baf011a59569f0f3c166242e78a1bbda4d196822c.jpg"
+                    videoKey: "exercise-videos/cable-triceps-pressdown/3ca5201d189e26f49d7c884c3d6f570d3defffc1be08ae5e18547ff596c632b3.mp4"
                   ),
                   WorkoutExercise(
                     id: "hit-upper-lower-rotation-delts-arms-dip", exerciseKey: "dip",
@@ -2164,7 +2164,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when another full rep would require losing control or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 3, maximum: 5, scope: .reps),
-                    videoKey: "exercise-videos/dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4", thumbnailKey: "exercise-thumbnails/dip/9b4d90a765d1aaf6d22516366826804cc6210d70d7e4f1da318073c9a0640609.jpg"
+                    videoKey: "exercise-videos/dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   )
               ], supersets: [
                 SupersetPair(firstSlotID: "hit-upper-lower-rotation-delts-arms-cable-triceps-pressdown", secondSlotID: "hit-upper-lower-rotation-delts-arms-dip")
@@ -2182,7 +2182,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "End the hold when you can no longer maintain the position with control, then lower the pad slowly.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 1, maximum: 1, scope: .reps),
-                    videoKey: "exercise-videos/leg-extension-static-hold/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4", thumbnailKey: "exercise-thumbnails/leg-extension-static-hold/42c8c289b46712c672c3756db0253bf8dcc0866be7ab6c0aef299c66c5f15c0d.jpg"
+                    videoKey: "exercise-videos/leg-extension-static-hold/5476a873951705a1e47fcaa82132b30a97b2766fe66848b738d6d8d90aa4af54.mp4"
                   ),
                   WorkoutExercise(
                     id: "hit-upper-lower-rotation-legs-advanced-smith-machine-squat", exerciseKey: "smith-machine-squat",
@@ -2191,7 +2191,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 8, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/smith-machine-squat/00264c31ef17edc34a11b64e816fe74958106bcb78fb727b9cdff58ca3c35cbe.mp4", thumbnailKey: "exercise-thumbnails/smith-machine-squat/7501bcc711160a7f82604fb5ff8ef08d22782f255659cfaca44715f948ce4eff.jpg"
+                    videoKey: "exercise-videos/smith-machine-squat/00264c31ef17edc34a11b64e816fe74958106bcb78fb727b9cdff58ca3c35cbe.mp4"
                   ),
                   WorkoutExercise(
                     id: "hit-upper-lower-rotation-legs-advanced-standing-calf-raise", exerciseKey: "standing-calf-raise",
@@ -2200,7 +2200,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/standing-calf-raise/2fd0b65883a24fd9531da57837a470e5e652b8dd19554fac016b95917f759408.mp4", thumbnailKey: "exercise-thumbnails/standing-calf-raise/44e210bc6df66a63f7370650b5fdbb79a23ec7db4485862733dd94e09e33892a.jpg"
+                    videoKey: "exercise-videos/standing-calf-raise/2fd0b65883a24fd9531da57837a470e5e652b8dd19554fac016b95917f759408.mp4"
                   )
               ], supersets: [
                 SupersetPair(firstSlotID: "hit-upper-lower-rotation-legs-advanced-leg-extension-static-hold", secondSlotID: "hit-upper-lower-rotation-legs-advanced-smith-machine-squat")
@@ -2224,7 +2224,16 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 5, maximum: 8, scope: .reps),
-                    videoKey: "exercise-videos/conventional-deadlift/e3755d12c83d309ff27ff7366114145d796e0652ba25c0bddc00d51f2b5028d8.mp4", thumbnailKey: "exercise-thumbnails/conventional-deadlift/178047ff64764a88c1b248636f4a6a7feca3883b710ac6426dea1c1860f37629.jpg"
+                    videoKey: "exercise-videos/conventional-deadlift/e3755d12c83d309ff27ff7366114145d796e0652ba25c0bddc00d51f2b5028d8.mp4"
+                  ),
+                  WorkoutExercise(
+                    id: "slot-8ed3905efa0942a6b8fcb17d6bd5ca02", exerciseKey: "weighted-chin-up",
+                    name: "Weighted Chin-Up", repTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+                    instructions: "Reach up and grip the bar with palms facing you, hands about shoulder-width apart.\nHang at full arm extension with the shoulders pulled down away from the ears and the core braced.\nPull yourself up by driving the elbows down toward your ribs, leading with the chest.\nContinue the pull until your chin clears the bar and your upper chest is close to the bar.\nPause for a beat at the top, squeezing the back and biceps without swinging.\nLower yourself slowly to a full hang over 2 to 3 seconds, then repeat for reps.",
+                    stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
+                    warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
+                    restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
+                    videoKey: "exercise-videos/weighted-chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
                   ),
                   WorkoutExercise(
                     id: "heavy-upper-mass-back-traps-neck-dumbbell-shrug", exerciseKey: "dumbbell-shrug",
@@ -2233,7 +2242,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-shrug/0d6d0c4c077491fdf3c4db8ed83fa5fa1a5648d038ef56e60b8a206458fd510d.jpg"
+                    videoKey: "exercise-videos/dumbbell-shrug/5aac32060b66791057209ed8ddf39e90495f2495b1f05da26f8bb16457865fb3.mp4"
                   ),
                   WorkoutExercise(
                     id: "heavy-upper-mass-back-traps-neck-chest-supported-machine-row", exerciseKey: "chest-supported-machine-row",
@@ -2242,7 +2251,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 150, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4", thumbnailKey: "exercise-thumbnails/chest-supported-machine-row/9809800d862e52788784518c642733fa3b9af77d7536a24f0af064ba1d80cd12.jpg"
+                    videoKey: "exercise-videos/chest-supported-machine-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4"
                   ),
                   WorkoutExercise(
                     id: "heavy-upper-mass-back-traps-neck-neck-extension", exerciseKey: "neck-extension",
@@ -2251,7 +2260,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/neck-extension/df3967efbd0305ee858ee5939c45fd42bd4a5dd89f23a93e809c9b6741f34ed3.mp4", thumbnailKey: "exercise-thumbnails/neck-extension/edad5a886ffdc19677eb40f81be2586a7120befa4b4ef4818e49422b109fa70f.jpg"
+                    videoKey: "exercise-videos/neck-extension/df3967efbd0305ee858ee5939c45fd42bd4a5dd89f23a93e809c9b6741f34ed3.mp4"
                   ),
                   WorkoutExercise(
                     id: "heavy-upper-mass-back-traps-neck-neck-flexion", exerciseKey: "neck-flexion",
@@ -2260,7 +2269,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/neck-flexion/8226ed40c29ac78a20d2579377b5d2c013b1aa18c2967e69e459f8834afadc08.mp4", thumbnailKey: "exercise-thumbnails/neck-flexion/3675e536712da49bc5fa115860a4c1ed5047cdfde9c865537cd40adf5ca74a34.jpg"
+                    videoKey: "exercise-videos/neck-flexion/8226ed40c29ac78a20d2579377b5d2c013b1aa18c2967e69e459f8834afadc08.mp4"
                   )
               ]
             ),
@@ -2275,7 +2284,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 12, maximum: 20, scope: .reps),
-                    videoKey: "exercise-videos/dumbbell-lateral-raise/6c5a45038bd61fb22911acc32cb4c23dce8e72f6f123ee7378cda07a5bb3742b.mp4", thumbnailKey: "exercise-thumbnails/dumbbell-lateral-raise/6a67758653ca4779d6b16aa812b87dcf845eaa2e17db441570945e28b7401733.jpg"
+                    videoKey: "exercise-videos/dumbbell-lateral-raise/6c5a45038bd61fb22911acc32cb4c23dce8e72f6f123ee7378cda07a5bb3742b.mp4"
                   ),
                   WorkoutExercise(
                     id: "heavy-upper-mass-shoulders-chest-arms-incline-machine-chest-press", exerciseKey: "incline-machine-chest-press",
@@ -2284,7 +2293,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/incline-machine-chest-press/29d938f513f04fb1b01b55da4e1b7272ef4889f10efedc11f9f13197f5abad72.mp4", thumbnailKey: "exercise-thumbnails/incline-machine-chest-press/74ae6090267a19966b0dbc4934930c989a711cd04083e1e41816d31d748b1d1b.jpg"
+                    videoKey: "exercise-videos/incline-machine-chest-press/29d938f513f04fb1b01b55da4e1b7272ef4889f10efedc11f9f13197f5abad72.mp4"
                   ),
                   WorkoutExercise(
                     id: "heavy-upper-mass-shoulders-chest-arms-weighted-dip", exerciseKey: "weighted-dip",
@@ -2293,7 +2302,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 180, defaultRepTarget: RepTarget(minimum: 6, maximum: 10, scope: .reps),
-                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4", thumbnailKey: "exercise-thumbnails/weighted-dip/9b4d90a765d1aaf6d22516366826804cc6210d70d7e4f1da318073c9a0640609.jpg"
+                    videoKey: "exercise-videos/weighted-dip/a1cb82b9e6bdddaee5f5389639b0aec4f5502e958f885078e7cbf1539b7b1f69.mp4"
                   ),
                   WorkoutExercise(
                     id: "heavy-upper-mass-shoulders-chest-arms-hammer-curl", exerciseKey: "hammer-curl",
@@ -2302,7 +2311,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/hammer-curl/25bbab701291e066a0f1cd5191316e88d35c57e08a2e13b256b9272457aec36a.mp4", thumbnailKey: "exercise-thumbnails/hammer-curl/0f4e4b9598fc93d002f5006a36a28ec597bac9822f941d33c1001f5cae58a5c1.jpg"
+                    videoKey: "exercise-videos/hammer-curl/25bbab701291e066a0f1cd5191316e88d35c57e08a2e13b256b9272457aec36a.mp4"
                   ),
                   WorkoutExercise(
                     id: "heavy-upper-mass-shoulders-chest-arms-leg-press", exerciseKey: "leg-press",
@@ -2311,7 +2320,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 210, defaultRepTarget: RepTarget(minimum: 8, maximum: 12, scope: .reps),
-                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4", thumbnailKey: "exercise-thumbnails/leg-press/0ba95cd7c45717c24a69a56894e1abcdbb644103f4df22158592b5778262ad19.jpg"
+                    videoKey: "exercise-videos/leg-press/95cd34a4dfde56ad6a66ed5ea4ef367201092f60acbb7b532dae3397cbd78513.mp4"
                   ),
                   WorkoutExercise(
                     id: "heavy-upper-mass-shoulders-chest-arms-hanging-knee-raise", exerciseKey: "hanging-knee-raise",
@@ -2320,7 +2329,7 @@ extension ProgramCatalog {
                     stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
                     warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
                     restSeconds: 120, defaultRepTarget: RepTarget(minimum: 10, maximum: 15, scope: .reps),
-                    videoKey: "exercise-videos/hanging-knee-raise/c2324a35942040eef1853c093ce0bc243806aad723dcbbc09807b212566e8ad9.mp4", thumbnailKey: "exercise-thumbnails/hanging-knee-raise/7fc08a1b00df13ddb67e524bbb4a74bd847fc2ffea2984bbcc9ef523db0b79c4.jpg"
+                    videoKey: "exercise-videos/hanging-knee-raise/c2324a35942040eef1853c093ce0bc243806aad723dcbbc09807b212566e8ad9.mp4"
                   )
               ]
             )
@@ -2335,8 +2344,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a dumbbell in each hand, arms hanging, palms facing your thighs.\nSet a slight bend in both elbows so the biceps stay under tension at the bottom.\nKeep the torso still and pin both elbows to your sides.\nCurl one dumbbell toward the shoulder, keeping the palm facing in the whole way.\nSqueeze at the top, then lower that dumbbell until the arm is almost straight.\nCurl the other arm the same way and keep alternating for the set.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/alternating-dumbbell-hammer-curl/fe16c89d41cb4f88494be583222743899dec121c2c694d5f1be10b955a9d7cc4.mp4",
-      thumbnailKey: "exercise-thumbnails/alternating-dumbbell-hammer-curl/b12391365d6925be4c87fbaf6f23677fc9778f3bcd677e5580262dc54a3d82ec.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/alternating-dumbbell-hammer-curl/fe16c89d41cb4f88494be583222743899dec121c2c694d5f1be10b955a9d7cc4.mp4"
     ),
     WorkoutExercise(
       id: "archer-push-up", name: "Archer Push-Up",
@@ -2344,8 +2352,7 @@ extension ProgramCatalog {
       instructions: "Set up in a push-up position with the hands well outside shoulder width and the body in a straight line.\nBrace the core and squeeze the glutes so the hips stay level.\nBend one elbow and shift your weight toward that hand, keeping the far arm long and nearly straight.\nLower until the chest on the working side is close to the floor.\nPress back through the working hand until both arms are straight and the hips are still level.\nRepeat toward the other side, alternating for the set.\n\nLog zero added weight.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/archer-push-up/0861a895ec6b288745c4ed31498dd94b1ee18bb4a0a4fadda0c673cbe32c6025.mp4",
-      thumbnailKey: "exercise-thumbnails/archer-push-up/f778cde9c2731a8406824d4dad5ec849764357b7f97a855309f475208f1bd37f.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/archer-push-up/0861a895ec6b288745c4ed31498dd94b1ee18bb4a0a4fadda0c673cbe32c6025.mp4"
     ),
     WorkoutExercise(
       id: "arm-circles", name: "Arm Circles",
@@ -2353,8 +2360,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with the feet hip-width apart and both arms hanging relaxed at your sides.\nKeep the ribs down, the shoulders away from the ears, and the elbows long but not locked.\nSweep both arms out to the sides and overhead, then bring them down in front to your thighs.\nMake each circle smooth and as large as the shoulders allow without shrugging.\nAfter the planned number of forward circles, reverse the path and circle backward.\nFinish with the arms hanging at the sides, then step out of the stance.\n\nCount each circle as one rep.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/arm-circles/efeab8140ebf7bef6196776dcc31f11672e06d7965d7b71470c4cae37e996113.mp4",
-      thumbnailKey: "exercise-thumbnails/arm-circles/d1b9728d4ef5a1f89f655fa65e64a037a5b8078497aa688005e02d33ffcc88de.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/arm-circles/efeab8140ebf7bef6196776dcc31f11672e06d7965d7b71470c4cae37e996113.mp4"
     ),
     WorkoutExercise(
       id: "arnold-press", name: "Arnold Press",
@@ -2362,8 +2368,7 @@ extension ProgramCatalog {
       instructions: "Set an adjustable bench upright and sit with your back flat against the pad.\nBring two dumbbells to shoulder height with your palms turned toward your face and your elbows in front of you.\nBrace your core and keep your ribs down before the first rep.\nPress the dumbbells overhead while rotating your forearms so the palms finish facing forward.\nStop just short of locking the elbows and hold the top position briefly.\nReverse the rotation as you lower the dumbbells back to the start.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/arnold-press/7f5c79d59be93717de12ce76a0dae58405d99560c4af940c32c8e8e5b4fe5ab7.mp4",
-      thumbnailKey: "exercise-thumbnails/arnold-press/c8cb8d281a4cdc86461b74c5847289034132a5267a493d80ff448a734053a76b.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/arnold-press/7f5c79d59be93717de12ce76a0dae58405d99560c4af940c32c8e8e5b4fe5ab7.mp4"
     ),
     WorkoutExercise(
       id: "assisted-pistol-squat", name: "Assisted Pistol Squat",
@@ -2371,8 +2376,7 @@ extension ProgramCatalog {
       instructions: "Stand tall on one leg facing a sturdy vertical pole, with the free leg extended forward and the toes pulled up.\nGrip the pole at about chest height with both hands, using it only as light balance.\nKeep the standing heel down and the chest tall as you sit the hips back and bend the standing knee.\nLower until the hips are about level with the standing knee.\nDrive through the standing foot to stand back up without yanking on the pole.\nFinish tall on the same leg, then switch sides after the set.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/assisted-pistol-squat/c119497197d9550c8614122cc9dac23214f1e967cc2eccc330ba3b1d3383e300.mp4",
-      thumbnailKey: "exercise-thumbnails/assisted-pistol-squat/1f76e34bc381aa3e5042d3374763947f7f72929dbd2198d1d4e37658075e1109.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/assisted-pistol-squat/c119497197d9550c8614122cc9dac23214f1e967cc2eccc330ba3b1d3383e300.mp4"
     ),
     WorkoutExercise(
       id: "b-stance-hip-thrust", name: "B-Stance Hip Thrust",
@@ -2380,8 +2384,7 @@ extension ProgramCatalog {
       instructions: "Rest your upper back against the long edge of a bench with your hips suspended in front of it.\nPlant one foot flat with the shin vertical directly under the knee.\nSlide the other foot forward until only its heel rests on the floor.\nBrace your abdominals and draw your ribs down toward your hips.\nDrive through the working heel until your torso is parallel with the floor.\nLower under control, keeping your hips well above the floor, then repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/b-stance-hip-thrust/4cd8f51b23a65e18777fddf22782a3729cb51559780eb4515f0f2d3b756af4d5.mp4",
-      thumbnailKey: "exercise-thumbnails/b-stance-hip-thrust/69a840c6c6e6891f560d4be19ed0ef4fd46682b5b5ff162bd77123271f3afd4a.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/b-stance-hip-thrust/4cd8f51b23a65e18777fddf22782a3729cb51559780eb4515f0f2d3b756af4d5.mp4"
     ),
     WorkoutExercise(
       id: "backstroke-swim", name: "Backstroke",
@@ -2389,8 +2392,7 @@ extension ProgramCatalog {
       instructions: "Float face up with your body flat, ears in the water and eyes looking up.\nHold a long body line with hips near the surface and a steady flutter kick.\nEnter one arm overhead with the little finger first and the palm turned out.\nRoll your shoulders and hips toward the entering arm so the back muscles can pull.\nBend your elbow after entry to catch the water, then press toward your feet and finish with your hand by your hip.\nRecover that arm straight over the surface as the other arm starts its pull.\n\nLog each timed swim or set distance as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/backstroke-swim/e5ae842a290ace7b3ce05a3a6aae47a33faa0964a624c9b3c238c57bcfc6e1e2.mp4",
-      thumbnailKey: "exercise-thumbnails/backstroke-swim/442966bd206b1b2bda50a8774b805142bec9ce8bda498615f1e8ca89537e4ba4.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/backstroke-swim/e5ae842a290ace7b3ce05a3a6aae47a33faa0964a624c9b3c238c57bcfc6e1e2.mp4"
     ),
     WorkoutExercise(
       id: "band-assisted-pull-up", name: "Band-Assisted Pull-Up",
@@ -2398,8 +2400,7 @@ extension ProgramCatalog {
       instructions: "Secure a looped resistance band around the center of the pull-up bar so a single loop hangs below it.\nStep both feet into the bottom of the band loop and keep your legs straight.\nGrip the bar with palms facing forward, hands slightly wider than your shoulders.\nBrace your core, squeeze your glutes and pull your shoulder blades down.\nDrive your elbows toward the floor to pull yourself up until your face reaches bar height.\nLower under control to a near-straight arm hang and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/band-assisted-pull-up/fcc9d90b136593faa0555c164c5e247a02d8f52d6a7b1cfa9a7f3e4147578ffb.mp4",
-      thumbnailKey: "exercise-thumbnails/band-assisted-pull-up/0fc37ee845c39e84b79ac87da4a1eaa93d07f016c276013868abe909ca713110.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/band-assisted-pull-up/fcc9d90b136593faa0555c164c5e247a02d8f52d6a7b1cfa9a7f3e4147578ffb.mp4"
     ),
     WorkoutExercise(
       id: "band-curl", name: "Band Curl",
@@ -2407,8 +2408,7 @@ extension ProgramCatalog {
       instructions: "Stand on the middle of the band with your feet shoulder-width apart, holding one handle in each hand at your sides.\nKeep your elbows tucked into your ribs and your palms facing forward at the bottom of the rep.\nCurl both hands up toward your shoulders by squeezing the biceps, keeping the elbows pinned in place.\nPause briefly at the top with the biceps fully contracted, feeling the band's tension at peak resistance.\nLower both handles back to your sides under control over about one second.\nRepeat for the prescribed reps, focusing on the squeeze at the top rather than the speed of the movement.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-curl/d14f689b38511359e6d761a581a1617529365d84f5b24145e702ff5d0865c677.mp4",
-      thumbnailKey: "exercise-thumbnails/band-curl/0e63ea70a806f8ac3f85fea1efb1f29dbade093be6d61b33c0319bdac1e84a1c.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-curl/d14f689b38511359e6d761a581a1617529365d84f5b24145e702ff5d0865c677.mp4"
     ),
     WorkoutExercise(
       id: "band-external-rotation", name: "Band External Rotation",
@@ -2416,8 +2416,7 @@ extension ProgramCatalog {
       instructions: "Stand upright and hold a resistance band between both hands at about elbow height.\nKeep both elbows near your ribs and rotate both forearms outward together.\nKeep both elbows bent at roughly ninety degrees and both shoulder blades set down and back.\nBrace your trunk and rotate both forearms outward away from the midline together without letting the elbows drift.\nPause for one second at the end range where the back of the shoulder is working.\nReturn both hands slowly to the start position against band tension, then repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-external-rotation/e275bd1d1950e73f467d12225ee2706113484a6ff2431a8756f123ceaf3b3a8b.mp4",
-      thumbnailKey: "exercise-thumbnails/band-external-rotation/0b77bf925ebd90c9d314ffa88365e5a40797918a0f7b0a858075d248bfbd4b31.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-external-rotation/e275bd1d1950e73f467d12225ee2706113484a6ff2431a8756f123ceaf3b3a8b.mp4"
     ),
     WorkoutExercise(
       id: "band-glute-bridge", name: "Banded Glute Bridge",
@@ -2425,8 +2424,7 @@ extension ProgramCatalog {
       instructions: "Loop a resistance band around both legs just above the knees.\nLie on your back with your knees bent and feet flat, hip width apart.\nSet your arms close alongside your torso and brace your abdominals.\nPress your heels down and lift your hips while pushing outward against the band.\nStop when your knees, hips and shoulders form a straight line, then squeeze the glutes.\nLower your hips back toward the floor under control and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/band-glute-bridge/6a67470f7da72ebb2716b7f8ee44181d346cb9782d06898a513ad2d7f1d4d358.mp4",
-      thumbnailKey: "exercise-thumbnails/band-glute-bridge/235ed1b5daf3e07fef51595afe92caa424e42361a27ebe5eaa46af4535ef33c1.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/band-glute-bridge/6a67470f7da72ebb2716b7f8ee44181d346cb9782d06898a513ad2d7f1d4d358.mp4"
     ),
     WorkoutExercise(
       id: "band-good-morning", name: "Band Good Morning",
@@ -2434,8 +2432,7 @@ extension ProgramCatalog {
       instructions: "Stand on the middle of a resistance band with the feet about hip-width apart.\nLoop the other end of the band over the neck and upper shoulders, then grip the strands with both hands low in front of the thighs.\nPull up slightly on the band so it does not dig into the neck, then brace the trunk.\nUnlock the knees and hinge the hips back, bowing the torso forward with a flat back.\nStop when the torso is close to parallel, or wherever a neutral spine can still be held.\nDrive through the whole foot and extend the hips back to standing without hyperextending at the top.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-good-morning/a1b48b59f71a84d21be0173d831ed2fd7bb19f8aeeed9136e31619853f51dc27.mp4",
-      thumbnailKey: "exercise-thumbnails/band-good-morning/1b27dcd8d9bbf62b3875ea2ff6deb3d88488e6d053a5bf086718f8988ec1c28b.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-good-morning/a1b48b59f71a84d21be0173d831ed2fd7bb19f8aeeed9136e31619853f51dc27.mp4"
     ),
     WorkoutExercise(
       id: "band-high-face-pull", name: "Band High Face Pull",
@@ -2443,8 +2440,7 @@ extension ProgramCatalog {
       instructions: "Anchor a band above head height and grip both ends with your palms facing the floor.\nStep back until the band has tension at full arm extension and stand tall with your feet shoulder-width.\nPull both hands toward your face, leading with your elbows and keeping them at or above shoulder height.\nSqueeze your shoulder blades together at the end of the pull, feeling the rear delts and mid-back engage.\nSlowly return to the starting position over 2 to 3 seconds, keeping tension on the band the whole time.\nRepeat for the prescribed reps, prioritizing a clean squeeze over heavy band tension.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-high-face-pull/b8c9de018a920cd101246e7e01678cccf1a743f038d8e2a2b8d31b224dbbe60d.mp4",
-      thumbnailKey: "exercise-thumbnails/band-high-face-pull/8c45650cb7dfb1fc6b70e9e31c0670ce6221c5308a59694a0ee52bb0722ce90c.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-high-face-pull/b8c9de018a920cd101246e7e01678cccf1a743f038d8e2a2b8d31b224dbbe60d.mp4"
     ),
     WorkoutExercise(
       id: "band-hip-abduction", name: "Band Hip Abduction",
@@ -2452,8 +2448,7 @@ extension ProgramCatalog {
       instructions: "Anchor a resistance band low on a post and loop the other end around your working ankle.\nStand tall with feet hip-width apart and a slight bend in the knees, holding a post with the hand on your working side while your other hand hangs by your side.\nShift your weight onto your supporting leg and press your working leg straight out to the side against the band.\nPause briefly at the top of the lift, feeling the squeeze in the side of your working hip.\nLower the working leg back to the starting position with control, keeping tension on the band throughout.\nComplete the prescribed reps per side, alternating legs once the working glute is fully fatigued.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-hip-abduction/8cd5d017f9eae1903170e0b9b674da6345f56446e6a58c0cae60c64f8fd53967.mp4",
-      thumbnailKey: "exercise-thumbnails/band-hip-abduction/8e69f3e825b3a534905f477a79b1861e630cd45fce883b10c14935dba5c7e132.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-hip-abduction/8cd5d017f9eae1903170e0b9b674da6345f56446e6a58c0cae60c64f8fd53967.mp4"
     ),
     WorkoutExercise(
       id: "band-kneeling-pulldown", name: "Band Kneeling Pulldown",
@@ -2461,8 +2456,7 @@ extension ProgramCatalog {
       instructions: "Secure a loop band to a sturdy overhead anchor, such as the rack crossbar shown, and grip one strand in each hand.\nKneel down far enough that the band has tension at full arm extension, with arms reaching up and out.\nPull both elbows down and slightly back toward your ribs, leading with the elbows rather than the hands.\nSqueeze your shoulder blades down and together at the bottom, feeling the lats fully contract.\nSlowly return to the starting position over 2 to 3 seconds, fighting the band the whole way up.\nRepeat for the prescribed reps, prioritizing a strong lat squeeze at the bottom of every rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-kneeling-pulldown/cd15d7cb1f0937fa224eed6be320a544fab0424fc943493560b9fba74a8c12ad.mp4",
-      thumbnailKey: "exercise-thumbnails/band-kneeling-pulldown/865876a134ef1f3b8b907bd14370a3184a500c0f52f2ea4a7d7dbb7e9a0dd25a.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-kneeling-pulldown/cd15d7cb1f0937fa224eed6be320a544fab0424fc943493560b9fba74a8c12ad.mp4"
     ),
     WorkoutExercise(
       id: "band-lateral-raise", name: "Band Lateral Raise",
@@ -2470,8 +2464,7 @@ extension ProgramCatalog {
       instructions: "Stand on the middle of a band with feet shoulder-width apart, holding one handle in each hand at your sides.\nKeep a slight bend in your elbows and your palms facing your thighs at the start of the movement.\nKeep that bend as you lift both arms out to the sides until your hands reach shoulder height, leading with the elbows.\nPause briefly at the top, feeling the side delts squeeze under the band's peak tension.\nLower your arms back down with control over a 2 to 3 second eccentric, fighting the band the whole way.\nRepeat for the prescribed reps, prioritizing strict form over band tension.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-lateral-raise/78c23ba9f087a289aa6eca97a0cc80bd097fd49850ed7d534e32c4723a871fd0.mp4",
-      thumbnailKey: "exercise-thumbnails/band-lateral-raise/0cbaae1532e075e7ad2e7c4221db1403f81e31772636143ae3e1c51605bd7540.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-lateral-raise/78c23ba9f087a289aa6eca97a0cc80bd097fd49850ed7d534e32c4723a871fd0.mp4"
     ),
     WorkoutExercise(
       id: "band-leg-curl", name: "Band Leg Curl",
@@ -2479,8 +2472,7 @@ extension ProgramCatalog {
       instructions: "Anchor a resistance band to a low fixed point and loop the free end around both ankles.\nLie face down far enough from the anchor that the band is already under tension.\nBrace your abs and press your hips and thighs flat into the bench.\nCurl your heels toward your glutes by bending only at the knees.\nPause briefly at the top, then lower until the knees are almost straight.\nKeep the band taut through the whole set and repeat for reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-leg-curl/c20202266796598a9429f351ad62416dc18feefd250dd8cd5d51daac6fa48e17.mp4",
-      thumbnailKey: "exercise-thumbnails/band-leg-curl/7fe9991b0a30f5029977cf934c70b696d3a6ff5c6521f67d6df21616251ce126.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-leg-curl/c20202266796598a9429f351ad62416dc18feefd250dd8cd5d51daac6fa48e17.mp4"
     ),
     WorkoutExercise(
       id: "band-overhead-press", name: "Band Overhead Press",
@@ -2488,8 +2480,7 @@ extension ProgramCatalog {
       instructions: "Stand on the middle of a resistance band with your feet shoulder-width apart.\nTake a handle or the band itself in each hand and bring them to shoulder height with the palms facing forward.\nBrace your abs and squeeze your glutes so the ribs stay down.\nPress both hands overhead, raising your upper arms from your sides and straightening your elbows.\nFinish tall with your ears in line with your biceps.\nLower under control until your hands return to shoulder height.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-overhead-press/47909e61ccc04029986618e9382052c604cf2fb6938414a1ba08b2e223f7edbf.mp4",
-      thumbnailKey: "exercise-thumbnails/band-overhead-press/83ae76d53e139e363937895fa52362a57b994d31b0c95a972fb2b6029780b4b4.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-overhead-press/47909e61ccc04029986618e9382052c604cf2fb6938414a1ba08b2e223f7edbf.mp4"
     ),
     WorkoutExercise(
       id: "band-pallof-press", name: "Band Pallof Press",
@@ -2497,8 +2488,7 @@ extension ProgramCatalog {
       instructions: "Anchor a resistance band at chest height.\nStand side-on to the anchor and grip the band in both hands with your fingers laced.\nStep away until the band is under tension and set your feet about hip-width apart.\nPull the band in to the center of your chest and brace your abs hard.\nPress the band straight out and pause briefly without letting your torso turn.\nReturn the band to your chest under control, finish the set, then turn around and face the other way.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/band-pallof-press/f16b86b07796d26c3fb0d57acad3e93f5180b728ec5d18d7134d498be85c0d1b.mp4",
-      thumbnailKey: "exercise-thumbnails/band-pallof-press/bf94ab9141a15259c54faf73f77965e345e7c30189913568e4406261c68b59ac.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/band-pallof-press/f16b86b07796d26c3fb0d57acad3e93f5180b728ec5d18d7134d498be85c0d1b.mp4"
     ),
     WorkoutExercise(
       id: "band-pull-through", name: "Band Pull-Through",
@@ -2506,8 +2496,7 @@ extension ProgramCatalog {
       instructions: "Anchor a resistance band low on a squat rack or other solid post and face away from the anchor.\nStraddle the band, reach between your legs, and take the band in both hands.\nWalk forward until the band is taut, then set the feet about hip-width apart.\nPush the hips back and hinge forward with a flat back until the hands pass behind the legs.\nDrive the hips forward and squeeze the glutes to stand tall, keeping the arms straight.\nControl the return as the band pulls you back into the hinge, then repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-pull-through/e89ca5245cee6bfd3f7bc78a57c7cf33b766d24425e35f61c0bf883d72d41167.mp4",
-      thumbnailKey: "exercise-thumbnails/band-pull-through/d93eb6b13cfef89940b66c8c85b0ac3fff49248c3099f9d63b27925bcf03d107.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-pull-through/e89ca5245cee6bfd3f7bc78a57c7cf33b766d24425e35f61c0bf883d72d41167.mp4"
     ),
     WorkoutExercise(
       id: "band-pullover", name: "Band Pullover",
@@ -2515,8 +2504,7 @@ extension ProgramCatalog {
       instructions: "Anchor a band overhead and grip it with both hands, reaching your arms diagonally forward and upward toward the anchor.\nStep back until the band has tension with your arms extended toward the anchor, and hinge forward at your hips with knees slightly bent and feet shoulder-width.\nSweep your hands down in an arc toward the fronts of your upper thighs and let your elbows bend along the way.\nSqueeze your lats hard at the bottom, feeling the contraction across the sides of your back.\nSlowly return your arms overhead with control over 2 to 3 seconds, fighting the band the whole way up.\nRepeat for the prescribed reps, focusing on the lat stretch at the top and the squeeze at the bottom.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-pullover/60d039f7e4d52631e4b6c375317aa16534891c3b43b59abc65dcdbdedfcfb9ab.mp4",
-      thumbnailKey: "exercise-thumbnails/band-pullover/ab8eefe7170ab82d1bf87b78747ef63c0ac8aca94f2bb3c85f821616d2b7c841.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-pullover/60d039f7e4d52631e4b6c375317aa16534891c3b43b59abc65dcdbdedfcfb9ab.mp4"
     ),
     WorkoutExercise(
       id: "band-romanian-deadlift", name: "Band Romanian Deadlift",
@@ -2524,8 +2512,7 @@ extension ProgramCatalog {
       instructions: "Stand on the middle of a band with feet hip-width apart, holding one handle in each hand at your thighs.\nSoften your knees slightly and lock your spine in a neutral position with your chest up.\nPush your hips back and let the handles descend just in front of your thighs to about knee height, keeping your arms long.\nStop when you feel a strong stretch in your hamstrings — depth matters less than tension.\nDrive your hips forward to return to standing, squeezing your glutes at the top of the movement.\nRepeat for the prescribed reps, focusing on the hip-hinge pattern rather than band tension.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-romanian-deadlift/a981ed079dd0391dd7f208e463bba0f3792233e321f430559770b998bd6602ea.mp4",
-      thumbnailKey: "exercise-thumbnails/band-romanian-deadlift/daaaa8965c2ecd7f5a5bb82df55537d9c888c7c4435087a2039f07d381a661da.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-romanian-deadlift/a981ed079dd0391dd7f208e463bba0f3792233e321f430559770b998bd6602ea.mp4"
     ),
     WorkoutExercise(
       id: "band-row", name: "Band Row",
@@ -2533,8 +2520,7 @@ extension ProgramCatalog {
       instructions: "Anchor a band at chest height and grip both handles with arms straight out in front of you.\nStep back until the band has tension at full extension and stand tall with feet shoulder-width apart.\nPull both handles toward your ribs, keeping your elbows tucked close to your sides.\nSqueeze your shoulder blades together at the end of the pull, feeling the mid-back engage.\nSlowly return your hands forward over 2 to 3 seconds, fighting the band's pull the whole way.\nRepeat for the prescribed reps, prioritizing the squeeze at the back rather than the speed of the pull.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-row/3fcf8e7307c973f69c7411bc690f0c0b94fff8e5f77c7cb44d0406c400ee35a9.mp4",
-      thumbnailKey: "exercise-thumbnails/band-row/d1ca2649b983b36dda5f0a2e03eda491ac01675466d9a6f150b75958e0601b3d.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-row/3fcf8e7307c973f69c7411bc690f0c0b94fff8e5f77c7cb44d0406c400ee35a9.mp4"
     ),
     WorkoutExercise(
       id: "band-seated-pulldown", name: "Band Seated Pulldown",
@@ -2542,8 +2528,7 @@ extension ProgramCatalog {
       instructions: "Loop a band over a secure overhead bar and sit on the floor beneath it with your legs extended.\nReach up and grasp opposite sides of the looped band with arms extended overhead and palms facing inward.\nPull both elbows down toward your ribs, leading with the elbows rather than the hands.\nSqueeze your shoulder blades down and together at the bottom, fully contracting the lats.\nSlowly return your arms overhead with control over 2 to 3 seconds, keeping band tension throughout.\nRepeat for the prescribed reps, focusing on a clean lat squeeze at the bottom of every pull.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-seated-pulldown/3ee9008a3b794fa3edb5ca797f75272f11626941b59ecb79aa9e72accba11d9a.mp4",
-      thumbnailKey: "exercise-thumbnails/band-seated-pulldown/90c5639c1d862de969fa5d8838b2a794a87ecb82ce9d0514e778c52fb5b23c45.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-seated-pulldown/3ee9008a3b794fa3edb5ca797f75272f11626941b59ecb79aa9e72accba11d9a.mp4"
     ),
     WorkoutExercise(
       id: "band-shoulder-dislocate", name: "Band Shoulder Dislocate",
@@ -2551,8 +2536,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with the feet about shoulder-width apart and hold a light band in front of the thighs with a wide overhand grip.\nBrace the trunk and keep the ribs down so the lower back does not arch.\nKeep both arms straight and lift the band in an arc up and over the head.\nContinue the arc behind the body until the band reaches the lower back or the glutes, or stop at a pain-free end range.\nReverse the same path back overhead and down to the thighs.\nWiden the grip if the elbows start to bend, and only narrow it as mobility improves.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/band-shoulder-dislocate/d62dae0da10e1ab47fb41124e5b0e919044eb7485a781de42cc697e3cb5dcc4d.mp4",
-      thumbnailKey: "exercise-thumbnails/band-shoulder-dislocate/ee2301cfb3d7d3a1a16ec898b30d3d8a2d155b6cacd058e600562a3b60d456d9.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/band-shoulder-dislocate/d62dae0da10e1ab47fb41124e5b0e919044eb7485a781de42cc697e3cb5dcc4d.mp4"
     ),
     WorkoutExercise(
       id: "band-shrug", name: "Band Shrug",
@@ -2560,8 +2544,7 @@ extension ProgramCatalog {
       instructions: "Stand on the middle of a band with feet shoulder-width apart, holding one handle in each hand at your sides.\nStand tall with arms straight, shoulders relaxed down, and chin slightly tucked for a neutral neck.\nLift both shoulders straight up toward your ears, keeping your arms straight and elbows soft.\nPause briefly at the top, squeezing the upper traps under the band's peak tension.\nLower your shoulders back down with control over a 2 to 3 second eccentric, fighting the band.\nRepeat for the prescribed reps, focusing on the trap squeeze at the top rather than the speed.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-shrug/2aa6e563e77d97ba2e664f48f58ba829d4732acde6113c9d68ba014b8a4bec03.mp4",
-      thumbnailKey: "exercise-thumbnails/band-shrug/0eceb4c36ea67ec74eedf0a127cdda35b67b791e683b693247af923adeaf06f9.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-shrug/2aa6e563e77d97ba2e664f48f58ba829d4732acde6113c9d68ba014b8a4bec03.mp4"
     ),
     WorkoutExercise(
       id: "band-single-arm-lateral-raise", name: "Single-Arm Band Lateral Raise",
@@ -2569,8 +2552,7 @@ extension ProgramCatalog {
       instructions: "Stand with both feet on a handleless band and grip the free end directly in your working hand beside your thigh.\nPlant your feet shoulder-width apart, keeping a slight bend in your working elbow throughout.\nLift your working arm straight out to the side until your hand reaches shoulder height.\nPause briefly at the top, feeling the side delt squeeze under the band's peak tension.\nLower your arm back down with control over a 2 to 3 second eccentric, fighting the band the whole way.\nComplete the prescribed reps per arm, switching sides once the working delt is fully fatigued.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-single-arm-lateral-raise/8bf7ede495900f9f6b92fbed308ee6d20d467ddfaf64e62409ddba73b502fd27.mp4",
-      thumbnailKey: "exercise-thumbnails/band-single-arm-lateral-raise/afec87dcb2b0039db7c89fe1497f867e9ff6941904db8872ec71297b9e5a7408.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-single-arm-lateral-raise/8bf7ede495900f9f6b92fbed308ee6d20d467ddfaf64e62409ddba73b502fd27.mp4"
     ),
     WorkoutExercise(
       id: "band-squat", name: "Banded Squat",
@@ -2578,8 +2560,7 @@ extension ProgramCatalog {
       instructions: "Place a loop band around both legs just above the knees.\nStand with your feet about shoulder-width apart and your toes turned out slightly.\nBrace your abdominals and set your chest tall with your arms in front.\nPush your hips back and bend your knees while pressing outward against the band.\nLower until your thighs are roughly parallel with the floor.\nDrive through your whole foot to stand tall and repeat.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-squat/78b951133dc6f7222b1e31c707b9bc720388a0c0e867eb97a52b262975720246.mp4",
-      thumbnailKey: "exercise-thumbnails/band-squat/64fab162b1cdd0b7880a95a9f7708de87a3bfc57e4e924b7e1c72d57c67d09d4.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-squat/78b951133dc6f7222b1e31c707b9bc720388a0c0e867eb97a52b262975720246.mp4"
     ),
     WorkoutExercise(
       id: "band-straight-arm-pulldown", name: "Band Straight-Arm Pulldown",
@@ -2587,8 +2568,7 @@ extension ProgramCatalog {
       instructions: "Anchor a loop band high and stand facing the anchor with your feet about hip-width apart.\nHold one strand in each hand with the arms reaching forward and up, elbows nearly straight.\nHinge the hips slightly, pack the shoulders down, and brace the trunk.\nPull both hands down in an arc toward the hips by driving the upper arms back, without bending the elbows.\nPause when the hands reach the sides of the thighs and the lats are short.\nReturn your hands forward and up along the same path, keeping a firm grip on the loop band with both hands.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-straight-arm-pulldown/eb524c93026debd0c43ef02866d00e6f320a64fbac78f6a600242d57925bed91.mp4",
-      thumbnailKey: "exercise-thumbnails/band-straight-arm-pulldown/6861c68d364221c4347a890afb9329f533a8d68f8aa15c9935f5b36ff5cc3356.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-straight-arm-pulldown/eb524c93026debd0c43ef02866d00e6f320a64fbac78f6a600242d57925bed91.mp4"
     ),
     WorkoutExercise(
       id: "band-triceps-kickback", name: "Band Triceps Kickback",
@@ -2596,8 +2576,7 @@ extension ProgramCatalog {
       instructions: "Stand on the middle of a looped band with your feet hip-width apart and hold one end in each hand.\nHinge at the hips until your torso is inclined about 45 degrees above the floor, keeping a long spine.\nHold both upper arms beside and behind your torso, nearly horizontal, with your elbows bent past 90 degrees and your hands near your lower ribs.\nExtend both elbows until the arms are straight and the band is taut behind you.\nPause briefly at lockout without raising the upper arms or shrugging.\nBend the elbows under control back to the start and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/band-triceps-kickback/3ef946792c5bd2ac4b3bb1cbf19dd9a72abfa35370bd215fec792d081b5259f6.mp4",
-      thumbnailKey: "exercise-thumbnails/band-triceps-kickback/8f0a9a8e09bf8011b31143c9c998a1592069b50ae4d894223f2f8515219b9bfa.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/band-triceps-kickback/3ef946792c5bd2ac4b3bb1cbf19dd9a72abfa35370bd215fec792d081b5259f6.mp4"
     ),
     WorkoutExercise(
       id: "band-wood-chopper", name: "Band Woodchopper",
@@ -2605,8 +2584,7 @@ extension ProgramCatalog {
       instructions: "Anchor a band at shoulder height beside you and stand perpendicular to the anchor.\nGrip the handle with both hands and step away until the band has tension across your body.\nPull the handle across your body away from the anchor at chest-to-shoulder height, rotating through the torso.\nKeep both feet planted as you rotate through the trunk to load the obliques explosively.\nSlowly return to the starting position over 2 to 3 seconds, fighting the band's pull the whole way.\nComplete the prescribed reps per side, then switch the anchor and work the opposite direction.\n\nCount each side as one rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/band-wood-chopper/35fc5e9cbc6fc7746e5798e034dfbad78672dc9d2c3976e6764b9f8032040fd2.mp4",
-      thumbnailKey: "exercise-thumbnails/band-wood-chopper/3a7d0819ac2de579fb16b6ff34a71ea09c1f224f0c0a7488e20651d56e1184ad.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/band-wood-chopper/35fc5e9cbc6fc7746e5798e034dfbad78672dc9d2c3976e6764b9f8032040fd2.mp4"
     ),
     WorkoutExercise(
       id: "banded-ankle-dorsiflexion-mobilization", name: "Banded Ankle Mobilization",
@@ -2614,8 +2592,7 @@ extension ProgramCatalog {
       instructions: "Anchor a looped band low on a rack and step the working foot into it so the band sits below the ankle bones.\nPlace that foot flat on a low box with the heel down and the band pulling backward.\nSet the rear foot behind you in a split stance and rest the hands or forearm on the front thigh.\nDrive the front knee forward over the toes without lifting the heel.\nEase back until the shin is just past vertical, then repeat in a slow pumping rhythm.\nSwitch feet and match the same range on the other ankle.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/banded-ankle-dorsiflexion-mobilization/282c45af14bafdff87d291b1b16785cc5a64ba73460bbf3668ff7bbf63c114ad.mp4",
-      thumbnailKey: "exercise-thumbnails/banded-ankle-dorsiflexion-mobilization/8e6c15235b76f641248e128fb4cbb6d2f7c722aab9ab60d6120f8a8bfee39600.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/banded-ankle-dorsiflexion-mobilization/282c45af14bafdff87d291b1b16785cc5a64ba73460bbf3668ff7bbf63c114ad.mp4"
     ),
     WorkoutExercise(
       id: "banded-clamshell", name: "Banded Clamshell",
@@ -2623,8 +2600,7 @@ extension ProgramCatalog {
       instructions: "Loop a mini band around both thighs just above the knees.\nLie on your side with the hips, knees, and feet stacked and the knees bent about 90 degrees.\nRest the head on the bottom arm and place the top hand on the floor in front of the chest.\nKeeping the feet together, lift the top knee as high as you can without rolling the pelvis back.\nPause at the top, then lower the knee under control until it almost meets the bottom knee.\nFinish the set, then switch sides and match the same range.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/banded-clamshell/8bd22575aed60f3daf53b696056b9139da80165f388fd309bff04dc55a37d7b2.mp4",
-      thumbnailKey: "exercise-thumbnails/banded-clamshell/064f4384952c2e7ab864c8bd54e996e8035e68956c2ff0ea3ebf33e7e1f2c3ce.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/banded-clamshell/8bd22575aed60f3daf53b696056b9139da80165f388fd309bff04dc55a37d7b2.mp4"
     ),
     WorkoutExercise(
       id: "banded-eccentric-tibialis-raise", name: "Banded Eccentric Tibialis Raise",
@@ -2632,8 +2608,7 @@ extension ProgramCatalog {
       instructions: "Sit on the floor facing a secure low band anchor.\nLoop the band over the top of the working foot and extend that leg.\nKeep the extended heel just off the floor and sit far enough back to create light band tension.\nPull the toes toward the shin while keeping the knee still.\nLet the foot travel forward slowly against the pull of the band.\nRepeat the ankle movement while keeping the heel at a steady height just off the floor and the band in place.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/banded-eccentric-tibialis-raise/26466c5defe9352ea402b0cd3520767389f452380dd9c0ee8c3074139f611ddc.mp4",
-      thumbnailKey: "exercise-thumbnails/banded-eccentric-tibialis-raise/08586e288bf9f0ae29cc870218cc6d34033e9ba3eccd284e131ee23c93690c7b.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/banded-eccentric-tibialis-raise/26466c5defe9352ea402b0cd3520767389f452380dd9c0ee8c3074139f611ddc.mp4"
     ),
     WorkoutExercise(
       id: "banded-monster-walk", name: "Banded Monster Walk",
@@ -2641,8 +2616,7 @@ extension ProgramCatalog {
       instructions: "Loop a mini band around both ankles, just above the feet.\nDrop into a quarter squat with the hips back, knees out, and hands clasped in front of the chest.\nStep one foot diagonally forward and out, keeping tension in the band.\nBring the trailing foot forward without letting the feet snap together or cross.\nContinue forward for the planned number of steps.\nStay in the quarter squat for the whole set and keep the toes pointing forward.\n\nCount each step as one rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/banded-monster-walk/b67bd8516182f29ba7487cc5e7a5de94eb1393b7407c8a6ea5487060fd1888cc.mp4",
-      thumbnailKey: "exercise-thumbnails/banded-monster-walk/76c0c0d360169ba536c6e471350841f71dd1477cfae47061b7a4840de66ca77d.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/banded-monster-walk/b67bd8516182f29ba7487cc5e7a5de94eb1393b7407c8a6ea5487060fd1888cc.mp4"
     ),
     WorkoutExercise(
       id: "barbell-back-squat", name: "Barbell Back Squat",
@@ -2650,8 +2624,7 @@ extension ProgramCatalog {
       instructions: "Set the bar in a rack at about chest height and step under it to rack it across your upper back.\nGrip the bar slightly wider than shoulder width, brace your core, and step back from the rack.\nStand with feet shoulder-width apart, toes turned slightly out, and chest tall.\nPush your hips back and down, bending the knees to squat down until your thighs are approximately parallel to the floor.\nDrive through the full foot to stand back up, keeping the chest tall and bar path straight.\nLock out the hips and knees at the top, reset your breath and brace, and repeat for clean reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 180, videoKey: "exercise-videos/barbell-back-squat/75c7bc284dd51a4718333ed3795205870812cf45f91943c45c887b5e3f88f0f8.mp4",
-      thumbnailKey: "exercise-thumbnails/barbell-back-squat/73e1556b714364fd8ba4dc7701a4fa8078138adf3f83d8b47e1a4a6d4aabd115.jpg"
+      restSeconds: 180, videoKey: "exercise-videos/barbell-back-squat/75c7bc284dd51a4718333ed3795205870812cf45f91943c45c887b5e3f88f0f8.mp4"
     ),
     WorkoutExercise(
       id: "barbell-behind-the-back-shrug", name: "Barbell Behind-the-Back Shrug",
@@ -2659,8 +2632,7 @@ extension ProgramCatalog {
       instructions: "Stand upright with your feet flat on the floor, holding a loaded barbell just behind your hips.\nGrab the bar with an overhand grip slightly wider than shoulder width, palms facing back.\nHold the bar behind your hips with your arms straight, and keep your torso upright throughout the shrug.\nShrug both shoulders up toward your ears to lift the bar behind your hips.\nLower the shoulders back down with control over a 2-second eccentric, keeping the bar path stable.\nRepeat for the prescribed reps, focusing on lifting both shoulders toward the ears.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/barbell-behind-the-back-shrug/c76f275ab2e64e58118e4985a07b1fba01b7192e86d50cb2f1a28154d9f3144c.mp4",
-      thumbnailKey: "exercise-thumbnails/barbell-behind-the-back-shrug/4534e2dd1663fd6fe2981ee910cf240e977dabee80ea45cd22309f01673158f5.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/barbell-behind-the-back-shrug/c76f275ab2e64e58118e4985a07b1fba01b7192e86d50cb2f1a28154d9f3144c.mp4"
     ),
     WorkoutExercise(
       id: "barbell-bench-press", name: "Barbell Bench Press",
@@ -2668,8 +2640,7 @@ extension ProgramCatalog {
       instructions: "Lie on the bench with your eyes directly under the bar and your feet planted flat on the floor.\nPull your shoulder blades back and down into the bench to create a stable pressing platform.\nGrip the bar slightly wider than shoulder width with wrists stacked over elbows, then unrack and hold the bar above your chest.\nLower the bar slowly to your lower chest with elbows tracked at about 60 to 75 degrees from your torso.\nPause briefly with the bar touching the chest, keeping full-body tension and a tight upper back.\nDrive the bar back up explosively by pressing through the chest and triceps, stopping just short of locking your elbows.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 180, videoKey: "exercise-videos/barbell-bench-press/77a3246d4f62dc32dea9f014bb1a83cd75befc2992bed2ddc1b83b85690648eb.mp4",
-      thumbnailKey: "exercise-thumbnails/barbell-bench-press/1f059c9e230baeea74a2c82afe62f25ba3d1d226b58fe23c3685396acc62af26.jpg"
+      restSeconds: 180, videoKey: "exercise-videos/barbell-bench-press/77a3246d4f62dc32dea9f014bb1a83cd75befc2992bed2ddc1b83b85690648eb.mp4"
     ),
     WorkoutExercise(
       id: "barbell-landmine-row", name: "Single-Arm Landmine Row",
@@ -2677,8 +2648,7 @@ extension ProgramCatalog {
       instructions: "Wedge one end of a barbell into a landmine sleeve or a padded corner and load the free end.\nStraddle the barbell facing away from the pivot and hinge at the hips with a soft knee bend.\nGrip the shaft just behind the plates with one hand using a neutral grip and brace the opposite hand on the thigh.\nRow the elbow back and up until it is at or just past the midline of the torso.\nLower the sleeve under control until the arm is long, without rounding the back.\nFinish the set, then switch sides and match the same range.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/barbell-landmine-row/f99afc5ef7da4faa1ae964480b5bdb5b12c8ad5dc640e2a9daff333da9027d62.mp4",
-      thumbnailKey: "exercise-thumbnails/barbell-landmine-row/7c2f5a53d52a4cbbe163da7dfa43d1398c226b108287941599dd87b199eaec3e.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/barbell-landmine-row/f99afc5ef7da4faa1ae964480b5bdb5b12c8ad5dc640e2a9daff333da9027d62.mp4"
     ),
     WorkoutExercise(
       id: "barbell-overhead-press", name: "Barbell Overhead Press",
@@ -2686,8 +2656,7 @@ extension ProgramCatalog {
       instructions: "Stand with feet shoulder-width apart and rack the bar across the front of the shoulders just under the chin.\nGrip the bar slightly wider than shoulder width with the wrists stacked over the elbows.\nBrace your core, squeeze the glutes, and take a big breath to lock the torso in place.\nPress the bar straight up by pushing through the shoulders and triceps, moving your head back slightly.\nLock out the arms overhead with the bar over the middle of the foot and biceps near the ears.\nLower the bar back to the front of the shoulders under control, reset your breath, and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 180, videoKey: "exercise-videos/barbell-overhead-press/477a2447354786b19d17b971f2ae18e91fab7f84557591c77233016db741e003.mp4",
-      thumbnailKey: "exercise-thumbnails/barbell-overhead-press/907c01b258c934ed1e15e03d45019b6a1874db836ee6ce9fcc8ef9b50da6ca78.jpg"
+      restSeconds: 180, videoKey: "exercise-videos/barbell-overhead-press/477a2447354786b19d17b971f2ae18e91fab7f84557591c77233016db741e003.mp4"
     ),
     WorkoutExercise(
       id: "barbell-rack-pull", name: "Barbell Rack Pull",
@@ -2695,8 +2664,7 @@ extension ProgramCatalog {
       instructions: "Set the safety pins in a rack at about knee height and load the bar to your working weight.\nStand with feet hip-width apart, bar over mid-foot, and grip just outside the knees.\nPull the slack out of the bar, brace the core, and pull the chest up tall with a flat back.\nDrive the floor away with your legs while keeping the bar dragging close to your thighs.\nStand fully tall by squeezing the glutes and locking out the hips and knees together.\nLower the bar back to the pins under control, reset your breath, and repeat for clean reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 180, videoKey: "exercise-videos/barbell-rack-pull/26ab9e3fd10b3bb31a650154d6be5d130d1b0832dba76023e1c74da9e852e255.mp4",
-      thumbnailKey: "exercise-thumbnails/barbell-rack-pull/33060085769159b5515d7f58a68a7a7cbdc352c0a4deacdb8dfea9234e902b97.jpg"
+      restSeconds: 180, videoKey: "exercise-videos/barbell-rack-pull/26ab9e3fd10b3bb31a650154d6be5d130d1b0832dba76023e1c74da9e852e255.mp4"
     ),
     WorkoutExercise(
       id: "bear-crawl", name: "Bear Crawl",
@@ -2704,8 +2672,7 @@ extension ProgramCatalog {
       instructions: "Start on all fours with the wrists under the shoulders and the knees under the hips.\nTuck the toes, brace the trunk, and lift both knees several inches off the floor.\nKeep the back flat and the hips level with the shoulders.\nStep the working hand and opposite foot forward together a short, even distance.\nStep the other hand and its opposite foot forward next, keeping the knees hovering.\nContinue the contralateral crawl for the desired distance or time, then reverse.\n\nCount each step as one rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/bear-crawl/aba797e98e0de8df0129ab9b5ae5e424ad4b4a7b70147a291ffe3f760e49b017.mp4",
-      thumbnailKey: "exercise-thumbnails/bear-crawl/256308fdc5180ee9e783962184dd54df3cbb0d58a727ac60f622556b122c8f97.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/bear-crawl/aba797e98e0de8df0129ab9b5ae5e424ad4b4a7b70147a291ffe3f760e49b017.mp4"
     ),
     WorkoutExercise(
       id: "belt-squat", name: "Belt Squat",
@@ -2713,8 +2680,7 @@ extension ProgramCatalog {
       instructions: "Fasten the hip belt around your pelvis and attach it to the machine.\nStand on the platform so the attachment point sits directly between your feet.\nSet your feet at about shoulder width with the toes turned out slightly.\nTake the weight, release the safeties and hold the frame lightly for balance.\nLower your hips down and back until your thighs reach roughly parallel.\nDrive through your whole foot to stand tall and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/belt-squat/6f93369811c12e56e0ee90039601ae55a6ff88f0893a267d7c5cb955d98a7ce0.mp4",
-      thumbnailKey: "exercise-thumbnails/belt-squat/c7d0d2e08e5c1f7bd5bd3c536ca95476659f0a6dec08cfd33b0c2681f72a6b98.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/belt-squat/6f93369811c12e56e0ee90039601ae55a6ff88f0893a267d7c5cb955d98a7ce0.mp4"
     ),
     WorkoutExercise(
       id: "bench-dip", name: "Bench Dip",
@@ -2722,8 +2688,7 @@ extension ProgramCatalog {
       instructions: "Sit on the edge of a sturdy bench and grip the edge with hands just outside your hips.\nSlide your hips off the bench and walk your feet out so your weight is supported by your arms.\nLower your body slowly by bending your elbows straight back until your upper arms are roughly parallel to the floor.\nKeep your back close to the bench and your shoulders pulled down away from your ears the whole way.\nPause briefly at the bottom with the triceps loaded, then press through your palms back up to the start.\nFinish the press with your elbows still bent and your shoulders down, then repeat for the prescribed reps.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/bench-dip/cce076f8672f03f30cc3a52c2f679cb7d928fce8d8ba896422453504bbca959a.mp4",
-      thumbnailKey: "exercise-thumbnails/bench-dip/4efb0281c3527dd2af2a7a6c69d9e1ebaf4edfbfe65887729c3c0e74ae523a72.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/bench-dip/cce076f8672f03f30cc3a52c2f679cb7d928fce8d8ba896422453504bbca959a.mp4"
     ),
     WorkoutExercise(
       id: "bench-standing-barbell-row", name: "Bench-Standing Barbell Row",
@@ -2731,8 +2696,7 @@ extension ProgramCatalog {
       instructions: "Stand with both feet together on the short end of a flat bench, facing the long axis.\nHinge forward with a long spine and take an overhand grip on a barbell hanging below the shoulders.\nKeep the knees soft and the chest facing the floor.\nDrive the elbows back and row the bar to the lower abdomen or hip crease.\nLower the bar until the arms are straight, without standing up.\nRepeat, keeping the feet and bench still.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/bench-standing-barbell-row/0c006efc370f76dce85801fd5e0858f4c24aaab5e2265717873fa57181b49ab7.mp4",
-      thumbnailKey: "exercise-thumbnails/bench-standing-barbell-row/a605470d8e296018679840cb9da2fa307f4b4ec37247106db2f59705b77b31bb.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/bench-standing-barbell-row/0c006efc370f76dce85801fd5e0858f4c24aaab5e2265717873fa57181b49ab7.mp4"
     ),
     WorkoutExercise(
       id: "bent-knee-soleus-raise", name: "Bent-Knee Soleus Raise",
@@ -2740,8 +2704,7 @@ extension ProgramCatalog {
       instructions: "Stand on a low platform with the balls of both feet on the front edge and the heels free to hang.\nBend both knees slightly and hold that angle; do not squat deeper during the set.\nBrace the trunk, keep the hip angle steady, and let both arms hang with your hands beside your thighs.\nLower both overhanging heels back down until the feet are level with the top surface of the platform.\nPress through the balls of the feet and raise the heels as high as the ankles allow.\nPause briefly at the top, then lower under control and repeat without changing the knee bend.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/bent-knee-soleus-raise/ce0ef5900507953997e6b6b91d675f0b1819fb59fd8c6f027154465b43b91eaa.mp4",
-      thumbnailKey: "exercise-thumbnails/bent-knee-soleus-raise/d0ab61aadc94643c6c5d2608d79266d170118d2faf05abc38c62ad814815db16.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/bent-knee-soleus-raise/ce0ef5900507953997e6b6b91d675f0b1819fb59fd8c6f027154465b43b91eaa.mp4"
     ),
     WorkoutExercise(
       id: "bicycle-crunch", name: "Bicycle Crunch",
@@ -2749,8 +2712,7 @@ extension ProgramCatalog {
       instructions: "Lie face up with both hands behind the head.\nKeep the lower back on the floor and lift the head and upper shoulders only slightly.\nBrace your abs before you rotate.\nRotate the trunk and draw one knee in as the opposite elbow comes toward that knee.\nExtend the other leg long as you twist.\nReturn to tabletop with your hips and knees bent about 90 degrees before switching sides, and keep your hands light on your head.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/bicycle-crunch/43a64d9be5fd302e81329e15ed926164ba6db0ebab6cf8f993b6d9e2947e17b8.mp4",
-      thumbnailKey: "exercise-thumbnails/bicycle-crunch/58e007fbe6ec782b042b3ae600499d42f437f77b40fa95e83f53d21f992a12cd.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/bicycle-crunch/43a64d9be5fd302e81329e15ed926164ba6db0ebab6cf8f993b6d9e2947e17b8.mp4"
     ),
     WorkoutExercise(
       id: "bird-dog", name: "Bird Dog",
@@ -2758,8 +2720,7 @@ extension ProgramCatalog {
       instructions: "Kneel on the floor and set each hand below its shoulder and each knee below its hip.\nBrace your abdominals and set your spine flat with your neck in line with your back.\nReach one leg back and straighten the knee until the leg is roughly parallel to the floor.\nAt the same time reach the opposite arm forward to shoulder height, keeping the hips level.\nHold briefly while resisting any rotation through the pelvis.\nBend the working elbow beside your head and draw the opposite knee beneath your hip without touching down, then reach out again. Switch sides after the set.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/bird-dog/21246930f8c7cfa79180e929614880f0cc0db74f8c3fd6049b0e345f2a3f6225.mp4",
-      thumbnailKey: "exercise-thumbnails/bird-dog/84cf72b9273f815d864f0ce076060c3cb21dce417dffda8e4170bceb15d1efd5.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/bird-dog/21246930f8c7cfa79180e929614880f0cc0db74f8c3fd6049b0e345f2a3f6225.mp4"
     ),
     WorkoutExercise(
       id: "bodyweight-box-squat", name: "Bodyweight Box Squat",
@@ -2767,8 +2728,7 @@ extension ProgramCatalog {
       instructions: "Set a sturdy box behind you and stand in front of it with feet shoulder-width apart.\nClasp your hands together in front of your upper chest, keeping your elbows bent.\nSit your hips back as if reaching for the box, keeping your chest tall and your weight in your heels.\nLower under control until your glutes touch the box softly — do not crash down onto it.\nPause briefly on the box without losing core or leg tension, staying ready to drive back up.\nPush through the floor with both feet to stand back up tall, squeezing your glutes at the top.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/bodyweight-box-squat/18ef87ce3bd7472a07e5dd2aebec4051ae86849a6731fc34191cc504a0859341.mp4",
-      thumbnailKey: "exercise-thumbnails/bodyweight-box-squat/7873ec3b391ac7d836a2477229159e14878e3de9dc4c67191a2cbb7e09453b09.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/bodyweight-box-squat/18ef87ce3bd7472a07e5dd2aebec4051ae86849a6731fc34191cc504a0859341.mp4"
     ),
     WorkoutExercise(
       id: "bodyweight-jefferson-curl", name: "Bodyweight Jefferson Curl",
@@ -2776,8 +2736,7 @@ extension ProgramCatalog {
       instructions: "Stand tall on a flat surface with feet hip-width apart and arms hanging in front of your thighs.\nTuck your chin to your chest and start rolling down slowly, one vertebra at a time.\nContinue folding forward through the upper back, then mid-back, then lower back as you descend.\nLet your arms hang relaxed in front of your shins and reach for the floor without straining.\nPause briefly at the bottom, feeling the stretch through the entire back of the body.\nReverse the motion by rolling back up segment by segment until you stand fully tall again.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/bodyweight-jefferson-curl/fc813bd33c8315325c109d8f61ab55a850bf97fec188d8ac8ad66bece1b06c67.mp4",
-      thumbnailKey: "exercise-thumbnails/bodyweight-jefferson-curl/61bdfead65dedb832425e7394ffa4e8437bbb580fc2fee5b088740e3e96fef05.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/bodyweight-jefferson-curl/fc813bd33c8315325c109d8f61ab55a850bf97fec188d8ac8ad66bece1b06c67.mp4"
     ),
     WorkoutExercise(
       id: "bodyweight-russian-twist", name: "Russian Twist",
@@ -2785,8 +2744,7 @@ extension ProgramCatalog {
       instructions: "Sit on the floor with your knees bent and your feet flat on the ground in front of you.\nLean back slightly while keeping your chest lifted, and brace your core.\nLift your feet a few inches off the floor and balance on your sit bones with your shins sloping down toward your feet.\nHold your hands apart in front of your chest and rotate your torso to one side under control.\nKeep your hands near your chest throughout the twist, feeling the oblique on that side contract.\nRotate smoothly to the other side, alternating for the prescribed reps without dropping the feet.\n\nCount each side as one rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/bodyweight-russian-twist/c81f34cb74d57c51bda5d8b738feba8e716995392cdd2b7222a1312edbbc0332.mp4",
-      thumbnailKey: "exercise-thumbnails/bodyweight-russian-twist/6e36201fe5596fef1535e61e879ef6b86c5d6d50a58a91eed0bb5fd54819f337.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/bodyweight-russian-twist/c81f34cb74d57c51bda5d8b738feba8e716995392cdd2b7222a1312edbbc0332.mp4"
     ),
     WorkoutExercise(
       id: "bodyweight-squat", name: "Bodyweight Squat",
@@ -2794,8 +2752,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with feet shoulder-width apart and your toes pointed slightly outward.\nBrace your core, lift your chest, and clasp your hands in front of your upper chest with elbows bent.\nSit your hips back and down as if lowering into a chair, keeping your weight in your heels.\nLower until your thighs are at least parallel to the floor, with knees tracking over your toes.\nKeep your chest tall and your spine neutral throughout the descent — no rounding at the bottom.\nDrive through your heels to stand back up, squeezing your glutes hard at the top of the rep.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/bodyweight-squat/1f2f891baa50de252d9a265a5b1f06d72d0c0f4bfa379fb85293915b8d670e2b.mp4",
-      thumbnailKey: "exercise-thumbnails/bodyweight-squat/ff7064a0b9c54ceb47aa7d58319726f5c2ce4032ebdb8c8463f122308e3013dc.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/bodyweight-squat/1f2f891baa50de252d9a265a5b1f06d72d0c0f4bfa379fb85293915b8d670e2b.mp4"
     ),
     WorkoutExercise(
       id: "bounds", name: "Bounds",
@@ -2803,8 +2760,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with the feet side by side, about hip-width apart, and the arms relaxed.\nLean forward a little and load the lead leg without sitting into a deep squat.\nDrive that leg into the floor and bound diagonally forward toward the opposite side, cycling the other knee through.\nLand on the opposite foot on the ball of the foot, then bound again immediately.\nKeep the torso upright and the legs relatively long rather than tucking into a hop.\nContinue alternating legs for the desired distance or number of contacts.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/bounds/5d4975bd1ccb8c427b773e2fdd52e81da6e8641a0491ed0b047a0e2934a923a7.mp4",
-      thumbnailKey: "exercise-thumbnails/bounds/01867d16faff0535d65266134d462d1c7d4b26ff055cfe65ff871247f571e7c1.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/bounds/5d4975bd1ccb8c427b773e2fdd52e81da6e8641a0491ed0b047a0e2934a923a7.mp4"
     ),
     WorkoutExercise(
       id: "box-jump", name: "Box Jump",
@@ -2812,8 +2768,7 @@ extension ProgramCatalog {
       instructions: "Stand a comfortable distance in front of a sturdy box with feet shoulder-width apart.\nDrop into a quarter squat by sitting your hips back and swinging your arms behind you.\nExplode upward by driving through the floor and swinging your arms forward and up.\nPull your knees up underneath you in mid-air and aim to land softly on top of the box.\nLand in a soft quarter squat with both feet flat on the box and your chest tall.\nStand fully tall on top of the box. The clip shows a brief backward hop to the floor with one foot leading, followed by a reset on both feet.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/box-jump/ad8101ac4e0296e3d7e780c8af37edd4c009e6c37340669eb1e8f39bde779137.mp4",
-      thumbnailKey: "exercise-thumbnails/box-jump/b2284be34cbc3dd3f89aec164860ae1d88efebcf579cd6f2aa52e0e24aa941c1.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/box-jump/ad8101ac4e0296e3d7e780c8af37edd4c009e6c37340669eb1e8f39bde779137.mp4"
     ),
     WorkoutExercise(
       id: "breaststroke-swim", name: "Breaststroke",
@@ -2821,8 +2776,7 @@ extension ProgramCatalog {
       instructions: "Float face down with your body straight and arms extended in front of you.\nSweep both hands outward then back toward the midline in a circle, keeping the elbows high.\nLift your head and shoulders to inhale as the arms complete the pull.\nRecover the hands together ahead of your shoulders, then shoot them forward.\nDraw your heels toward your seat, turn your feet out and whip them back together.\nHold the streamlined glide until speed drops, then start the next cycle.\n\nLog each timed swim or set distance as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/breaststroke-swim/86c21a2a5974cdf5615ad8732970560408141e0cc152304f96f78ab50a6dc6b0.mp4",
-      thumbnailKey: "exercise-thumbnails/breaststroke-swim/1c8ffc9e40aaf66c9cfa5066578f1ff0316e8d5dbdfa038405d24a875acfe661.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/breaststroke-swim/86c21a2a5974cdf5615ad8732970560408141e0cc152304f96f78ab50a6dc6b0.mp4"
     ),
     WorkoutExercise(
       id: "broad-jump", name: "Broad Jump",
@@ -2830,8 +2784,7 @@ extension ProgramCatalog {
       instructions: "Stand with the feet about shoulder-width apart and the toes just behind a start line.\nSwing both arms back as you hinge the hips and bend the knees to load the legs.\nDrive the arms forward and extend the hips, knees, and ankles to jump out, not just up.\nBring both feet forward in the air so they contact the floor ahead of your hips, then flex the hips and knees to absorb the landing.\nLand on both feet with the knees and hips bent, and absorb the impact quietly.\nReset the stance before the next jump; do not bounce immediately into another max effort.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/broad-jump/93d4a8b7af23ddd6c3a0ae8018194a70afb5905efb80d4b165efe4cc36313d41.mp4",
-      thumbnailKey: "exercise-thumbnails/broad-jump/f23bc4bb803303afadbcca251d5aa696f5ef418c115a9f667832e00f68ea8713.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/broad-jump/93d4a8b7af23ddd6c3a0ae8018194a70afb5905efb80d4b165efe4cc36313d41.mp4"
     ),
     WorkoutExercise(
       id: "burpee", name: "Burpee",
@@ -2839,8 +2792,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with feet shoulder-width apart, arms relaxed at your sides, and core braced.\nBend at the hips and knees and place both palms on the floor ahead of your feet.\nSend your feet back in quick succession and begin lowering into the push-up as they reach the rear position.\nLower your chest close to the floor, then push through both palms and begin drawing your knees back in.\nBring both feet forward under your hips and lift your hands from the floor.\nStand up, reach both arms overhead as you rise onto your toes, then lower your heels and reset.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/burpee/13b2beddffe3ab73f776ccd01c8a04038a5f822cd48005f675b4b6237bb3b40e.mp4",
-      thumbnailKey: "exercise-thumbnails/burpee/c612622b2c388dba1a306255e2e8de40b7036d900389cbf4becacf34056bb2aa.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/burpee/13b2beddffe3ab73f776ccd01c8a04038a5f822cd48005f675b4b6237bb3b40e.mp4"
     ),
     WorkoutExercise(
       id: "butterfly-swim", name: "Butterfly Swim",
@@ -2848,8 +2800,7 @@ extension ProgramCatalog {
       instructions: "Start prone with your body long and both arms extended in front of you.\nPress both hands out and down together, keeping the elbows high.\nDrive both arms back past your hips to finish the pull.\nSweep both arms over the water simultaneously into the next entry.\nBeat both legs together in a dolphin kick timed to the entry and the finish.\nBreathe forward once every second or third cycle as the arms clear the water.\n\nLog each timed swim or set distance as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/butterfly-swim/ac738cb6dc11d863646ac3110b5edc0bfa810daccc6a2e29ee69d31c0eb19a0f.mp4",
-      thumbnailKey: "exercise-thumbnails/butterfly-swim/5a590761dd102000634c1b5f5706b80ff5c1f6db36c3b430e29543edec4d586a.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/butterfly-swim/ac738cb6dc11d863646ac3110b5edc0bfa810daccc6a2e29ee69d31c0eb19a0f.mp4"
     ),
     WorkoutExercise(
       id: "cable-bar-face-pull", name: "Cable Bar Face Pull",
@@ -2857,8 +2808,7 @@ extension ProgramCatalog {
       instructions: "Set the pulley above head height and attach a rigid angled-end bar, then take an overhand grip about shoulder-width apart.\nStep back until the cable has tension and stand upright with feet hip-width apart and a slight backward lean to counterbalance the pull.\nPull the bar toward your forehead with the elbows flaring wide and high, leading with the back of the upper arms.\nSqueeze your rear delts and upper back at the end of the pull, keeping your wrists in line with your forearms.\nSlowly let the bar travel back to full arm extension over 2 to 3 seconds, keeping the chest tall.\nRepeat for the prescribed reps, prioritizing the squeeze and elbow path over loading heavy weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/cable-bar-face-pull/aed8634c4a17e45fd7fc2854eb9320e1afef053372fc9cb9231ea789f1a1106c.mp4",
-      thumbnailKey: "exercise-thumbnails/cable-bar-face-pull/2085e2964f707d255166c956243e5d92ddf0c23bf6e4f96c12a8f86752e3d88c.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/cable-bar-face-pull/aed8634c4a17e45fd7fc2854eb9320e1afef053372fc9cb9231ea789f1a1106c.mp4"
     ),
     WorkoutExercise(
       id: "cable-bench-press", name: "Cable Bench Press",
@@ -2866,8 +2816,7 @@ extension ProgramCatalog {
       instructions: "Use a seated bench with a tall, slightly reclined backrest and set both cable pulleys behind you at chest height with single handles.\nSit back against the backrest and press both handles forward so your arms are extended in front of your chest.\nBring the handles back toward your chest with the elbows tracking at about 60 to 75 degrees from your torso.\nPause briefly at the bottom with a deep chest stretch and a tight upper back pressed into the bench.\nPress both handles forward in a slight arc, bringing them closer together in front of your chest at full arm extension.\nSqueeze the chest at the top and repeat for the prescribed reps under control.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/cable-bench-press/e48c0f1dfe2ae048310dba61270937281a7767c3eca3c91b288c158db7879918.mp4",
-      thumbnailKey: "exercise-thumbnails/cable-bench-press/5cfb92f5076e5d78eaa23343366179f335ae2c4cf24819b20abc6b86d25e9d85.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/cable-bench-press/e48c0f1dfe2ae048310dba61270937281a7767c3eca3c91b288c158db7879918.mp4"
     ),
     WorkoutExercise(
       id: "cable-high-to-low-fly", name: "Cable High-to-Low Fly",
@@ -2875,8 +2824,7 @@ extension ProgramCatalog {
       instructions: "Set both cable pulleys to their highest position and select a light load on each side.\nTake one handle in each hand with a neutral grip and stand in a narrow, staggered stance with one foot forward and the rear heel slightly raised.\nBrace your abdominals and hold your torso upright. Start with a slight bend in both elbows and let them bend a little more as the handles come together.\nSweep both hands down and together in a wide arc until they nearly meet in front of your hips.\nHold the squeeze for a beat without letting the two handles touch.\nLet your arms open back out under control until you feel a stretch across the chest, then repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/cable-high-to-low-fly/d78eee7cafadb3c7431558171bf2889a740f3826cbb7fc15f1add2ee32e7b67d.mp4",
-      thumbnailKey: "exercise-thumbnails/cable-high-to-low-fly/0c02a2db33076ea3a0e2e00061c0fb44beae71e194ff8a581cb2dd967e04419c.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/cable-high-to-low-fly/d78eee7cafadb3c7431558171bf2889a740f3826cbb7fc15f1add2ee32e7b67d.mp4"
     ),
     WorkoutExercise(
       id: "cable-hip-abduction", name: "Cable Hip Abduction",
@@ -2884,8 +2832,7 @@ extension ProgramCatalog {
       instructions: "Attach an ankle strap to the lowest setting on a cable pulley.\nFasten the strap to the ankle furthest from the machine and stand side on.\nHold the frame for balance with your feet close together.\nBrace your abdominals and keep the working knee straight.\nSweep the strapped leg away from the midline with the heel leading the path.\nPause briefly, lower under control against the cable and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/cable-hip-abduction/1f45bd8aa668072e06240d7527cccf2e2ed5860d408e50a8e4cb477cc81a5e7e.mp4",
-      thumbnailKey: "exercise-thumbnails/cable-hip-abduction/3562bbd3980853e2ef26cb7e341bf1d17b571a41de5033223bc758258a2cd0c2.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/cable-hip-abduction/1f45bd8aa668072e06240d7527cccf2e2ed5860d408e50a8e4cb477cc81a5e7e.mp4"
     ),
     WorkoutExercise(
       id: "cable-pallof-press", name: "Cable Pallof Press",
@@ -2893,8 +2840,7 @@ extension ProgramCatalog {
       instructions: "Set a single handle on a cable pulley at mid-chest height.\nStand side-on to the stack, take the handle in both hands, and hold it at the center of the chest.\nStep out until the cable is taut, with the feet about hip-width and the knees slightly bent.\nBrace the trunk so the shoulders and hips face straight ahead.\nPress the handle straight out until the elbows are extended, without letting the torso turn.\nPause, then bring the handle back to the chest under control, finish the set, and switch sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/cable-pallof-press/fd474adf49919803b4cd37df9cb74826d66269dd421b68304a87baef7b6ea81b.mp4",
-      thumbnailKey: "exercise-thumbnails/cable-pallof-press/90c0003e80c8df2953db993f075b7f4edc58dea4ec1b35a9a129d497d191c639.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/cable-pallof-press/fd474adf49919803b4cd37df9cb74826d66269dd421b68304a87baef7b6ea81b.mp4"
     ),
     WorkoutExercise(
       id: "cable-pull-through", name: "Cable Pull-Through",
@@ -2902,8 +2848,7 @@ extension ProgramCatalog {
       instructions: "Attach a rope to the lowest setting on a cable stack and face away from the machine.\nStraddle the cable, reach between your legs and take one rope end in each hand.\nWalk forward until the cable is taut, then set your feet about shoulder width apart.\nPush your hips back and hinge forward with a flat back until the rope passes behind your legs.\nDrive the hips forward and squeeze the glutes to stand tall, keeping the arms straight.\nControl the return as the cable pulls you back into the hinge, then repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/cable-pull-through/383473e1cfcd59330b73b92812d0ad384a02ad37f1bac2a3dbbe2597e888e675.mp4",
-      thumbnailKey: "exercise-thumbnails/cable-pull-through/d123eb50862fcdf24206e5706104db9cd677409a2343733cee04fca7f59d5ba1.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/cable-pull-through/383473e1cfcd59330b73b92812d0ad384a02ad37f1bac2a3dbbe2597e888e675.mp4"
     ),
     WorkoutExercise(
       id: "cable-rope-face-pull", name: "Cable Rope Face Pull",
@@ -2911,8 +2856,7 @@ extension ProgramCatalog {
       instructions: "Set the cable to slightly above eye level and attach a rope handle at the end of the cable.\nGrip the rope with palms facing inward and step back until the cable has tension in the start position.\nPlant your feet shoulder-width apart and brace your core, leaning back only slightly to balance the load.\nPull the rope toward your face, leading with the elbows and keeping them high and wide.\nSqueeze the rear shoulders and upper back hard at the end of the pull, ears between the rope ends.\nReturn slowly to the start over 2 to 3 seconds, keeping the elbows up the entire way back.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/cable-rope-face-pull/41894ac75cc679033af6af82379c2c14d2ed67a25edbe1f9a327471d9ca5b3f0.mp4",
-      thumbnailKey: "exercise-thumbnails/cable-rope-face-pull/7c1847e359ceef400e0112ff7f84b878e65796bf365baef8b2ee2c73a5ab4e9b.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/cable-rope-face-pull/41894ac75cc679033af6af82379c2c14d2ed67a25edbe1f9a327471d9ca5b3f0.mp4"
     ),
     WorkoutExercise(
       id: "cable-rope-pullover", name: "Cable Rope Pullover",
@@ -2920,8 +2864,7 @@ extension ProgramCatalog {
       instructions: "Attach a rope to a high cable pulley and select a moderate load.\nTake one rope end in each hand with a neutral grip and step back until the cable is taut.\nHinge slightly at the hips, brace your abdominals, and reach your arms forward around shoulder height with a soft bend in your elbows.\nDepress your shoulder blades, then pull the rope down in an arc toward your thighs.\nFinish with the hands beside your hips and hold the lat contraction for a beat.\nLet the rope travel forward to around shoulder height under control until you feel the lats lengthen, then repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/cable-rope-pullover/f0ad1ba7b672f862e67192dabc5ea77e7964260bcbfd92acbb80c469a736fc52.mp4",
-      thumbnailKey: "exercise-thumbnails/cable-rope-pullover/5d04c9c81a1911a989c5a025be52fcd2bae1e41f68d3224381a335a453558e81.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/cable-rope-pullover/f0ad1ba7b672f862e67192dabc5ea77e7964260bcbfd92acbb80c469a736fc52.mp4"
     ),
     WorkoutExercise(
       id: "cable-side-bend", name: "Cable Side Bend",
@@ -2929,8 +2872,7 @@ extension ProgramCatalog {
       instructions: "Set the pulley to the lowest position and attach a single handle, then stand sideways to the cable stack.\nGrip the handle with the hand closest to the stack and stand tall with feet hip-width apart.\nLet your free hand hang beside your thigh and start upright with the handle held at your side.\nBend sideways away from the stack by contracting the obliques on the far side of your body.\nPause at the end of the bend with a hard oblique squeeze, keeping the hips square and chest tall.\nReturn slowly to the start over 2 seconds, then repeat for the prescribed reps before switching sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/cable-side-bend/505368e6eafdda67ecb235f9fd8f03818fbc6e58d50f7c8e1b17d0f99a09584a.mp4",
-      thumbnailKey: "exercise-thumbnails/cable-side-bend/dc8f8dc5ee1895ec0625d7ab648ce430af03bc9eeabe2a57bf8b3ff7d3e8f679.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/cable-side-bend/505368e6eafdda67ecb235f9fd8f03818fbc6e58d50f7c8e1b17d0f99a09584a.mp4"
     ),
     WorkoutExercise(
       id: "cable-single-arm-neutral-grip-row", name: "Single-Arm Neutral-Grip Cable Row",
@@ -2938,8 +2880,7 @@ extension ProgramCatalog {
       instructions: "Set the cable pulley to chest height and attach a single neutral-grip handle, then grip it with one hand.\nStep back until the cable has tension at full arm extension and stand with your feet parallel and side by side.\nBrace your core and rest your non-working hand against the front of your abdomen.\nPull the handle toward your lower ribs, keeping the elbow close to your side and leading with the elbow.\nSqueeze your shoulder blade back and down at the end of the pull, feeling the lat engage.\nSlowly let the handle travel back to full arm extension over 2 to 3 seconds, then repeat for the prescribed reps per side.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/cable-single-arm-neutral-grip-row/4fbf61bcd55c015640270c8a4584b89fcf1b7a1ceee81a28a895e2145361ae8a.mp4",
-      thumbnailKey: "exercise-thumbnails/cable-single-arm-neutral-grip-row/de53b37e78867c5962f10abdf8aa5c9c5b50b1d446dcc3a7fbce1f15cce6f1bf.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/cable-single-arm-neutral-grip-row/4fbf61bcd55c015640270c8a4584b89fcf1b7a1ceee81a28a895e2145361ae8a.mp4"
     ),
     WorkoutExercise(
       id: "cable-single-arm-underhand-row", name: "Single-Arm Underhand Cable Row",
@@ -2947,8 +2888,7 @@ extension ProgramCatalog {
       instructions: "Set the cable pulley to chest height and attach a single handle, then grip it underhand with one hand.\nStep back until the cable has tension at full arm extension and stand with your feet parallel.\nBrace your core and let your non-working arm hang naturally beside your body.\nPull the handle toward your lower ribs with the elbow tucked tight to your side, palm facing up.\nSqueeze the lat hard at the end of the pull, keeping the chest tall and the shoulder packed down.\nSlowly let the handle travel back to full arm extension over 2 to 3 seconds, then repeat for the prescribed reps per side.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/cable-single-arm-underhand-row/29a710a1abf5fc190af8adba781b14ac8579035ba7934950bb15ffce85a489ad.mp4",
-      thumbnailKey: "exercise-thumbnails/cable-single-arm-underhand-row/216dcd7500485a8c156d1ba3371fd65164a4c7b2ab435d52c1878682ef53776b.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/cable-single-arm-underhand-row/29a710a1abf5fc190af8adba781b14ac8579035ba7934950bb15ffce85a489ad.mp4"
     ),
     WorkoutExercise(
       id: "cable-supinating-row", name: "Cable Supinating Row",
@@ -2956,8 +2896,7 @@ extension ProgramCatalog {
       instructions: "Attach one single-handle attachment to a cable pulley at lower-chest height and grip it with the working hand, palm facing down.\nStep back until the cable is taut and stand tall with a slight knee bend and braced trunk.\nPull the handle toward your ribs while rotating your working wrist so your palm finishes facing up at the top.\nDraw the working shoulder blade back as you finish the pull, keeping your torso steady.\nPause briefly with the working elbow behind your torso, then begin reversing under control.\nRotate the working palm back down as your working arm straightens, fighting the cable the whole way out.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/cable-supinating-row/2a13d941151cab0b283725e509e3575ae32feee0f602626d1c61022fc99226f2.mp4",
-      thumbnailKey: "exercise-thumbnails/cable-supinating-row/bb52e097cc0ab588c7fb5166054daca764d8a9acf82d594f5329c531846bccac.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/cable-supinating-row/2a13d941151cab0b283725e509e3575ae32feee0f602626d1c61022fc99226f2.mp4"
     ),
     WorkoutExercise(
       id: "captains-chair-knee-raise", name: "Captain's Chair Knee Raise",
@@ -2965,8 +2904,7 @@ extension ProgramCatalog {
       instructions: "Step into a captain's chair station and place your forearms on the pads with your back against the rest.\nGrip the handles, let your legs hang straight down and take the weight off your feet.\nBrace your abdominals and press your lower back lightly into the pad.\nRaise both knees forward together, keeping your back supported against the pad.\nPause briefly at the top with both knees near hip height and your abdominals braced.\nLower the legs slowly back to a straight hang and repeat without swinging.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/captains-chair-knee-raise/d1ab115cd227576cea08b2b911ad5e35cdef92455e35a909e444811135c5e70b.mp4",
-      thumbnailKey: "exercise-thumbnails/captains-chair-knee-raise/44c0637b83f3e24fbcc9954e1f4623987d972f98b736b1787041f517027fa307.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/captains-chair-knee-raise/d1ab115cd227576cea08b2b911ad5e35cdef92455e35a909e444811135c5e70b.mp4"
     ),
     WorkoutExercise(
       id: "cat-camel", name: "Cat-Camel",
@@ -2974,8 +2912,7 @@ extension ProgramCatalog {
       instructions: "Kneel on the floor with your knees under your hips and your hands under your shoulders.\nStart with a gentle arch through your low back and your head slightly lifted.\nExhale and round the whole spine toward the ceiling, tucking the pelvis and dropping the chin.\nHold the rounded position briefly while the arms stay straight and the hands stay planted.\nInhale and reverse: tilt the pelvis forward, let the belly drop, and lift the chest.\nFrom the gentle arch, round your back again to repeat the cycle.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/cat-camel/5d9cf6dfeff355ec6623770c976536746928808d8c56138c40ea9b721b1e6fe4.mp4",
-      thumbnailKey: "exercise-thumbnails/cat-camel/68a4c5aae9a744873a38c04cd5df44ee1ae5ae29d770532c0aec43621d2e924e.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/cat-camel/5d9cf6dfeff355ec6623770c976536746928808d8c56138c40ea9b721b1e6fe4.mp4"
     ),
     WorkoutExercise(
       id: "chest-supported-dumbbell-row", name: "Chest-Supported Dumbbell Row",
@@ -2983,8 +2920,7 @@ extension ProgramCatalog {
       instructions: "Set an adjustable bench to roughly 45 degrees and pick up two dumbbells.\nLie face down on the pad with your chest supported and your arms hanging.\nHold the dumbbells with palms facing each other and neutral wrists.\nRetract your shoulder blades and pull your elbows behind your body.\nStop when your elbows reach or just pass the line of your torso.\nLower the dumbbells slowly to full arm extension and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/chest-supported-dumbbell-row/28d3d8a04f5ff3f4c40594b98b72b1710d511ac7704cb0b81dffb7393530020a.mp4",
-      thumbnailKey: "exercise-thumbnails/chest-supported-dumbbell-row/46d689cbbb25a71955c06447f54c473d0d9c1b3c39df6f6a9faab4c937acbf04.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/chest-supported-dumbbell-row/28d3d8a04f5ff3f4c40594b98b72b1710d511ac7704cb0b81dffb7393530020a.mp4"
     ),
     WorkoutExercise(
       id: "chest-supported-t-bar-row", name: "Chest-Supported T-Bar Row",
@@ -2992,8 +2928,7 @@ extension ProgramCatalog {
       instructions: "Load plates onto the T-bar row post and set the chest pad height.\nLie chest down on the pad with your feet flat on the platform.\nTake the handles with a neutral or overhand grip and straighten your arms.\nBrace your abdominals and pull your shoulder blades together.\nRow the handles back until your elbows pass the line of your torso.\nLower the load under control to a full stretch and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/chest-supported-t-bar-row/bddb5b866bcb7b75f0939ad00bba12fe97348e5e20c7f41d703dcbf3f50ab434.mp4",
-      thumbnailKey: "exercise-thumbnails/chest-supported-t-bar-row/eb4278560e12c8f8de4e89b84210f303d9cf126581e99c436194fe8e819c7236.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/chest-supported-t-bar-row/bddb5b866bcb7b75f0939ad00bba12fe97348e5e20c7f41d703dcbf3f50ab434.mp4"
     ),
     WorkoutExercise(
       id: "chin-up", name: "Chin-Up",
@@ -3001,8 +2936,7 @@ extension ProgramCatalog {
       instructions: "Reach up and grip the bar with palms facing you, hands about shoulder-width apart.\nHang at full arm extension with the shoulders pulled down away from the ears and the core braced.\nPull yourself up by driving the elbows down toward your ribs, leading with the chest.\nContinue the pull until your chin clears the bar and your upper chest is close to the bar.\nPause for a beat at the top, squeezing the back and biceps without swinging.\nLower yourself slowly to a full hang over 2 to 3 seconds, then repeat for reps.\n\nLog zero added weight for bodyweight reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4",
-      thumbnailKey: "exercise-thumbnails/chin-up/a3fee00acb9261c466ecf3445beb79cd40d72b85911fbfd390f84bd1e749be82.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/chin-up/a0323cc6d308e8fb30b15e4bd88f0b373653b6fcf1d94d76bd166be0f732861a.mp4"
     ),
     WorkoutExercise(
       id: "close-grip-incline-push-up", name: "Close-Grip Incline Push-Up",
@@ -3010,8 +2944,7 @@ extension ProgramCatalog {
       instructions: "Place your hands on a bench just inside shoulder width, thumbs not touching.\nWalk your feet back until the body is a straight line from head to heels.\nBrace the trunk and keep the elbows close to the ribs.\nLower the chest toward the bench by bending the elbows.\nStop just short of the pad, then press the bench away until the elbows straighten.\nReset the plank if the hips sag, then repeat.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/close-grip-incline-push-up/f903a480990049ae04d73d6589a0d90e911af489ac6ca17022376c1a900ae44f.mp4",
-      thumbnailKey: "exercise-thumbnails/close-grip-incline-push-up/8f149f3e49fca252e2e771dc97161bbd94039f73cfbd01b4565f904a8be9e240.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/close-grip-incline-push-up/f903a480990049ae04d73d6589a0d90e911af489ac6ca17022376c1a900ae44f.mp4"
     ),
     WorkoutExercise(
       id: "close-grip-lat-pulldown", name: "Close-Grip Lat Pulldown",
@@ -3019,8 +2952,7 @@ extension ProgramCatalog {
       instructions: "Attach a short, bent pulldown bar to the cable and sit on the machine with your thighs locked under the pad.\nGrip the bar with a narrow overhand grip, palms facing the machine, and let your arms extend fully overhead.\nStart nearly upright and draw your shoulder blades down as you begin the pull. Let your torso lean back slightly as the bar approaches your upper chest.\nPull the handle down to your upper chest by driving the elbows down close to the sides of your body.\nPause briefly at the bottom with the handle at your collarbones, squeezing the lower lats hard.\nLet the handle travel slowly back overhead over 2 to 3 seconds until your arms are fully extended.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/close-grip-lat-pulldown/3b058d3a6566970915faa16f1c44a32cf1333d38867840b49c739c26f29a45a2.mp4",
-      thumbnailKey: "exercise-thumbnails/close-grip-lat-pulldown/535b7dbf03e13a3e6c42bf7bb190a1f83d0f36ddb2720c54bd7dd1eeb29bab3f.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/close-grip-lat-pulldown/3b058d3a6566970915faa16f1c44a32cf1333d38867840b49c739c26f29a45a2.mp4"
     ),
     WorkoutExercise(
       id: "close-grip-push-up", name: "Close-Grip Push-Up",
@@ -3028,8 +2960,7 @@ extension ProgramCatalog {
       instructions: "Get into a high plank with both palms close together under your chest and your fingers pointing forward.\nSet your feet close together and lock your body into a long line from head to heels.\nBrace your core and squeeze the glutes so the hips stay in line throughout the rep.\nLower your chest toward your hands while keeping the elbows tucked close to your ribs.\nPause briefly when the chest is just above your hands, feeling the triceps fully loaded.\nPress back up to full arm extension by driving through the triceps, then repeat for reps.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/close-grip-push-up/f02920c2ebfb6b7bc85796e34dd363153950520102f73f67443fe9183afe217e.mp4",
-      thumbnailKey: "exercise-thumbnails/close-grip-push-up/804bb4309c4e3de28a31fa5fa2c20bce3182ffbdb1fb0424899f8dff5a39c432.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/close-grip-push-up/f02920c2ebfb6b7bc85796e34dd363153950520102f73f67443fe9183afe217e.mp4"
     ),
     WorkoutExercise(
       id: "cossack-squat", name: "Cossack Squat",
@@ -3037,8 +2968,7 @@ extension ProgramCatalog {
       instructions: "Stand with your feet well outside shoulder width and toes turned outward.\nBrace your abdominals and lift your chest tall.\nShift your weight over one leg and bend that knee, sitting the hips back and down.\nKeep the other leg straight and let its foot roll onto the heel with the toes up.\nDescend only as far as your hips and ankles allow with the loaded heel flat.\nPush through the bent leg to return to center, then repeat on the other side.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/cossack-squat/d2f7f79c87fa178080978f584ba0ecfd7978a84920d1ce9a4c2d7b120176a253.mp4",
-      thumbnailKey: "exercise-thumbnails/cossack-squat/3e4943e937cd68367cc13949b288a91faebd024e4d572f0ba96f4b5ce7b9cf4b.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/cossack-squat/d2f7f79c87fa178080978f584ba0ecfd7978a84920d1ce9a4c2d7b120176a253.mp4"
     ),
     WorkoutExercise(
       id: "cross-body-hammer-curl", name: "Cross-Body Hammer Curl",
@@ -3046,8 +2976,7 @@ extension ProgramCatalog {
       instructions: "Hold a dumbbell in each hand at your sides with your palms facing your body.\nStand tall with your feet hip width apart and your abs braced.\nKeep a small bend in the elbows and set your shoulders back and down.\nCurl one dumbbell diagonally across your chest toward the opposite shoulder.\nSqueeze at the top without letting the dumbbell touch your body.\nLower under control to your side, then repeat with the other arm.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/cross-body-hammer-curl/b5a20bd4fea00ab8724569aba82e66c94b7f0348ca9d2107ffee6673623bc501.mp4",
-      thumbnailKey: "exercise-thumbnails/cross-body-hammer-curl/afad4fb792d8116ecc56816e3b33dd68fb25670be6a764da909d7d4c9cb1dc9d.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/cross-body-hammer-curl/b5a20bd4fea00ab8724569aba82e66c94b7f0348ca9d2107ffee6673623bc501.mp4"
     ),
     WorkoutExercise(
       id: "crunch", name: "Crunch",
@@ -3055,8 +2984,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back with your knees bent and your feet flat, heels about a foot from your hips.\nPlace your hands behind your head with the elbows open.\nPress the lower back gently into the floor and brace the abdominals.\nExhale and curl the rib cage toward the pelvis until the shoulder blades lift off the mat.\nPause with the lumbar spine still in contact with the floor.\nInhale and lower under control without dropping the head between reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/crunch/891262e53049ab7c7e8dc945db640f52f303e73bec3f2ebb56b903bece0f1737.mp4",
-      thumbnailKey: "exercise-thumbnails/crunch/f6dfe78cb62d17a771ec97dd6477b704eed8e56f3964da9b39736ba8a3a485b9.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/crunch/891262e53049ab7c7e8dc945db640f52f303e73bec3f2ebb56b903bece0f1737.mp4"
     ),
     WorkoutExercise(
       id: "cuban-press", name: "Cuban Press",
@@ -3064,8 +2992,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a light dumbbell in each hand, palms facing your thighs.\nSet your shoulder blades down and back and brace your trunk.\nPull the dumbbells up the front of your body until the upper arms are parallel to the floor.\nHolding the elbows at that height, rotate the forearms up and back into a goalpost position.\nPress the dumbbells overhead until the arms are almost straight.\nReverse the three phases in order and return to the start under control.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/cuban-press/4783a221afa8fbbbcd4db8909924ed40be7c4a5ef2272406d40e6cbae51d7d66.mp4",
-      thumbnailKey: "exercise-thumbnails/cuban-press/6dce34bdc8e756c48a50501e06b464b118c8d7f9d7e7e86be779d2b980cddcb0.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/cuban-press/4783a221afa8fbbbcd4db8909924ed40be7c4a5ef2272406d40e6cbae51d7d66.mp4"
     ),
     WorkoutExercise(
       id: "cycling", name: "Cycling",
@@ -3073,8 +3000,7 @@ extension ProgramCatalog {
       instructions: "Sit on the bicycle saddle with both feet positioned on the pedals.\nPlace both hands on the handlebars and settle into a steady riding posture.\nBegin pedalling smoothly while remaining seated.\nStart with an easy effort before increasing the workload gradually.\nKeep the shoulders relaxed and avoid excessive side-to-side rocking.\nFollow the warm-up progression specified for the cycling session.\n\nLog each timed ride as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/cycling/74f299eb27ced8607afbc3a5f991c3e644e00794d4ff6421a330a05cad7f042a.mp4",
-      thumbnailKey: "exercise-thumbnails/cycling/6038310f0a2ab0a4e3086866b4f7e112ef2df128a618ed033c158e60a59d71fb.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/cycling/74f299eb27ced8607afbc3a5f991c3e644e00794d4ff6421a330a05cad7f042a.mp4"
     ),
     WorkoutExercise(
       id: "dead-bug", name: "Dead Bug",
@@ -3082,8 +3008,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back on a mat with your arms reaching straight toward the ceiling.\nLift your feet so your hips and knees are both bent to ninety degrees.\nPress your lower back gently into the floor and brace your abdominals.\nExhale and lower one arm overhead while extending the opposite leg toward the floor.\nStop just short of the floor while the lower back stays flat, then inhale and return.\nRepeat with the opposite arm and leg, alternating for the prescribed reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/dead-bug/5ea8dc0eccb754f82137c066741a00a4d09c16c5b0c73e1f67486cb65e8c99e7.mp4",
-      thumbnailKey: "exercise-thumbnails/dead-bug/477c8c6930d11e58eb291d45a34d35284acdcf3e3eef45ba87baaf829330fca9.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/dead-bug/5ea8dc0eccb754f82137c066741a00a4d09c16c5b0c73e1f67486cb65e8c99e7.mp4"
     ),
     WorkoutExercise(
       id: "dead-hang", name: "Dead Hang",
@@ -3091,8 +3016,7 @@ extension ProgramCatalog {
       instructions: "Use a secure pull-up bar high enough for your feet to hang clear of the floor.\nTake an overhand grip slightly wider than shoulder width with the thumbs wrapped around the bar.\nLet your body hang with the arms straight and both feet off the floor.\nKeep the neck long and let the shoulders relax toward the ears in a passive hang.\nSqueeze the glutes lightly and hold the legs still so the body does not swing.\nHold for the prescribed time, keeping your body hanging freely from the bar.\n\nHold for 20 to 60 seconds. Log the hold as one rep.",
       stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/dead-hang/40aba8f4d15d66a1c406d4604875dac0a104b0795601b31106f20133a3cd082d.mp4",
-      thumbnailKey: "exercise-thumbnails/dead-hang/8bac6a8a6cd754cecd55e59477a5f940ce0347ba6d493006de928a4ccc7c792e.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/dead-hang/40aba8f4d15d66a1c406d4604875dac0a104b0795601b31106f20133a3cd082d.mp4"
     ),
     WorkoutExercise(
       id: "decline-crunch", name: "Decline Crunch",
@@ -3100,8 +3024,7 @@ extension ProgramCatalog {
       instructions: "Set a decline bench to a moderate angle and hook your feet under the roller pads.\nLie back with your knees bent and your lower back resting on the bench.\nLightly cradle the back of your head with both hands and avoid pulling on your neck.\nExhale and curl your shoulder blades off the bench by shortening the abdominals.\nStop at the top of the curl with your upper and lower back lifted from the pad, keeping your pelvis on the bench.\nInhale and lower slowly to the start without resting at the bottom.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/decline-crunch/fe0838960e4240dba56253fc307cd35203fbdad7808607f7a9bc5fa1639cd5a5.mp4",
-      thumbnailKey: "exercise-thumbnails/decline-crunch/04f877743a12a378057795d7d4504561f6bb14053534dc6347009c0e73e49b0c.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/decline-crunch/fe0838960e4240dba56253fc307cd35203fbdad7808607f7a9bc5fa1639cd5a5.mp4"
     ),
     WorkoutExercise(
       id: "decline-machine-chest-press", name: "Decline Machine Chest Press",
@@ -3109,8 +3032,7 @@ extension ProgramCatalog {
       instructions: "Set the seat height so the handles line up with your lower chest and load the machine.\nSit back with your whole spine against the pad and fasten the seat belt if the machine has one.\nTake a handle in each hand with an overhand grip and set your shoulder blades back and down.\nPress the handles up and away from your chest until your elbows are almost straight.\nStop just short of locking out and hold the chest contraction briefly.\nReturn the handles slowly until you feel a stretch across the chest, then repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/decline-machine-chest-press/a4f104360c7bec908ade13deeaac8524ad21bbfc37cb589eedf4007692966f6c.mp4",
-      thumbnailKey: "exercise-thumbnails/decline-machine-chest-press/e32811705866ba70b2789922951ba8aaa89c79b9bdb1dc1ff626e01db2382b69.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/decline-machine-chest-press/a4f104360c7bec908ade13deeaac8524ad21bbfc37cb589eedf4007692966f6c.mp4"
     ),
     WorkoutExercise(
       id: "decline-push-up", name: "Decline Push-Up",
@@ -3118,8 +3040,7 @@ extension ProgramCatalog {
       instructions: "Place your feet on a sturdy box and lower your hands to the floor.\nSet your hands slightly wider than shoulder width with arms straight and your body in a long line.\nBrace your core and squeeze your glutes so your hips don't sag or pike during the rep.\nLower your chest toward the floor under control, keeping the elbows tracked at about 45 degrees.\nPause briefly when your chest is just above the floor, holding tension through the upper body.\nPress back up to full arm extension by driving through the chest and triceps, then repeat.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/decline-push-up/82e79be3fc469f427562b7daa69ff957dc93b6cada2513a14264c58a48ad0033.mp4",
-      thumbnailKey: "exercise-thumbnails/decline-push-up/1bb1123d76129de4d8400285a68be272ead75fec017fc03f6c06b0f8c036f399.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/decline-push-up/82e79be3fc469f427562b7daa69ff957dc93b6cada2513a14264c58a48ad0033.mp4"
     ),
     WorkoutExercise(
       id: "decline-sit-up", name: "Decline Sit-Up",
@@ -3127,8 +3048,7 @@ extension ProgramCatalog {
       instructions: "Set a decline bench and secure both feet under the padded roller.\nLie back with your knees bent and your hands resting against the sides and back of your head.\nTuck your chin lightly toward your chest to protect the neck.\nExhale and curl your torso up until your chest travels toward your thighs.\nPause briefly at the top with your abdominals tight.\nLower yourself back to the bench under control and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/decline-sit-up/33ce90fe9d1739a3b85a2fb891baffe1120dad22fafd4833bcec97e721b007f8.mp4",
-      thumbnailKey: "exercise-thumbnails/decline-sit-up/68db4c4a8b9ddfa01b8f2766a8108e07ec73d274fdc9d7aa4d6f8da12f169881.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/decline-sit-up/33ce90fe9d1739a3b85a2fb891baffe1120dad22fafd4833bcec97e721b007f8.mp4"
     ),
     WorkoutExercise(
       id: "deficit-dumbbell-romanian-deadlift", name: "Deficit Dumbbell Romanian Deadlift",
@@ -3136,8 +3056,7 @@ extension ProgramCatalog {
       instructions: "Stand on a low stable platform with your feet hip width apart.\nHold a dumbbell in each hand at your sides with a neutral grip.\nSet your shoulders back and down and brace your abdominals.\nPush your hips backward and lower the dumbbells close to your legs to about platform height.\nStop when the hamstrings reach the end of their stretch with the back still flat.\nDrive your hips forward to stand fully upright with your hips extended.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/deficit-dumbbell-romanian-deadlift/7966fbf1a142b7b42d0dbd826c08bf67b08349b0f8b971d37641e86866ae78be.mp4",
-      thumbnailKey: "exercise-thumbnails/deficit-dumbbell-romanian-deadlift/e20898010e9a20eb33ba7d1516af94fa88bee494b9363af8ff4841d147e3c5c7.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/deficit-dumbbell-romanian-deadlift/7966fbf1a142b7b42d0dbd826c08bf67b08349b0f8b971d37641e86866ae78be.mp4"
     ),
     WorkoutExercise(
       id: "deficit-push-up", name: "Deficit Push-Up",
@@ -3145,8 +3064,7 @@ extension ProgramCatalog {
       instructions: "Set up two sturdy boxes of equal height and place one hand on each, slightly wider than shoulder width.\nWalk your feet back until your body forms a straight line from head to heels at an incline.\nBrace your core, squeeze your glutes, and pull your shoulder blades back and down.\nLower your chest between the two boxes under control with elbows tracked at about 45 degrees from your torso.\nPause briefly when your chest is between the boxes and slightly below their tops, keeping full-body tension throughout.\nPress back up explosively through the palms until your arms lock out, then reset for the next rep.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/deficit-push-up/9f8390897074f3b8fe91b8409b6199055e91f4bcb8afe71d022839b83ff574ad.mp4",
-      thumbnailKey: "exercise-thumbnails/deficit-push-up/7c5c1244c5f5c98c9cbd09c3d90e6661ef557a48758c7edae458d990cdc0b146.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/deficit-push-up/9f8390897074f3b8fe91b8409b6199055e91f4bcb8afe71d022839b83ff574ad.mp4"
     ),
     WorkoutExercise(
       id: "deficit-reverse-lunge", name: "Deficit Reverse Lunge",
@@ -3154,8 +3072,7 @@ extension ProgramCatalog {
       instructions: "Stand on a low platform with both feet on top and the torso upright.\nBrace the trunk and clasp the hands at the chest.\nStep one leg straight back and plant the ball of that foot on the floor.\nBend both knees until the rear knee drops below the level of the front foot.\nKeep the front foot flat on the platform and most of the weight on that leg.\nDrive through the front foot to return to standing on the platform, then switch sides.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/deficit-reverse-lunge/ae914f50e13b3c510ca883187c41bec705ff05af1dc438d2927f0ea60ae33ae7.mp4",
-      thumbnailKey: "exercise-thumbnails/deficit-reverse-lunge/4cdff0720c945e37eb6e3b469b4610e0d590f2aed8e75b173f90c6f5cb619a20.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/deficit-reverse-lunge/ae914f50e13b3c510ca883187c41bec705ff05af1dc438d2927f0ea60ae33ae7.mp4"
     ),
     WorkoutExercise(
       id: "deficit-single-leg-kettlebell-romanian-deadlift", name: "Deficit Single-Leg Kettlebell Romanian Deadlift",
@@ -3163,8 +3080,7 @@ extension ProgramCatalog {
       instructions: "Set a stable platform one to three inches high and stand on it with one foot.\nHold a kettlebell in each hand and shift your weight onto the standing leg.\nSoften the standing knee and set your shoulders back.\nPush the hip back and let the free leg extend behind you.\nLet the kettlebells hang as you hinge, lowering toward platform height while keeping the hips level.\nDrive the hip forward to stand, then finish the set and switch sides.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/deficit-single-leg-kettlebell-romanian-deadlift/5f0072eac2ca200fb6a914dd8feb999604adce9384a2e616c3faebfb174a27f1.mp4",
-      thumbnailKey: "exercise-thumbnails/deficit-single-leg-kettlebell-romanian-deadlift/2a24182a0c056dd337789ccc28de8127b0523dc943d3c9520de3f3c26a86e798.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/deficit-single-leg-kettlebell-romanian-deadlift/5f0072eac2ca200fb6a914dd8feb999604adce9384a2e616c3faebfb174a27f1.mp4"
     ),
     WorkoutExercise(
       id: "donkey-calf-raise", name: "Donkey Calf Raise",
@@ -3172,8 +3088,7 @@ extension ProgramCatalog {
       instructions: "Stand with the balls of your feet on a low slanted platform, with your heels toward the lower end.\nHinge forward at the hips and place your hands on a bench in front of you for support.\nKeep your back flat and your legs nearly straight with just a soft bend in the knees.\nLower your heels slowly toward the low end of the platform until you feel a stretch through the calves.\nPress through the balls of your feet to rise up as high as possible onto your toes.\nSqueeze the calves hard at the top, then lower under control over 2 to 3 seconds and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/donkey-calf-raise/c11506fa8b437721fa4423ccd7ea91be0db7c85ce289457958094872f1813f38.mp4",
-      thumbnailKey: "exercise-thumbnails/donkey-calf-raise/32c893c7352486c394ca220595d971567e540334ad9a6d19f193506f4f631b9c.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/donkey-calf-raise/c11506fa8b437721fa4423ccd7ea91be0db7c85ce289457958094872f1813f38.mp4"
     ),
     WorkoutExercise(
       id: "double-kettlebell-clean-and-press", name: "Double Kettlebell Clean and Press",
@@ -3181,8 +3096,7 @@ extension ProgramCatalog {
       instructions: "With the feet apart, hinge forward and hold a kettlebell in each hand between your legs, arms straight.\nDrive the hips forward and pull each bell into a rack on the forearm, close to the chest.\nPause in the rack with the wrists straight and the trunk braced.\nPress both kettlebells overhead until your arms are nearly straight.\nLower the bells under control back to the rack.\nLower the kettlebells back down between your legs into the hinge and repeat the clean and press for each rep.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/double-kettlebell-clean-and-press/eddcdaafe6cdedc627ab00c4acf78a86a6e8a4c97f707d03c24c6577190bc24a.mp4",
-      thumbnailKey: "exercise-thumbnails/double-kettlebell-clean-and-press/60c846b53b85421cf812dfe3f974cc2d643ca46cefc8fe18209ac28febb188bd.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/double-kettlebell-clean-and-press/eddcdaafe6cdedc627ab00c4acf78a86a6e8a4c97f707d03c24c6577190bc24a.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-alternating-forward-lunge", name: "Dumbbell Alternating Forward Lunge",
@@ -3190,8 +3104,7 @@ extension ProgramCatalog {
       instructions: "Hold a dumbbell in each hand at your sides with arms relaxed and shoulders pulled down and back.\nStand tall with your feet close together and brace your core to set a stable starting position.\nStep forward with one leg into a long lunge, lowering your back knee toward the floor.\nStop when your back knee is an inch above the floor and your front thigh is parallel to the ground.\nDrive through the heel of your front foot to push back to a tall standing position.\nRepeat the lunge with the opposite leg and continue alternating for the prescribed reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-alternating-forward-lunge/5000dfcc80e9876757c59df5cfadf6318cf5bfbc17bb5c720853812593ad71f6.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-alternating-forward-lunge/93f778a40818a1e52cb0cdadd354618e1a7133bbd6fb469a91a23a5113202db3.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-alternating-forward-lunge/5000dfcc80e9876757c59df5cfadf6318cf5bfbc17bb5c720853812593ad71f6.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-back-extension", name: "Dumbbell Back Extension",
@@ -3199,8 +3112,7 @@ extension ProgramCatalog {
       instructions: "Set the hip pad of a 45-degree bench just below your pelvis and lock your ankles under the roller.\nTake a dumbbell in each hand and hold them below and in front of your torso with your elbows bent.\nBrace your abdominals and set your head, spine and hips in one straight line.\nHinge at the hips and lower your torso until you feel the hamstrings lengthen.\nDrive the hips into the pad and extend until your body forms a straight line.\nPause at the top, lower under control, and repeat for the prescribed reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-back-extension/b8023661816a3aa35544fd703af5f436f1f6c23aa0897224587910477f00f796.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-back-extension/f1fd071c9d233e60b43962712fb0a5e151baa990e560d31ab9b99f13b45de94a.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-back-extension/b8023661816a3aa35544fd703af5f436f1f6c23aa0897224587910477f00f796.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-bench-press", name: "Dumbbell Bench Press",
@@ -3208,8 +3120,7 @@ extension ProgramCatalog {
       instructions: "Sit on a flat bench with a dumbbell on each thigh, then lie back as you kick the weights up to your chest.\nPlant your feet flat on the floor and pull your shoulder blades back and down into the bench.\nPress the dumbbells up until your arms are fully extended, with the weights stacked over your shoulders.\nLower the dumbbells slowly to chest level with the elbows tracked at about 45 to 60 degrees.\nPause briefly when the dumbbells reach the side of your chest, keeping full upper-back tension.\nPress the dumbbells back up explosively by driving through the chest and triceps to the top.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-bench-press/b15f7b7a3b22c236df6e208b04160e614f3e310c6709ed909b6c5e7a0d7cf0a1.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-bench-press/8cb8f3dcb3d217daf1cbd7e22dfbc860d4c40de6872daeb760e4bfe423e6b9be.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-bench-press/b15f7b7a3b22c236df6e208b04160e614f3e310c6709ed909b6c5e7a0d7cf0a1.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-bent-over-row", name: "Dumbbell Bent-Over Row",
@@ -3217,8 +3128,7 @@ extension ProgramCatalog {
       instructions: "Stand with a dumbbell in each hand, feet hip-width apart, and a slight bend in the knees.\nHinge at the hips until your torso is nearly parallel to the floor, keeping the back flat and the knees slightly bent.\nLet both dumbbells hang straight down beneath the shoulders, palms facing each other.\nPull both dumbbells up to the ribs at the same time, driving the elbows back toward the ceiling.\nSqueeze the shoulder blades together at the top with the dumbbells touching the lower-rib line.\nLower both dumbbells under control over 2 to 3 seconds back to the fully extended hanging position.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-bent-over-row/293f143a10303b0615876097bd5c55d8aec0a806a127e4b52adc4918609b2ada.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-bent-over-row/e4abf5925083fd8392a82a5d16cead3f600a3aa72ec0b6b10639003a81117b60.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-bent-over-row/293f143a10303b0615876097bd5c55d8aec0a806a127e4b52adc4918609b2ada.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-chest-fly", name: "Dumbbell Chest Fly",
@@ -3226,8 +3136,7 @@ extension ProgramCatalog {
       instructions: "Sit on a flat bench with a dumbbell on each thigh, then lie back as you bring the weights up to your chest.\nPress the dumbbells up over your chest with palms facing each other and a soft bend in the elbows.\nLower the dumbbells out to the sides in a wide arc, keeping that elbow bend locked the whole time.\nStop when you feel a deep stretch across the chest and the elbows are roughly level with the bench.\nPause briefly at the bottom of the stretch without dropping deeper or losing the elbow angle.\nSqueeze the chest to bring the dumbbells back together over your chest in the same wide arc.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-chest-fly/1d8b61d15a4a3530e21f30b715cc08876677d232f437ae0309775a8e712fe541.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-chest-fly/2a1e4e8732c6956619ce66750f92ceb0acf5dea5d4f54d3e6d2808d52a8f1cb2.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-chest-fly/1d8b61d15a4a3530e21f30b715cc08876677d232f437ae0309775a8e712fe541.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-close-grip-push-up", name: "Dumbbell Close-Grip Push-Up",
@@ -3235,8 +3144,7 @@ extension ProgramCatalog {
       instructions: "Stand one dumbbell on its end on the floor under your chest.\nPlace both hands on the top head, side by side, and step back into a high plank.\nBrace the trunk so the body is a straight line from head to heels.\nLower the chest toward the dumbbell with the elbows tracking close to the ribs.\nStop just short of the top head, then press back to straight elbows.\nKeep the dumbbell still; if it rocks, reset your hands and the plank before the next rep.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-close-grip-push-up/340f225108f78c2add84b59d8fa0fdc848e950ebe87233167b633d4b36f7b059.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-close-grip-push-up/49e825a2c45544e00234844147ef8f2d593f0f2e1e77624ed95e68f0a11c597a.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-close-grip-push-up/340f225108f78c2add84b59d8fa0fdc848e950ebe87233167b633d4b36f7b059.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-concentration-curl", name: "Dumbbell Concentration Curl",
@@ -3244,8 +3152,7 @@ extension ProgramCatalog {
       instructions: "Sit on the edge of a bench with your feet planted wide and a dumbbell in one hand.\nLean forward slightly and brace the back of your working arm against the inside of your thigh.\nLet the dumbbell hang at full arm extension with the palm facing forward.\nCurl the dumbbell up toward your shoulder by bending only at the elbow, keeping the upper arm pinned.\nSqueeze the biceps hard at the top with the dumbbell close to your shoulder for a one-second hold.\nLower the dumbbell slowly to full extension over 2 to 3 seconds, then repeat before switching arms.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-concentration-curl/d23c4767c11ba1a04550628132fefb102d7349c972bc33d283bbfbd9bd9e70f1.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-concentration-curl/261cd816c6d79843b39a83db8786f860af4365eba5130a02d7c84cea3664e1e6.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-concentration-curl/d23c4767c11ba1a04550628132fefb102d7349c972bc33d283bbfbd9bd9e70f1.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-cossack-squat", name: "Dumbbell Cossack Squat",
@@ -3253,8 +3160,7 @@ extension ProgramCatalog {
       instructions: "Hold a dumbbell by its handle in each hand with your arms extended down between your legs.\nStand with your feet well outside shoulder width and toes angled outward.\nBrace your abdominals and keep your ribs pulled down.\nShift your weight over one leg and sit the hips back and down over that foot.\nKeep the other leg straight with the foot rolled onto its heel and the toes up.\nPush through the bent leg to return to center, then repeat on the other side.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-cossack-squat/9b3453511f15a31131f25b0f089b077fd43ca1e65a2e6635d5afb311e6f0f9ec.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-cossack-squat/1a313c19d7d8fa5038356de6fcd0d660e21102ab7869677b5b804ad489abf4fb.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-cossack-squat/9b3453511f15a31131f25b0f089b077fd43ca1e65a2e6635d5afb311e6f0f9ec.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-cross-body-romanian-deadlift", name: "Dumbbell Cross-Body Romanian Deadlift",
@@ -3262,8 +3168,7 @@ extension ProgramCatalog {
       instructions: "Stand with both feet planted and hold one dumbbell beside your thigh.\nKeep a small bend in your knees and brace your trunk before lowering.\nMove your hips back while guiding the dumbbell diagonally toward the opposite foot.\nKeep both feet grounded throughout the descent.\nLower within a comfortable hip-hinge range while keeping the weight controlled.\nExtend your hips to return upright and bring the dumbbell back beside your thigh.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-cross-body-romanian-deadlift/a7e10c678b75455963970a7d55fac25becf6bb6ca33d3eeaa138a0fddfaa8303.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-cross-body-romanian-deadlift/e6d38e0990b56e4d465eda6e7d9f2af256c4babafc2a3df28318f7147602e6c7.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-cross-body-romanian-deadlift/a7e10c678b75455963970a7d55fac25becf6bb6ca33d3eeaa138a0fddfaa8303.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-curl", name: "Dumbbell Curl",
@@ -3271,8 +3176,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a dumbbell in each hand at your sides, palms facing forward.\nSet your feet shoulder-width apart, brace your core, and pull your shoulders back and down.\nCurl both dumbbells up toward your shoulders by bending at the elbows, keeping the upper arms pinned to your sides.\nSqueeze the biceps hard at the top with the dumbbells in front of your upper chest and forearms angled upward for a brief pause.\nLower the dumbbells slowly to full arm extension over 2 to 3 seconds.\nReset at the bottom with the arms straight and the shoulders set, then repeat for reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-curl/d1fd5181659924f93fa2c3679e4a3132bceaae4a8537a7638ac1db26d42b9b47.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-curl/ee231ce2ad030bfb2422ae9124ebb49b9ab1e042798bd1d7ee07b93298fa0b00.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-curl/d1fd5181659924f93fa2c3679e4a3132bceaae4a8537a7638ac1db26d42b9b47.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-deadlift", name: "Dumbbell Deadlift",
@@ -3280,8 +3184,7 @@ extension ProgramCatalog {
       instructions: "Take a dumbbell in each hand and set your feet about hip width apart.\nSet your chest up, shoulders back and abdominals braced.\nKeep a slight bend in your knees and push your hips backward.\nLet the weights track close along your thighs and shins while your back stays flat.\nStop when you feel the stretch in your hamstrings, keeping the weights close.\nPush through your heels and drive your hips forward to stand tall.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-deadlift/20d269ec8c24094e48f62525e75dcb966d05afe7610a2d6e3001d285c57117a2.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-deadlift/f4cfe7654ee63677ba7221980bf63b6a109db0b6c14800e42a1ea86dbfcafa5e.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-deadlift/20d269ec8c24094e48f62525e75dcb966d05afe7610a2d6e3001d285c57117a2.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-decline-bench-press", name: "Dumbbell Decline Bench Press",
@@ -3289,8 +3192,7 @@ extension ProgramCatalog {
       instructions: "Set the bench to a slight decline and lock your feet under the foot pads at the bottom.\nLie back with a dumbbell in each hand resting on your thighs, then kick them up over your chest.\nPress the dumbbells up until the arms are fully extended and the weights are stacked over your shoulders.\nLower the dumbbells slowly to chest level with the elbows tracked at about 45 to 60 degrees.\nPause briefly when the dumbbells reach the side of your lower chest, holding upper-back tension.\nPress the dumbbells back up explosively by driving through the chest and triceps to full extension.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-decline-bench-press/177fce10c4c54bcac57917d6d0bfc05314cbb1080f69a86956cf81c771556162.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-decline-bench-press/b84b5dcfc14c5bf18826503e44b93280b394ed1149208ac92f46d7e93678b25f.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-decline-bench-press/177fce10c4c54bcac57917d6d0bfc05314cbb1080f69a86956cf81c771556162.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-decline-chest-fly", name: "Dumbbell Decline Chest Fly",
@@ -3298,8 +3200,7 @@ extension ProgramCatalog {
       instructions: "Set the bench to a slight decline and lock your feet under the foot pads to anchor your position.\nLie back with a dumbbell in each hand resting on your thighs, then kick them up over your chest.\nHold a dumbbell in each hand above your chest with a soft bend in both elbows.\nLower the dumbbells out to the sides in a wide arc, keeping the elbow bend locked the whole way.\nStop when you feel a deep stretch across the lower chest and the elbows are roughly level with the bench.\nSqueeze the chest to bring the dumbbells back together over your chest in the same wide arc.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-decline-chest-fly/544369a5c74a523cd1353b0ff960d605d8ac75864ef7bb3702f9d6a44d6bf377.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-decline-chest-fly/88de4c125b3c58f07a8caae348f315c3ba5752bf571dd7160378200e1897a3ff.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-decline-chest-fly/544369a5c74a523cd1353b0ff960d605d8ac75864ef7bb3702f9d6a44d6bf377.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-decline-crunch", name: "Dumbbell Decline Crunch",
@@ -3307,8 +3208,7 @@ extension ProgramCatalog {
       instructions: "Secure the legs under the decline bench rollers.\nSupport a manageable dumbbell with both hands behind the head.\nKeep the pelvis settled on the pad and the neck aligned with the trunk.\nCurl the upper back away from the bench by shortening the abdominal wall.\nPause within the small crunch range without sitting fully upright.\nLower under control while keeping the dumbbell steady.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/dumbbell-decline-crunch/07691de9e622212d588fa7e80242d3198224bc63e76c78dee4e3a718c2f2eca9.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-decline-crunch/b3ed368c01f25643df479395577224244aa177959c7a24aef244ba23efcefde4.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/dumbbell-decline-crunch/07691de9e622212d588fa7e80242d3198224bc63e76c78dee4e3a718c2f2eca9.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-decline-skull-crusher", name: "Dumbbell Decline Skull Crusher",
@@ -3316,8 +3216,7 @@ extension ProgramCatalog {
       instructions: "Set the bench to a slight decline and lock your feet under the foot pads.\nLie back with a dumbbell in each hand and press them up over your chest with palms facing each other.\nTilt your upper arms slightly back toward your head so the dumbbells sit just past vertical.\nBend at the elbows to lower the dumbbells slowly toward the sides of your head.\nStop when you feel a strong stretch across the back of the upper arms, with the elbows still pointed up.\nExtend the arms back to the start by driving through the triceps, keeping the upper arms in place.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-decline-skull-crusher/2d6e4446910c1f473d524338b1635b6a665bae9674ea19a16547e47d1c6225b0.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-decline-skull-crusher/bcbcde1f0194dc747555f39c02d86cf956bee5d88f48d7abbd5f07b99f657688.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-decline-skull-crusher/2d6e4446910c1f473d524338b1635b6a665bae9674ea19a16547e47d1c6225b0.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-farmers-carry", name: "Dumbbell Farmer's Carry",
@@ -3325,8 +3224,7 @@ extension ProgramCatalog {
       instructions: "Set a dumbbell outside each foot and hinge down to grip the handles.\nStand tall, brace the midsection, and pull the shoulders down and back.\nWalk forward with short, even steps, looking ahead rather than down.\nKeep the dumbbells close to the thighs and the ribs stacked over the pelvis.\nBreathe while you walk; do not hold a locked breath the whole distance.\nStop, hinge, and set the bells down under control when the set ends.\n\nLog each trip as one rep.",
       stoppingGuidance: "Set the weights down when your grip or posture starts to slip, before you lose control.",
       warmupGuidance: "Start with one shorter trip at a lighter weight, then build to your working load.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-farmers-carry/e0b9be31bf8c8061f9598325fe0c14d3673955710815d5346b88f5ee327b9625.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-farmers-carry/426dffd8acb1a41463f1add52f25dd16eeada64be8a1d784efb0d03089011dba.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-farmers-carry/e0b9be31bf8c8061f9598325fe0c14d3673955710815d5346b88f5ee327b9625.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-feet-elevated-glute-bridge", name: "Dumbbell Feet-Elevated Glute Bridge",
@@ -3334,8 +3232,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back in front of a stable raised platform with a dumbbell positioned across your hips.\nPlace your heels on the platform with your knees bent, holding the dumbbell steady with both hands.\nBrace your trunk and keep your upper back resting on the floor.\nPress through your heels and lift your hips into the bridge position.\nKeep the dumbbell secure and avoid arching your lower back at the top.\nLower your hips under control and repeat the movement.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-feet-elevated-glute-bridge/f7201df9d89140f62f3582c71a54c4febde8780c69efd837101cd93768b8a074.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-feet-elevated-glute-bridge/eb66780eb2fc7e5037df3369dab2b0a0c07203214f397cae9f388ef05a797b78.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-feet-elevated-glute-bridge/f7201df9d89140f62f3582c71a54c4febde8780c69efd837101cd93768b8a074.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-feet-elevated-hip-thrust", name: "Dumbbell Feet-Elevated Hip Thrust",
@@ -3343,8 +3240,7 @@ extension ProgramCatalog {
       instructions: "Sit on the floor with your upper back against a bench and a dumbbell ready to load across the hips.\nPlace both feet flat on low stacks of plates about hip-width apart, with the toes supported.\nRoll the dumbbell into the hip crease and steady it with both hands throughout the set.\nDrive through the heels to lift the hips up until the torso and thighs form one straight line at the top.\nSqueeze the glutes hard at the top with the ribs down and the chin lightly tucked toward the chest.\nLower the hips under control, keeping them well above the floor, then drive back up for the next rep.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-feet-elevated-hip-thrust/7918e2d6a73cc5293dd857751646f0b72c1cce4dbf6bf72f52084a205b2c85a5.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-feet-elevated-hip-thrust/8a666fab8f8e1824bba63d3a4a6fbac669647f5d9eca4d83141c0d00e8e44b91.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-feet-elevated-hip-thrust/7918e2d6a73cc5293dd857751646f0b72c1cce4dbf6bf72f52084a205b2c85a5.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-figure-four-hip-thrust", name: "Dumbbell Figure-Four Hip Thrust",
@@ -3352,8 +3248,7 @@ extension ProgramCatalog {
       instructions: "Sit in front of a bench with a dumbbell on the floor, rest your upper back on the bench, and place your working foot on raised weight plates.\nCross your free ankle over the working knee in a figure-four shape, then lift the dumbbell across your hips.\nLower your hips toward the floor while keeping the figure-four leg position locked in place.\nDrive the working heel into the weight plates and push your hips up until they're in line with your shoulders.\nSqueeze the working glute hard at the top with the hips fully extended for a one-second hold.\nLower under control to the start position, then complete all reps before switching legs.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-figure-four-hip-thrust/32a7b27579ef1337f8cb099a50d5ecea192d16206c9deb55cdfaffb815389e05.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-figure-four-hip-thrust/2f88b7d58e86acb2861d9e54357c8a204228e50f0754016ad9f0049d3bdb3675.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-figure-four-hip-thrust/32a7b27579ef1337f8cb099a50d5ecea192d16206c9deb55cdfaffb815389e05.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-floor-press", name: "Dumbbell Floor Press",
@@ -3361,8 +3256,7 @@ extension ProgramCatalog {
       instructions: "Sit on the floor with a dumbbell resting on each thigh and your legs extended.\nRock back onto your shoulders while bringing the dumbbells to your chest.\nBend your knees so your feet sit flat on the floor and your lower back stays down.\nPress both dumbbells up over your chest until the arms are almost straight.\nLower under control until the back of your upper arms touches the floor and pause.\nPress back up without bouncing and repeat for the prescribed reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-floor-press/9c98d3e19bc33a603afce0ad21eabc514e89bbd584c32f3a252cb5e48b2aa4a9.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-floor-press/9b58599b7f42af7d3243a9fbde642645acda8ddf0efad2b9acbd572c16a495ff.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-floor-press/9c98d3e19bc33a603afce0ad21eabc514e89bbd584c32f3a252cb5e48b2aa4a9.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-front-raise", name: "Dumbbell Front Raise",
@@ -3370,8 +3264,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a dumbbell in each hand hanging at the sides of your thighs, palms facing inward.\nSet your feet shoulder-width apart, brace your core, and pull your shoulders down and back.\nRaise both dumbbells together in a forward arc, allowing your elbows to bend as the weights rise.\nStop the lift when the dumbbells reach roughly head height, with your upper arms near shoulder height.\nPause for a beat at the top with the dumbbells level, holding tension in the front delts.\nLower the dumbbells slowly back to the sides of your thighs, then repeat for reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-front-raise/e0157c0bc1bb0604081d0adca511688e1f88b16456b9163518448b63bdfd20d0.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-front-raise/a6cc3b6c57a105cefc702f33db3d7011fa0148b011341c5eecdf355cee9f7249.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-front-raise/e0157c0bc1bb0604081d0adca511688e1f88b16456b9163518448b63bdfd20d0.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-front-squat", name: "Dumbbell Front Squat",
@@ -3379,8 +3272,7 @@ extension ProgramCatalog {
       instructions: "Stand with your feet shoulder width apart and your toes turned out slightly.\nHold a dumbbell at each shoulder with the palms facing inward and elbows pointing down.\nLift your chest, brace your abdominals and take a deep breath.\nPush your hips back and bend your knees, keeping the dumbbells stable.\nLower until your thighs are at least parallel with the floor.\nPress through your midfoot and drive your hips forward to stand tall.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-front-squat/a93fcc264b43a1170e02eb73f6e988b7faddc282b919492ca49955db39bf061d.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-front-squat/d6ce621df89fc4ee8db3d39986efdf1701d5717381732e28d5653064b7de4f8f.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-front-squat/a93fcc264b43a1170e02eb73f6e988b7faddc282b919492ca49955db39bf061d.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-goblet-bulgarian-split-squat", name: "Dumbbell Goblet Bulgarian Split Squat",
@@ -3388,8 +3280,7 @@ extension ProgramCatalog {
       instructions: "Stand a stride length in front of a bench and place the top of one foot on the pad behind you.\nHold a single dumbbell vertically at chest height, cupping the top head with both hands close to your sternum.\nSet the front foot flat with the knee tracking over the middle toes and your torso slightly forward.\nLower straight down by bending the front knee until the back knee hovers just above the floor.\nPause briefly at the bottom with the front foot planted and the chest tall, no collapsing forward.\nDrive through the front heel and mid-foot to stand back up, keeping the back leg relaxed and along for the ride.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-goblet-bulgarian-split-squat/38bbcaa9ab34fb9846bf0e8b9694830cdb72ea2dd9af470cb2adda61cdc9c100.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-goblet-bulgarian-split-squat/3985a20f2f0fffc596f3066b2024c86dba72fa11425df34b7d323169c729090c.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-goblet-bulgarian-split-squat/38bbcaa9ab34fb9846bf0e8b9694830cdb72ea2dd9af470cb2adda61cdc9c100.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-goblet-curtsy-lunge", name: "Dumbbell Goblet Curtsy Lunge",
@@ -3397,8 +3288,7 @@ extension ProgramCatalog {
       instructions: "Hold a single dumbbell vertically at chest height with both hands cupping the top in goblet position.\nStand tall with feet hip-width apart, shoulders back, and core braced.\nStep one foot diagonally behind and across the other, lowering into a curtsy lunge.\nDrop your back knee toward the floor while keeping your front foot flat and front knee tracking out.\nDrive through the front-foot heel to push back to a tall standing position.\nRepeat the lunge with the opposite leg crossing behind, alternating sides for the prescribed reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-goblet-curtsy-lunge/03e82733ede8a29d537e2734fde9f92337310c306d3f09e8894a53008b57ccc6.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-goblet-curtsy-lunge/73a7fd2931fec9e99a1fef27c55ac8bd8267a52f6f04bd81e1ff61a8c9b98a83.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-goblet-curtsy-lunge/03e82733ede8a29d537e2734fde9f92337310c306d3f09e8894a53008b57ccc6.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-goblet-forward-lunge", name: "Dumbbell Goblet Forward Lunge",
@@ -3406,8 +3296,7 @@ extension ProgramCatalog {
       instructions: "Hold a single dumbbell vertically at chest height with both hands cupping the top, elbows tucked in.\nStand tall with feet hip-width apart, ribs stacked over hips, and your gaze fixed straight ahead.\nTake a long, controlled step forward with one leg, landing softly on the full foot.\nLower straight down by bending both knees until the back knee hovers just above the floor.\nPause briefly with your front foot flat, your front knee slightly past your toes, and your chest still tall over your hips.\nPush off the front foot to step back to the start position, then repeat on the same side before switching legs.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-goblet-forward-lunge/6b956d95ffb7bf4f6f7905d4833b7ef3e64300e32e0131874c1e4c7f6aacde15.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-goblet-forward-lunge/223a1f2387554e8e42fba38d0e3e75f9155f0e91e581d24a8a422e1cd093287b.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-goblet-forward-lunge/6b956d95ffb7bf4f6f7905d4833b7ef3e64300e32e0131874c1e4c7f6aacde15.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-goblet-reverse-lunge", name: "Dumbbell Goblet Reverse Lunge",
@@ -3415,8 +3304,7 @@ extension ProgramCatalog {
       instructions: "Hold a single dumbbell vertically at the chest with both hands cupping the top head, elbows tucked.\nStand tall with feet hip-width apart, weight balanced through the mid-foot of both feet.\nStep one leg straight back into a long stride, landing softly on the ball of the back foot.\nLower straight down until the back knee hovers just above the floor and the front shin is near vertical.\nPause briefly at the bottom, keeping the chest tall and the front foot fully planted into the floor.\nDrive through the front foot to step the back foot forward to the start, then repeat on the same side before switching legs.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-goblet-reverse-lunge/c74801584339fcafce8dd71e15e0235115a50f59dbd14a14da61efd26f86a10a.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-goblet-reverse-lunge/65a7560ec2c48c2e5f5f6b1ef0ebe20b375438a88043ed0798ae39061513ebaa.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-goblet-reverse-lunge/c74801584339fcafce8dd71e15e0235115a50f59dbd14a14da61efd26f86a10a.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-good-morning", name: "Dumbbell Good Morning",
@@ -3424,8 +3312,7 @@ extension ProgramCatalog {
       instructions: "Grip the dumbbell by the handle and rack it front to back at shoulder level beside your head, with your elbow bent and forward.\nStand tall with the feet about hip width and the knees softly unlocked.\nBrace the trunk and keep the spine long from the head to the tailbone.\nPush the hips back and lower the torso toward the floor, allowing the knees to bend while keeping the shins nearly upright.\nStop where the hamstrings stretch without the lower back rounding.\nDrive the hips forward to stand tall and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-good-morning/8ba03d4553b875ab848377eef32285ea95b5bf6e9b19f8d0a6bb373bdad2440e.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-good-morning/ea2ecd35e3ff5a5c2a74b5d61b5e220a6572abaa3b9265882abb4f684a8886bc.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-good-morning/8ba03d4553b875ab848377eef32285ea95b5bf6e9b19f8d0a6bb373bdad2440e.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-halo", name: "Dumbbell Halo",
@@ -3433,8 +3320,7 @@ extension ProgramCatalog {
       instructions: "Stand with the feet about hip width and hold one dumbbell by both ends in front of the face.\nBrace the trunk and keep the ribs stacked over the pelvis.\nMove the dumbbell in a tight circle around the head, passing it behind the crown.\nSupport the dumbbell at both ends, letting your hands adjust as it circles.\nReturn to the front of the face and reverse the direction.\nRepeat slow, even circles without leaning the torso to make range.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/dumbbell-halo/8352a397ce2f51a90edc2a2f13f35cd50aaab2565156cc86a7267bf76cdb8a24.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-halo/c12d7331aa20aaf40f317a54f8fe02c2a2e41c4fb5419c44e7c49c90b48ee90b.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/dumbbell-halo/8352a397ce2f51a90edc2a2f13f35cd50aaab2565156cc86a7267bf76cdb8a24.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-hammer-preacher-curl", name: "Dumbbell Hammer Preacher Curl",
@@ -3442,8 +3328,7 @@ extension ProgramCatalog {
       instructions: "Set the preacher seat so the upper arms lie flat on the pad from armpit to elbow.\nSit with the chest against the support and a dumbbell in each hand, palms facing each other.\nLet the arms extend until the elbows are almost straight, wrists neutral.\nCurl both dumbbells toward the shoulders by bending only at the elbows.\nSqueeze at the top without lifting the upper arms off the pad.\nLower under control to the stretch and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-hammer-preacher-curl/dbed4e48ff3aabb37906e95f709d4d891e3a875638023a024ba3623f981fb9ee.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-hammer-preacher-curl/4423e4f0ee01b76db09f9ba8d954a2f0129496f45b8e1daa6898a73c18d421a2.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-hammer-preacher-curl/dbed4e48ff3aabb37906e95f709d4d891e3a875638023a024ba3623f981fb9ee.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-high-step-up", name: "Dumbbell High Step-Up",
@@ -3451,8 +3336,7 @@ extension ProgramCatalog {
       instructions: "Hold a dumbbell in each hand with your arms hanging at your sides.\nStand facing a sturdy platform at about knee height with your feet hip-width apart.\nBrace your abs and keep the chest tall.\nPlace one foot flat on the platform with the knee tracking over the second toe.\nPress through the foot on the box to stand tall, then drive the opposite knee above hip height and balance on the lead leg.\nStep down with the trailing foot first, then the working foot, and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-high-step-up/730eb8379db23913d79319460ad3945cdc16412883a4cb78a7c176eb3784550e.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-high-step-up/c0d17f43449fbbbae2672a015f662ada17776704c2ba23736294d3a0c2bdff71.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-high-step-up/730eb8379db23913d79319460ad3945cdc16412883a4cb78a7c176eb3784550e.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-incline-chest-fly", name: "Incline Dumbbell Chest Fly",
@@ -3460,8 +3344,7 @@ extension ProgramCatalog {
       instructions: "Set a bench to a 30 to 45 degree incline and sit with a light dumbbell resting on each thigh.\nLie back with a dumbbell in each hand, palms facing each other, and arms pressed straight up over the chest.\nKeep the elbows soft, bending them more as you lower the dumbbells and extending them as you lift.\nLower the dumbbells out to the sides in a wide arc until you feel a deep stretch across the upper chest.\nPause briefly at the bottom with the chest open and the shoulder blades pinned back into the bench.\nSqueeze the chest to bring the dumbbells back together overhead, stopping just short of touching.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-incline-chest-fly/f61646f5d9cf80334b27b5cb9f41042f7c198f3f59e2ff499fa48b9def967db3.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-incline-chest-fly/73a69eb2a751c13a22aae3a49b1b3fa58b592e251794c135e649b7cc51abd101.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-incline-chest-fly/f61646f5d9cf80334b27b5cb9f41042f7c198f3f59e2ff499fa48b9def967db3.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-incline-front-raise", name: "Incline Dumbbell Front Raise",
@@ -3469,8 +3352,7 @@ extension ProgramCatalog {
       instructions: "Set a bench to an incline and sit on it with your back against the backrest and a dumbbell in each hand.\nLet the arms hang straight toward the floor, palms facing each other, with a slight bend in the elbows.\nBrace the core, plant both feet flat on the floor, and pull the shoulder blades back and down.\nRaise both dumbbells out in front of you in a controlled arc until the arms are above shoulder height and the dumbbells are above your head.\nPause briefly at the top with the front delts engaged and the wrists in line with the forearms.\nLower the dumbbells under control over 2 to 3 seconds back to the hanging start position.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-incline-front-raise/726966872c9198695ef131daf5f4776389ae8c8f4ecf08a76615f2e0535991f1.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-incline-front-raise/1aa91041904c421bb065beffe5432bbc3522dc24a985808865fdbafeef440294.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-incline-front-raise/726966872c9198695ef131daf5f4776389ae8c8f4ecf08a76615f2e0535991f1.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-incline-hammer-curl", name: "Incline Dumbbell Hammer Curl",
@@ -3478,8 +3360,7 @@ extension ProgramCatalog {
       instructions: "Set a bench to about a 60 degree incline and sit back with a dumbbell hanging from each hand.\nStart with the dumbbells beside your hips and a slight bend in your elbows, palms facing each other, with your shoulder blades against the bench.\nKeep the elbows pinned at your sides and resist any urge to swing them forward as you curl.\nCurl both dumbbells up by bending only at the elbow, palms staying in the neutral hammer position.\nStop the curl just before the elbows travel forward, squeezing hard for a brief pause at the top.\nLower the dumbbells under control over 2 to 3 seconds until they are beside your hips with a slight bend in your elbows.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-incline-hammer-curl/58ec93d34b1ffd167d12e739c82865b9fa993e2b95594909eebe333e5f3772fe.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-incline-hammer-curl/168e8f98bafd0b5d6b89d6895b3f005f77cc9ac0b98627e8fc8a9d00500f3ea0.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-incline-hammer-curl/58ec93d34b1ffd167d12e739c82865b9fa993e2b95594909eebe333e5f3772fe.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-incline-row", name: "Incline Dumbbell Row",
@@ -3487,8 +3368,7 @@ extension ProgramCatalog {
       instructions: "Set an adjustable bench to about 45 degrees and pick up two dumbbells.\nLie face down on the pad with the chest supported and the arms hanging.\nHold the bells with a neutral grip and let the elbows fully extend at the start.\nRetract the shoulder blades and pull the elbows toward the hips.\nPause when the elbows reach or just pass the line of the torso.\nLower the dumbbells slowly to a full hang and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-incline-row/d165ce8ce7d3f99dbfe7e5b3c88c9993fd5b7cc4cd9f7ba57ada5d71c8699169.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-incline-row/4ff5643e3b85a350980ed21ce7feb2c321782b606c738ea61dcdeff769754a3e.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-incline-row/d165ce8ce7d3f99dbfe7e5b3c88c9993fd5b7cc4cd9f7ba57ada5d71c8699169.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-jefferson-curl", name: "Dumbbell Jefferson Curl",
@@ -3496,8 +3376,7 @@ extension ProgramCatalog {
       instructions: "Stand on the floor with feet hip-width apart and a light dumbbell held in each hand.\nStand tall, brace lightly, and tuck your chin toward your chest before starting the curl.\nBegin rolling your spine down one segment at a time, starting from the top of the neck.\nContinue rolling down through the upper back, mid-back, and lower back until the dumbbells reach ankle level.\nHold briefly at the bottom with your knees bent and the dumbbells hanging freely near your ankles, above the floor.\nRoll back up the same way you came down, restacking the spine one segment at a time until standing tall.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/dumbbell-jefferson-curl/dbe1b424e57bdc2244372c5610282a9b434e99145039d882902954101fe3e43d.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-jefferson-curl/f49fb6854ec323733d9385920ef51eae764683de870f4aa14b8ac17e03459f35.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/dumbbell-jefferson-curl/dbe1b424e57bdc2244372c5610282a9b434e99145039d882902954101fe3e43d.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-lateral-lunge", name: "Dumbbell Lateral Lunge",
@@ -3505,8 +3384,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a dumbbell in each hand and a slight bend in your knees.\nBrace your abdominals and set your chest up with your head neutral.\nStep wide to one side and plant that foot with the toes pointing forward.\nSit down and back into the stepping hip, keeping the other leg straight.\nStop before the knee travels out past the toes, letting your torso hinge forward at the hips.\nDrive through the heel of the stepping leg back to the start, then switch sides.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-lateral-lunge/389105ddc33ff0d06652c20368f1801f4dd64fedf82703c4ac073b9b8988b825.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-lateral-lunge/cb08b1d14dfc92880c71d46620e8d6f657a8ca4f496e33cbb93321212af25c1f.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-lateral-lunge/389105ddc33ff0d06652c20368f1801f4dd64fedf82703c4ac073b9b8988b825.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-low-step-up", name: "Dumbbell Low Step-Up",
@@ -3514,8 +3392,7 @@ extension ProgramCatalog {
       instructions: "Hold a dumbbell in each hand with your arms straight at your sides.\nStand facing a low, stable box with your feet hip width apart.\nPull your shoulders down and back and brace your abdominals.\nPlace one foot flat on the box with the knee tracking over the second toe.\nPress through that heel to stand tall on the box and bring the other foot up.\nStep back down with the trailing foot, keeping the working foot planted on the box, and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-low-step-up/458d66b3bc74aa41f15ce11404d52055666f0e6055613db67e5afdb2664c0b8e.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-low-step-up/caf228e1dea6abf65dd80db50adc8b9c0134c5cb25d7a834be4a87abfeee4de4.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-low-step-up/458d66b3bc74aa41f15ce11404d52055666f0e6055613db67e5afdb2664c0b8e.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-lying-leg-curl", name: "Dumbbell Lying Leg Curl",
@@ -3523,8 +3400,7 @@ extension ProgramCatalog {
       instructions: "Lie face down on a flat bench with your legs straight, your feet extending beyond the bench, and a dumbbell ready at your feet.\nHave a partner place a dumbbell vertically between your feet, or set it carefully on your own.\nSqueeze the feet together hard around the dumbbell to lock it in place for the full set.\nCurl both heels up toward your glutes by bending only at the knees, keeping the hips pressed down.\nSqueeze the hamstrings hard at the top with the lower legs near vertical, pausing briefly.\nLower the dumbbell under control over 2 to 3 seconds back to a fully straight-leg position.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-lying-leg-curl/860a120ac7da35c4547d7343557fbb479019a57e6c199d309ecd291258f17fad.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-lying-leg-curl/38f5e747a651824a79216a31cdf27faffc03691a3cf6fa568dd6a6dc7a692faa.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-lying-leg-curl/860a120ac7da35c4547d7343557fbb479019a57e6c199d309ecd291258f17fad.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-neutral-grip-high-incline-press", name: "Neutral-Grip High-Incline Dumbbell Press",
@@ -3532,8 +3408,7 @@ extension ProgramCatalog {
       instructions: "Set an adjustable bench to a high incline and sit with a dumbbell in each hand.\nLie back with feet planted and press the dumbbells to lockout with palms facing in.\nKeep the shoulder blades against the pad and the ribs down.\nLower the weights under control until the handles sit about level with the chest.\nPress back to extension without letting the dumbbells bang together at the top.\nKeep the elbows slightly tucked and repeat for the set.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-neutral-grip-high-incline-press/25ece4d2e69766f2bc00cd832b201944bf6a2bbb8ed771a4f77ec816bf750f40.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-neutral-grip-high-incline-press/44c19e98c47e4148b47db26fa33f29306e8717b4ecbdef4f9c281bf77c8f8394.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-neutral-grip-high-incline-press/25ece4d2e69766f2bc00cd832b201944bf6a2bbb8ed771a4f77ec816bf750f40.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-overhead-squat", name: "Dumbbell Overhead Squat",
@@ -3541,8 +3416,7 @@ extension ProgramCatalog {
       instructions: "Press a dumbbell overhead in each hand and lock the elbows straight.\nSet your feet at about shoulder width with the toes turned out slightly.\nStack the dumbbells over your midfoot and brace your abdominals.\nPush your hips back and bend your knees, keeping the weights overhead.\nLower until your thighs reach parallel with the floor without the chest dropping.\nDrive through your whole foot to stand tall and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-overhead-squat/6c23dec63ebfec97c6729e7ec41bff64eda72583998c07e06ae6834b57c113b0.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-overhead-squat/7ffc7a10f95bb27d706c42196e8078488cb872816873feee252e84abe9a5aa95.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-overhead-squat/6c23dec63ebfec97c6729e7ec41bff64eda72583998c07e06ae6834b57c113b0.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-preacher-curl", name: "Dumbbell Preacher Curl",
@@ -3550,8 +3424,7 @@ extension ProgramCatalog {
       instructions: "Set up at a preacher bench with two dumbbells ready and the seat adjusted so the armpits sit at the top of the pad.\nSit down and press the backs of both upper arms flat against the angled pad, gripping a dumbbell in each hand with palms facing up.\nLet both arms extend almost fully together at the bottom, stopping just shy of full lockout to keep tension on the biceps.\nCurl both dumbbells up together by bending only at the elbows, keeping both upper arms glued to the pad.\nSqueeze the biceps hard at the top with both dumbbells near shoulder height, pausing briefly.\nLower both dumbbells together under control over 2 to 3 seconds back to the near-extended start position.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-preacher-curl/f243bf9d98432a0e6e058e6f6b86e02046a52952a935d6ed2085c6736cce5482.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-preacher-curl/a6f1f10b25634eccfa380c5da5799bfce6af7e4bbfc9c87023220e10b3fb1b55.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-preacher-curl/f243bf9d98432a0e6e058e6f6b86e02046a52952a935d6ed2085c6736cce5482.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-pullover", name: "Dumbbell Pullover",
@@ -3559,8 +3432,7 @@ extension ProgramCatalog {
       instructions: "Lie on a flat bench with your upper back and head supported and your feet on the floor.\nCup one end of a dumbbell with both hands and press it above the chest.\nKeep a slight bend in the elbows and brace the abs so the ribs stay down.\nLower the dumbbell behind the head until the upper arms sit beside the ears.\nPull the weight back over the chest by extending the shoulders, not by bending the elbows.\nStop above the chest and repeat without letting the lower back arch off the bench.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-pullover/1139dddbef7b083aefee9cc513c45a0c86e4b476477d23658addcccd2ea8a114.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-pullover/77310a0898570c941c00ff65736fc9a244f8843dd3fe7d38170fa3eecf98bfbe.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-pullover/1139dddbef7b083aefee9cc513c45a0c86e4b476477d23658addcccd2ea8a114.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-push-press", name: "Dumbbell Push Press",
@@ -3568,8 +3440,7 @@ extension ProgramCatalog {
       instructions: "Stand with feet hip-width apart and bring a dumbbell to each shoulder with the palms facing in.\nBrace your abdominals and glutes and keep the torso vertical.\nDip a few inches by bending the knees while keeping the chest tall and the elbows up.\nReverse the dip explosively by extending the ankles, knees and hips.\nLet the leg drive carry the dumbbells up, then finish the lockout with the shoulders and triceps.\nLower the dumbbells back to the shoulders and absorb the load with soft knees.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-push-press/70f89b48efc5c03cb05a3fe06ac4ef99c7eef40573d01b7156c95ababfabee77.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-push-press/63eb494e419723735ffe52c6fee91c5f6779f5a45122272c1f027d5a4221c4f7.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-push-press/70f89b48efc5c03cb05a3fe06ac4ef99c7eef40573d01b7156c95ababfabee77.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-reverse-lunge", name: "Dumbbell Reverse Lunge",
@@ -3577,8 +3448,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a dumbbell in each hand hanging at your sides.\nSet your feet about hip-width apart and brace your abdominals.\nStep one foot straight back, landing on the ball of that foot with the heel lifted.\nBend both knees until the rear knee is just above the floor and both sit near 90 degrees.\nPush through the front foot to return to standing without leaning the torso back.\nReset your stance and finish your reps on the same side, then switch legs.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-reverse-lunge/acbeb0aa9c4d040141545b4b6453bc3992d94c20c6892d47c9e7d85bc7efe570.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-reverse-lunge/ae0c8e7d20b0ef9ebd70105ac3493fc480359f3f0cb9e626db3b34d941b03f7f.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-reverse-lunge/acbeb0aa9c4d040141545b4b6453bc3992d94c20c6892d47c9e7d85bc7efe570.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-russian-twist", name: "Dumbbell Russian Twist",
@@ -3586,8 +3456,7 @@ extension ProgramCatalog {
       instructions: "Sit on the floor with the knees bent and hold a single dumbbell with both hands at the chest.\nLean the torso back to about a 45 degree angle and lift both feet a few inches off the floor.\nBrace the core hard and stack the ribs over the hips, with the chest lifted and the back flat.\nRotate your torso to one side, keeping the dumbbell elevated in front of your chest.\nPause briefly at the side with the obliques engaged, then rotate to the other side under control.\nContinue alternating side to side for the full set, keeping the feet lifted and the core braced.\n\nCount each side as one rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/dumbbell-russian-twist/3d67f2d7d344870743a86e25e4c63d712b60595577831a73bcf8d2d1a49cd24f.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-russian-twist/7fb1488dc54670aae347ae8245344a21b1a05450c17253c71350ba2cded75389.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/dumbbell-russian-twist/3d67f2d7d344870743a86e25e4c63d712b60595577831a73bcf8d2d1a49cd24f.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-seated-calf-raise", name: "Dumbbell Seated Calf Raise",
@@ -3595,8 +3464,7 @@ extension ProgramCatalog {
       instructions: "Sit on the edge of a sturdy box with your knees bent about 90 degrees and your heels slightly raised.\nRest one dumbbell vertically on the working thigh, close to the knee.\nHold the dumbbell steady with both hands and sit tall.\nPlace the balls of your feet directly on the floor.\nLower your heels toward the floor, keeping them slightly raised at the bottom.\nPush through the balls of your feet, squeeze at the top and lower slowly.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-seated-calf-raise/621c0ed2e6ba0eae8621a4b21c65a67ad95d2dbb847fbfac5192bda3251dc2f7.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-seated-calf-raise/54a7b447d05b8ec293824d5736d2d55459d5cc011637d59f481ebf16afa3603f.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-seated-calf-raise/621c0ed2e6ba0eae8621a4b21c65a67ad95d2dbb847fbfac5192bda3251dc2f7.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-seated-full-lateral-raise", name: "Seated Dumbbell Full Lateral Raise",
@@ -3604,8 +3472,7 @@ extension ProgramCatalog {
       instructions: "Sit tall on a backless bench with a dumbbell in each hand hanging at your sides.\nPlant your feet and keep a slight bend in both elbows.\nBrace the abs so the torso does not lean back as the arms rise.\nRaise both dumbbells out to the sides, passing shoulder height until the arms reach overhead in a high V.\nPause briefly without shrugging the shoulders toward the ears.\nLower under control to the hang and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-seated-full-lateral-raise/003199fb02f3d5daba7bb3a3169d7a9267c0ce96dc50a07da4c7908c570897f4.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-seated-full-lateral-raise/eb4fcd30fe21c8c6a206d6ecfac9e535c03e39b4f20499f8485e6ed93a5c6e64.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-seated-full-lateral-raise/003199fb02f3d5daba7bb3a3169d7a9267c0ce96dc50a07da4c7908c570897f4.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-seated-rear-delt-fly", name: "Seated Dumbbell Rear-Delt Fly",
@@ -3613,8 +3480,7 @@ extension ProgramCatalog {
       instructions: "Sit toward the front edge of a sturdy box with a dumbbell in each hand and your feet planted about hip-width apart.\nHinge forward from the hips until your chest is close to your thighs and your arms hang straight down.\nKeep a small bend in the elbows and palms facing each other, with the dumbbells underneath your shoulders.\nRaise both dumbbells out to the sides in a wide arc until your upper arms are parallel to the floor.\nSqueeze your shoulder blades together at the top and feel the rear shoulders working.\nLower the dumbbells under control along the same arc and reset before the next rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-seated-rear-delt-fly/94715cb4ee5f7703e4c87d782c939a91afa34db0e0ad6dde5eee764fc756cfd8.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-seated-rear-delt-fly/df22dcb26e35344f698b6ddbef03cd7570de5a4449047b15674154352b4ccbe4.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-seated-rear-delt-fly/94715cb4ee5f7703e4c87d782c939a91afa34db0e0ad6dde5eee764fc756cfd8.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-seated-shrug", name: "Seated Dumbbell Shrug",
@@ -3622,8 +3488,7 @@ extension ProgramCatalog {
       instructions: "Sit upright on a flat bench with a dumbbell in each hand and your feet planted on the floor.\nLet your arms hang straight down beside your hips with palms facing your thighs.\nBrace your core and sit tall with your chest up and chin neutral.\nShrug your shoulders straight up toward your ears, lifting the dumbbells without bending the elbows.\nSqueeze the traps hard at the top of the shrug for a one-second pause.\nLower the dumbbells back down slowly and feel the traps stretch before the next rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-seated-shrug/17317195b42fba37d7ff85ddf333ae4183f77c875d0b32760aa682297cc2d3d7.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-seated-shrug/c95cab814b7fa7543c66e3a3bc89b3feea3c9fef8f4df1c163d42d5bfd2d3c8e.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-seated-shrug/17317195b42fba37d7ff85ddf333ae4183f77c875d0b32760aa682297cc2d3d7.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-side-bend", name: "Dumbbell Side Bend",
@@ -3631,8 +3496,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a dumbbell in each hand and your arms hanging down by your sides.\nSet your feet shoulder-width apart with knees soft and core lightly braced.\nKeep your chest up and gaze forward through the entire set.\nBend slowly to the working side, lowering that side's dumbbell along your thigh until you feel a stretch in the opposite-side obliques.\nPause briefly at the bottom of the bend without rotating the torso forward or back.\nPull yourself back up to a fully upright position by squeezing the opposite-side obliques, then repeat for reps before switching sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/dumbbell-side-bend/d332177d022944efb4f41ec5c5af0356d4268f6d1739b797ea7617274ff0bcec.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-side-bend/79c2f33c185b043c483dc00f0c6b0bea5264d819d247dacccc3be6acfc720a3d.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/dumbbell-side-bend/d332177d022944efb4f41ec5c5af0356d4268f6d1739b797ea7617274ff0bcec.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-side-plank", name: "Dumbbell Side Plank",
@@ -3640,8 +3504,7 @@ extension ProgramCatalog {
       instructions: "Set up on your side with your feet stacked and your bottom palm flat on the floor. Extend your supporting arm with your wrist under your shoulder.\nHold one dumbbell in your top hand in front of your torso. Brace your abs and glutes and lift your hips until your body forms a straight line.\nRaise the dumbbell above your top shoulder and hold it there.\nKeep the shoulders and hips stacked without rotating forward or back.\nHold the line, breathing steadily, without letting the hips drop.\nLower under control, switch sides, and repeat.\n\nHold for 20 to 45 seconds per side. Log each side as one rep.",
       stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/dumbbell-side-plank/5fc68a8a82edf503ceb15df430c0bcba27102b922eb96bc41f837f1df6681c43.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-side-plank/2de10ffce3e3d2a2e6eb4d65220b205311665664d52180492356d3a3f2feabc3.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/dumbbell-side-plank/5fc68a8a82edf503ceb15df430c0bcba27102b922eb96bc41f837f1df6681c43.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-single-arm-bench-press", name: "Single-Arm Dumbbell Bench Press",
@@ -3649,8 +3512,7 @@ extension ProgramCatalog {
       instructions: "Sit at the end of a flat bench with one dumbbell on the thigh, then lie back and press it to lockout.\nPlant both feet and keep the back, shoulders, and hips on the bench.\nKeep the free arm bent with the hand raised above the torso; it does not hold a weight.\nLower the dumbbell beside the chest until the elbow is about ninety degrees, forearm vertical.\nPress it straight up over the working shoulder until the elbow is long.\nFinish the set, then switch arms and match the same range.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-single-arm-bench-press/e387920bd1c15675b0420523c4c1165be4c03e5b63116af83792d02d20c09f92.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-single-arm-bench-press/a43744676e58a19bf6a144977c8ee153749ec1cc56388595d76c43a64c028d48.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-single-arm-bench-press/e387920bd1c15675b0420523c4c1165be4c03e5b63116af83792d02d20c09f92.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-single-arm-clean-and-press", name: "Single-Arm Dumbbell Clean and Press",
@@ -3658,8 +3520,7 @@ extension ProgramCatalog {
       instructions: "Stand holding a dumbbell in the working hand, then bend your hips and knees to lower it between your legs.\nBrace your core with a flat back and let the dumbbell hang between your shins, below knee height, with your head in line with your torso.\nDrive through your heels and explode upward, pulling the dumbbell straight up close to your body.\nCatch the dumbbell at shoulder height with the elbow tucked under and your knees softly bent.\nStand fully tall, then press the dumbbell straight overhead until your arm reaches full lockout.\nLower the dumbbell back to your shoulder, then into a hang between your legs under control before the next rep.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-single-arm-clean-and-press/fda2e9a0b592a9d16dbba26bc4d853675a77192d7a4305bbaafbac8cb1dd7b91.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-single-arm-clean-and-press/f6d0c9f097b9fc8c089c65a4d54e74a1d7c2af58faa9c54c27465e5657b3036e.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-single-arm-clean-and-press/fda2e9a0b592a9d16dbba26bc4d853675a77192d7a4305bbaafbac8cb1dd7b91.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-single-arm-curl", name: "Single-Arm Dumbbell Curl",
@@ -3667,8 +3528,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a dumbbell in one hand at your side and the other hand hanging beside your thigh.\nSet your feet shoulder-width apart with knees soft and core lightly braced.\nStart with the working arm fully extended and palm facing forward.\nCurl the dumbbell up toward your shoulder, keeping an underhand grip as the elbow bends.\nSqueeze the biceps hard at the top with the elbow tucked beside your ribs.\nLower the dumbbell slowly back down to full extension, then repeat for reps before switching arms.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-single-arm-curl/7e4ce7f8755efa3df9e3def52d839867d9ace6370bc12322bf4f23990fe14e96.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-single-arm-curl/d04d72cb110fbaa679cf67c492263fc63e6ccad5fcded48a32e87157563f98e8.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-single-arm-curl/7e4ce7f8755efa3df9e3def52d839867d9ace6370bc12322bf4f23990fe14e96.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-single-arm-hammer-curl", name: "Single-Arm Dumbbell Hammer Curl",
@@ -3676,8 +3536,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a dumbbell in one hand at your side and the other hand hanging beside your thigh.\nSet your feet shoulder-width apart with knees soft and core lightly braced.\nStart with the working arm fully extended and palm facing your thigh.\nCurl the dumbbell up toward your shoulder while keeping the palm facing in throughout the rep.\nSqueeze the biceps and brachialis hard at the top with the elbow tucked beside your ribs.\nLower the dumbbell slowly back down to full extension, then repeat for reps before switching arms.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-single-arm-hammer-curl/71f7cbb8dac9e2bfbd90ed1f1cbbab020b1b4d4c39760d0ad6426fe3728975c1.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-single-arm-hammer-curl/8e6a6d59201d3522174f9d73f19c6a80319b3712056825f57f4b8074546f36f2.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-single-arm-hammer-curl/71f7cbb8dac9e2bfbd90ed1f1cbbab020b1b4d4c39760d0ad6426fe3728975c1.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-single-arm-upright-row", name: "Single-Arm Dumbbell Upright Row",
@@ -3685,8 +3544,7 @@ extension ProgramCatalog {
       instructions: "Stand with your feet about shoulder-width apart holding one dumbbell in an overhand grip.\nLet the weight hang in front of the working thigh with a slight bend in the elbow.\nKeep the torso still and the free arm relaxed at your side.\nLead with the elbow and pull the dumbbell up along the body.\nStop when the elbow rises above shoulder height and the dumbbell reaches the upper chest, with the elbow higher than the wrist.\nLower under control to the hang, finish the set, then switch arms.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-single-arm-upright-row/9b057313bf608fec0936b58e3bbde5c37a5cd380d98328dddac168fcdf21b7c4.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-single-arm-upright-row/cda963b34279c13bd2210db700957e154f45f33f3ba9078bd3b2d7350ca9270c.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-single-arm-upright-row/9b057313bf608fec0936b58e3bbde5c37a5cd380d98328dddac168fcdf21b7c4.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-single-leg-calf-raise", name: "Dumbbell Single-Leg Calf Raise",
@@ -3694,8 +3552,7 @@ extension ProgramCatalog {
       instructions: "Place the ball of one foot on the edge of stacked weight plates with your heel hanging off and a dumbbell in the same-side hand.\nHold the squat rack upright with your other hand for balance and keep your standing leg slightly bent.\nLift your other foot and hold it in front of your standing leg with the knee bent.\nLower your heel slowly toward the floor until you feel a deep stretch in the calf.\nDrive up onto the ball of your foot as high as you can go, squeezing the calf hard at the top.\nPause for one second at the top, lower under control, and repeat for reps before switching legs.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-single-leg-calf-raise/f85a9b8f04250a8e946dae7fa7287c739a275f95ff7410a97c3388bd883d7a13.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-single-leg-calf-raise/4fe2cde09e80e656b86b713ee7aa023351bc0c7c73065f55cd77f011b9adb121.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-single-leg-calf-raise/f85a9b8f04250a8e946dae7fa7287c739a275f95ff7410a97c3388bd883d7a13.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-single-leg-hip-thrust", name: "Dumbbell Single-Leg Hip Thrust",
@@ -3703,8 +3560,7 @@ extension ProgramCatalog {
       instructions: "Sit with your upper back against the long edge of a bench.\nRest a dumbbell across the crease of your hips and hold it in place.\nPlant one foot flat so your shin is vertical under your knee at the top of the thrust.\nLift the other leg and hold it straight out in front.\nDrive the planted foot into the floor until your torso is parallel with the floor.\nLower your hips under control without letting them rotate, then repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-single-leg-hip-thrust/499eb9bf3fd8518f9c7efe72f29a91413fa01cea99c7344fa4dc289f4fad6364.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-single-leg-hip-thrust/22c877d00dd907755be49a6770e753ab6c696b5aadf6acb4480e3e5d93d30776.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-single-leg-hip-thrust/499eb9bf3fd8518f9c7efe72f29a91413fa01cea99c7344fa4dc289f4fad6364.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-sit-up", name: "Dumbbell Sit-Up",
@@ -3712,8 +3568,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back with your legs straight, heels on the floor and toes pointing upward.\nHold a dumbbell above your chest with both hands, keeping both arms extended toward the ceiling.\nBrace your core and tuck your chin slightly toward your chest before starting the rep.\nCurl your torso up until your upper body is raised but still reclined, keeping your legs straight and arms extended upward.\nPause briefly at the top, keeping both arms extended and the dumbbell above your upper body the whole time.\nLower yourself back down slowly under control until your shoulder blades touch the floor.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/dumbbell-sit-up/1297df8968cf457af5cdecf8b2e97f5d05f8eb6bedde8edeb9cff5db2965eb62.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-sit-up/5333f1021583ad962842c2b29f11b007cc36dfa970c25831eb35341853221508.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/dumbbell-sit-up/1297df8968cf457af5cdecf8b2e97f5d05f8eb6bedde8edeb9cff5db2965eb62.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-skull-crusher", name: "Dumbbell Skull Crusher",
@@ -3721,8 +3576,7 @@ extension ProgramCatalog {
       instructions: "Lie on a flat bench with a dumbbell in each hand pressed straight overhead with palms facing each other.\nPlant your feet on the floor and pull your shoulder blades back and down into the bench.\nKeep your upper arms locked vertical with elbows pointing straight up at the ceiling.\nLower the dumbbells slowly toward the sides of your forehead by bending only at the elbows.\nPause briefly when the dumbbells reach ear level and you feel a deep stretch in the triceps.\nExtend the elbows to drive the dumbbells back up to the starting position and squeeze the triceps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-skull-crusher/7d9caba07f45e6d897e36a96ffe6c45ad92d069edecac7398ed6a20e54a2347f.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-skull-crusher/89d71680eda688e63264e789e54a2f136b0b0de83838d84135fb9b8e5dce7ddb.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-skull-crusher/7d9caba07f45e6d897e36a96ffe6c45ad92d069edecac7398ed6a20e54a2347f.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-speed-romanian-deadlift", name: "Dumbbell Speed Romanian Deadlift",
@@ -3730,8 +3584,7 @@ extension ProgramCatalog {
       instructions: "Hold a dumbbell in each hand with your feet hip-width apart.\nSet your shoulders back, brace your trunk and soften the knees.\nPush the hips straight back and let the dumbbells slide down your thighs.\nStop at mid-shin, or sooner if your hamstrings run out of stretch.\nSnap the hips forward and stand tall without leaning back.\nReset your brace at the top and start the next repetition.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-speed-romanian-deadlift/8c58a8c76e1c294240a965b6f9f0e372ce32b45e62942861115c0cf02db502a5.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-speed-romanian-deadlift/969ed388545ec517ffab5d657999ba1041def28763a433d3a4219f34290de48c.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-speed-romanian-deadlift/8c58a8c76e1c294240a965b6f9f0e372ce32b45e62942861115c0cf02db502a5.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-split-squat", name: "Dumbbell Split Squat",
@@ -3739,8 +3592,7 @@ extension ProgramCatalog {
       instructions: "Stand in a long split stance with one foot forward and the back foot up on its toes about three feet behind.\nHold a single dumbbell vertically at the chest, cupping the top head with both hands.\nSet the front foot flat, knee tracking over the middle toes, and brace the core to stack the ribs over hips.\nLower straight down by bending both knees until the back knee hovers just above the floor.\nPause briefly at the bottom with the chest tall and the front heel planted firmly into the floor.\nDrive through the front heel and mid-foot to stand back up, finishing each rep with the hips fully extended.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-split-squat/f61677bf0508af4fe1dd72ae919ea6eb80f4935ce6de3b1315e7f03d20f4d545.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-split-squat/6162f601f51c9d236d318463922d4cb074528c2e98f9c1c4565fd8514ede677e.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-split-squat/f61677bf0508af4fe1dd72ae919ea6eb80f4935ce6de3b1315e7f03d20f4d545.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-squat", name: "Dumbbell Squat",
@@ -3748,8 +3600,7 @@ extension ProgramCatalog {
       instructions: "Stand with your feet about hip-width apart holding a dumbbell in each hand at your sides.\nBrace your abs, lift the chest, and keep the weights hanging still.\nPush the hips back and bend the knees to lower into a squat.\nDescend until the thighs are about parallel to the floor, knees tracking over the toes.\nDrive through the heels to stand tall without shrugging the dumbbells.\nReset your stance at the top and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-squat/eb36151e40e77ce395b18120e2b892b7d61457d601a713126a1c4fea72fa6dc2.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-squat/d731ec43ac528e3fcc9762029fcbbf575a2555cec74030268b07678074b938b7.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-squat/eb36151e40e77ce395b18120e2b892b7d61457d601a713126a1c4fea72fa6dc2.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-stiff-leg-deadlift", name: "Dumbbell Stiff-Leg Deadlift",
@@ -3757,8 +3608,7 @@ extension ProgramCatalog {
       instructions: "Stand with your feet hip-width apart holding a dumbbell in each hand beside the thighs.\nBrace the abs, keep the chest up, and unlock the knees only a small amount.\nHinge at the hips and slide the dumbbells down alongside the legs.\nLower until you feel a hamstring stretch, without rounding the lower back.\nDrive the hips forward to stand tall and squeeze the glutes at the top.\nReset the brace and repeat, keeping the weights close to the body.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-stiff-leg-deadlift/ad7d91ad554a4a89e8c3e80b6b4f395ba3558bcc1e6ca37a7928c910f50d7566.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-stiff-leg-deadlift/6f2f6612722d5617590c6a0d75e81938cbc04a6156ad3355b4448d8587c0efab.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-stiff-leg-deadlift/ad7d91ad554a4a89e8c3e80b6b4f395ba3558bcc1e6ca37a7928c910f50d7566.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-suitcase-carry", name: "Dumbbell Suitcase Carry",
@@ -3766,8 +3616,7 @@ extension ProgramCatalog {
       instructions: "Pick up one heavy dumbbell in a firm grip and stand tall with the arm hanging at your side.\nBrace your abs so the shoulders and hips stay level.\nKeep the free arm relaxed and the eyes forward.\nWalk a set distance with even, controlled steps.\nDo not lean toward the weight or hike the loaded shoulder.\nSet the dumbbell down, switch hands, and walk back.\n\nSwitch hands each trip and log each trip as one rep.",
       stoppingGuidance: "Set the weights down when your grip or posture starts to slip, before you lose control.",
       warmupGuidance: "Start with one shorter trip at a lighter weight, then build to your working load.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-suitcase-carry/835c8cf7d7daf96e618d83c14312f5924df9a25a1d556a76b6333ef74cf1c55f.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-suitcase-carry/15e81fe1e4f46d8b4d91af7ff80caf2a373cfd1b49f4da040ab38a05edba4e53.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-suitcase-carry/835c8cf7d7daf96e618d83c14312f5924df9a25a1d556a76b6333ef74cf1c55f.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-sumo-squat", name: "Dumbbell Sumo Squat",
@@ -3775,8 +3624,7 @@ extension ProgramCatalog {
       instructions: "Stand with feet wider than shoulder-width and toes turned out about 30 to 45 degrees.\nHold one dumbbell vertically with both hands hanging down between your legs.\nBrace your core, lift your chest, and pull your shoulders back to set a tall posture.\nSquat down by pushing your knees out over your toes and lowering your hips between your legs.\nDescend until your thighs reach at least parallel to the floor with the dumbbell hanging near the floor.\nDrive through your heels and squeeze your glutes to stand back up to the starting position.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-sumo-squat/5870fb16cb52916cf47d11873e790fea12b4f8a334f0b8336712f949e8ddc793.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-sumo-squat/b3e1325d18d4e7c9453b48b513b8049cec56b7e0e353d9bb1ef227778fa94120.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-sumo-squat/5870fb16cb52916cf47d11873e790fea12b4f8a334f0b8336712f949e8ddc793.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-superman", name: "Dumbbell Superman",
@@ -3784,8 +3632,7 @@ extension ProgramCatalog {
       instructions: "Lie face-down on the floor with your legs straight, your feet against the wall, and arms extended overhead holding a light dumbbell in each hand.\nKeep your head slightly above the floor and gaze straight down to keep the neck in line.\nBrace your core and squeeze your glutes before starting the lift.\nLift your chest, arms, and straight legs off the floor together, raising the dumbbells overhead as your feet slide up along the wall.\nHold the top position for one to two seconds, squeezing your lower back and glutes hard.\nLower your chest, arms, and legs back down to the floor under control with your feet returning to the base of the wall, then reset before the next rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/dumbbell-superman/03fb7154c433cc49f4edd58202e3be5179ad9bd37cba6a7eb29f6aac0e52923f.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-superman/7b2f6c89c7f69b0b4ff94649b3df5638f2b9ae951dedbd0602d12906ee2b1f08.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/dumbbell-superman/03fb7154c433cc49f4edd58202e3be5179ad9bd37cba6a7eb29f6aac0e52923f.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-tempo-front-squat", name: "Dumbbell Tempo Front Squat",
@@ -3793,8 +3640,7 @@ extension ProgramCatalog {
       instructions: "Hold a dumbbell at each shoulder with the palms facing inward and the elbows high.\nStand with your feet shoulder width apart and brace your abdominals.\nLower over a slow count of three to four seconds, pushing the hips back.\nReach a depth of at least parallel without letting the elbows drop.\nPause briefly at the bottom without bouncing or losing your brace.\nStand back up at a controlled speed and reset before the next repetition.\n\nLower for three to four seconds, then stand at a normal speed.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-tempo-front-squat/3dda82316f03d84e495248e88d127ea14734040f5b405b331327ae2180fc8b1d.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-tempo-front-squat/e033449170bca6ed150bc936618439073b4eae10eb77744d4d85be7c9523c9ab.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-tempo-front-squat/3dda82316f03d84e495248e88d127ea14734040f5b405b331327ae2180fc8b1d.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-thruster", name: "Dumbbell Thruster",
@@ -3802,8 +3648,7 @@ extension ProgramCatalog {
       instructions: "Stand with feet shoulder-width apart and a dumbbell held at each shoulder with palms facing in.\nBrace your core, sit your hips back and down, and squat until your thighs are parallel to the floor.\nDrive through your heels and explode up out of the squat, using the leg drive to launch the dumbbells.\nPress the dumbbells straight overhead in one continuous motion until your arms reach full lockout.\nLower both dumbbells back to your shoulders under control while standing, then sink into the next squat.\nRepeat the squat-to-press chain for the prescribed reps without resting at the top or bottom.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-thruster/34ca29e5cfc73b9db25d5282cddce8e4c963986ecdab8debd4054c16416c7589.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-thruster/3f99d60cbecfcf504c68f60f9ed8f9bfe0955c3bed9453e0616b0ecccccdf5b1.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-thruster/34ca29e5cfc73b9db25d5282cddce8e4c963986ecdab8debd4054c16416c7589.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-tibialis-raise", name: "Dumbbell Tibialis Raise",
@@ -3811,8 +3656,7 @@ extension ProgramCatalog {
       instructions: "Sit lengthwise on a flat bench with both thighs supported and the feet past the end.\nClamp one short dumbbell handle between the inner edges of both forefeet.\nPlant both hands on the bench beside the hips and keep the knees nearly straight.\nPull the toes toward the shins so the clamped dumbbell rises with both feet.\nPause at the top, then point the toes down to lower the load under control.\nKeep the torso still and do not let the dumbbell roll off the feet.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-tibialis-raise/cf701f45a45de18eed2d2640999ba2397c7b362ed2a5cfc98b707133d054ec52.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-tibialis-raise/505c846fa05679ff8d85dca3247ef0f62a9c2f467bc0cb3c196385434b9828d1.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-tibialis-raise/cf701f45a45de18eed2d2640999ba2397c7b362ed2a5cfc98b707133d054ec52.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-triceps-kickback", name: "Dumbbell Triceps Kickback",
@@ -3820,8 +3664,7 @@ extension ProgramCatalog {
       instructions: "Stand with a dumbbell in each hand and a slight bend in your knees.\nHinge forward at the hips until your torso is at about 45 degrees and your back is flat.\nPin both upper arms against your sides with your elbows bent at 90 degrees.\nExtend both elbows to move the dumbbells straight back until both arms are straight.\nSqueeze the triceps hard at the top with both dumbbells behind you and your upper arms still pinned.\nLower both dumbbells back down to the bent-elbow start, then repeat for reps with both arms together.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-triceps-kickback/5ead34e87726a444ed7057b8f69f4cad88d47d6d8dd5840a62bbc87be4168113.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-triceps-kickback/7705da864c5620bfa0932e38aacc5ef57ee735a7938be23435e2c57beae724a6.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-triceps-kickback/5ead34e87726a444ed7057b8f69f4cad88d47d6d8dd5840a62bbc87be4168113.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-turkish-get-up", name: "Dumbbell Turkish Get-Up",
@@ -3829,8 +3672,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back with one dumbbell pressed straight up and the same-side knee bent, foot flat.\nExtend the free arm on the floor at about 45 degrees and look at the dumbbell as you start the roll.\nRoll onto the free elbow, then post onto that hand while the overhead arm stays locked.\nBridge the hips, sweep the straight leg back to a half-kneeling stance, and lift the posted hand.\nStand up from the lunge without letting the dumbbell drift off the shoulder stack.\nReverse every step to the floor, then switch sides on the next set.\n\nCount each side as one rep.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-turkish-get-up/c8e2ddff65e112d6172bdc1f9a21ed846fb0e2501a1767a6a8ed90e705616482.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-turkish-get-up/1f6eefa855ad77dc2455344df59d3fc361ad592f4f60d570cb5194d8938dc280.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-turkish-get-up/c8e2ddff65e112d6172bdc1f9a21ed846fb0e2501a1767a6a8ed90e705616482.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-upright-row", name: "Dumbbell Upright Row",
@@ -3838,8 +3680,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a dumbbell in each hand resting in front of your thighs and palms facing your body.\nSet your feet shoulder-width apart with knees soft and core lightly braced.\nKeep your chest up and your shoulders pulled back and down before starting the pull.\nPull both dumbbells straight up along the front of your body by leading with your elbows.\nStop the pull when the dumbbells reach about shoulder height, with your elbows above your shoulders and beside your head.\nLower the dumbbells slowly back down along the same path until your arms are fully extended.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-upright-row/9a7b61380e2a1ccc6430dd92919b88a220a8fc03accad494124ccd332a03050d.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-upright-row/522528c58ad687d0805b0042cab0ffa6ea73f92027796b83e3536523c32d85b0.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-upright-row/9a7b61380e2a1ccc6430dd92919b88a220a8fc03accad494124ccd332a03050d.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-walking-lunge", name: "Dumbbell Walking Lunge",
@@ -3847,8 +3688,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a dumbbell hanging at each side and the feet about hip-width apart.\nStep forward with one leg and bend both knees until the back knee is close to the floor.\nKeep the front shin roughly vertical and the torso upright over the hips.\nDrive through the front foot to stand, then bring the trail leg through into the next step.\nAlternate legs and keep walking forward for the set.\nDo not let the dumbbells swing or the front knee collapse inward.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-walking-lunge/d7add983085d8df5db21a2217ae0068a00554569fd860853d4c9accf2b8dc99a.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-walking-lunge/6a691f0cfcfa68c314242441bf35be51edd6ad33a1a66442df964def86fcae66.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-walking-lunge/d7add983085d8df5db21a2217ae0068a00554569fd860853d4c9accf2b8dc99a.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-windmill", name: "Dumbbell Windmill",
@@ -3856,8 +3696,7 @@ extension ProgramCatalog {
       instructions: "Stand with the feet apart and hold one dumbbell overhead with a slight bend in your elbow.\nKeep both feet planted, with the toes on the loaded side angled outward and the other foot pointing more forward. Set the overhead shoulder.\nPush the hip on the loaded side back and let the free hand slide down the outer edge of the near leg.\nHinge and rotate only as far as the overhead arm stays stacked and the spine stays long.\nDrive the hip forward to stand while the dumbbell stays over the shoulder.\nReset the feet and switch sides after the set.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/dumbbell-windmill/ee51840762ddefdbc2c9b73311c7816834d00e0614befcdd3f63049f64be14e2.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-windmill/82682ba66c5d663edf6d584e6a93592e40be1bc111bfeea1ff46c69926a37462.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/dumbbell-windmill/ee51840762ddefdbc2c9b73311c7816834d00e0614befcdd3f63049f64be14e2.mp4"
     ),
     WorkoutExercise(
       id: "dumbbell-wrist-extension", name: "Dumbbell Wrist Extension",
@@ -3865,8 +3704,7 @@ extension ProgramCatalog {
       instructions: "Sit on a bench with your forearms resting on your thighs, palms facing down, and your wrists hanging just past your knees.\nHold a light dumbbell in each hand and let both wrists drop fully so the weights pull your hands down toward the floor.\nLift the dumbbells by extending your wrists upward, keeping your forearms completely still on your thighs.\nSqueeze the tops of your forearms at peak contraction with the backs of your hands drawn toward your forearms.\nLower both dumbbells together with control, resisting the weights on the way down.\nRepeat for the prescribed reps under control with both hands working together.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/dumbbell-wrist-extension/6857d7d3122c5f9a0ab49684af3544343fea84e293108e5d6a70938179873edf.mp4",
-      thumbnailKey: "exercise-thumbnails/dumbbell-wrist-extension/7d0e5af30fe145fd33dc72cc7d0b4b807b44ccfae4c7b4d330b45ed8987f0ba5.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/dumbbell-wrist-extension/6857d7d3122c5f9a0ab49684af3544343fea84e293108e5d6a70938179873edf.mp4"
     ),
     WorkoutExercise(
       id: "eccentric-calf-lower", name: "Eccentric Calf Lower",
@@ -3874,8 +3712,7 @@ extension ProgramCatalog {
       instructions: "Stand on a stable step with the balls of both feet on the edge and the heels free.\nRest one hand lightly on a stable support for balance.\nRise onto the balls of both feet until the ankles are fully plantarflexed.\nLift the other foot clear of the step, then slowly lower the working heel to about step level with the working knee nearly straight.\nPause at the bottom stretch, then rise again with both legs.\nKeep the torso upright and do not bounce out of the bottom.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/eccentric-calf-lower/00cfc630779c4f8a8139571cd632af000d01b30f6a4a47e4751961e9a68ee864.mp4",
-      thumbnailKey: "exercise-thumbnails/eccentric-calf-lower/05955e5459fa8ba504024b7d2a6a0e5d4e57e67e3902671649a7ad1df441834b.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/eccentric-calf-lower/00cfc630779c4f8a8139571cd632af000d01b30f6a4a47e4751961e9a68ee864.mp4"
     ),
     WorkoutExercise(
       id: "fire-hydrant", name: "Fire Hydrant",
@@ -3883,8 +3720,7 @@ extension ProgramCatalog {
       instructions: "Start on all fours with the hands under the shoulders and the knees under the hips.\nBrace the trunk so the back stays flat and the pelvis stays level.\nKeep one knee bent at about 90 degrees and lift that knee out to the side.\nStop before the hips rotate or the supporting knee slides inward.\nPause at the top, then lower the knee back under the hip.\nFinish the set on one side before switching legs.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/fire-hydrant/020d93e4d9af2e68952a5774275a9981eb2a7fe7191828a1a341eb1ad3bf529f.mp4",
-      thumbnailKey: "exercise-thumbnails/fire-hydrant/c3ab5fa24809f7c66c80ee525a6043040d937fffd99befa9cb9344723d011427.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/fire-hydrant/020d93e4d9af2e68952a5774275a9981eb2a7fe7191828a1a341eb1ad3bf529f.mp4"
     ),
     WorkoutExercise(
       id: "forearm-plank", name: "Forearm Plank",
@@ -3892,8 +3728,7 @@ extension ProgramCatalog {
       instructions: "Lie face down on the floor with your elbows directly under your shoulders and your palms flat on the floor.\nTuck your toes under and set your feet about hip width apart.\nBrace your abdominals and squeeze your glutes so the trunk becomes one rigid segment.\nPush through the forearms and toes to lift your hips and knees clear of the floor.\nHold the straight head-to-heel line while breathing steadily, keeping the neck long and the ribs down.\nLower your knees and hips back to the floor under control to finish the set.\n\nBrace your abs and glutes and hold for 20 to 60 seconds. Log the completed hold as one rep.",
       stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/forearm-plank/c49fe0f0fd375bcaacfb73a3fb5e1857f403460ad103200331e2dc28be8b2672.mp4",
-      thumbnailKey: "exercise-thumbnails/forearm-plank/3a9530c9e5b13fc129a9e0ddb5948ef3fbd3449d9fb28e566665a9d4afadcf66.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/forearm-plank/c49fe0f0fd375bcaacfb73a3fb5e1857f403460ad103200331e2dc28be8b2672.mp4"
     ),
     WorkoutExercise(
       id: "forearm-pronation-supination", name: "Forearm Pronation and Supination",
@@ -3901,8 +3736,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a light dumbbell in one hand and the opposite arm relaxed at your side.\nPin the working upper arm to the torso and bend the elbow to about 90 degrees.\nHold the handle at its center with the wrist straight and the thumb pointing up.\nRotate the forearm until the palm faces down, keeping the elbow glued to the waist.\nReverse the rotation until the palm faces up, still without moving the upper arm.\nFinish the set, then switch hands and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/forearm-pronation-supination/95a6c81b46d00490fc3326c737f81f8fbda287c9f1bcb8510cb37d8280eda8d8.mp4",
-      thumbnailKey: "exercise-thumbnails/forearm-pronation-supination/0714ee882b671bdead3bbc9349be976696aec6dd6530996c5df7b47e25c0418f.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/forearm-pronation-supination/95a6c81b46d00490fc3326c737f81f8fbda287c9f1bcb8510cb37d8280eda8d8.mp4"
     ),
     WorkoutExercise(
       id: "forearm-side-plank", name: "Forearm Side Plank",
@@ -3910,8 +3744,7 @@ extension ProgramCatalog {
       instructions: "Lie on your side with your forearm flat on the floor and your elbow stacked directly under your shoulder.\nStack your feet on top of each other and engage your core to create tension through your whole body.\nLift your hips off the floor until your body forms a straight line from your head to your feet.\nRest your top hand along the outside of your upper thigh for balance.\nHold the position with steady breathing, keeping your hips lifted and your shoulders square.\nLower your hips back down with control after the target time, then switch sides and repeat.\n\nLift your hips so your body forms a straight line and hold for 20 to 45 seconds per side. Log each side as one rep.",
       stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/forearm-side-plank/b7df869805bf6a65092b0443fbfa009f3e23d639f4944fdab60d08e682c00cd9.mp4",
-      thumbnailKey: "exercise-thumbnails/forearm-side-plank/e6fff02ec830fb1b3b79947a1b875b6924cce7f1ef3c1bbe2ba6a2ae569c1842.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/forearm-side-plank/b7df869805bf6a65092b0443fbfa009f3e23d639f4944fdab60d08e682c00cd9.mp4"
     ),
     WorkoutExercise(
       id: "forward-lunge", name: "Forward Lunge",
@@ -3919,8 +3752,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with your feet hip-width apart, hands clasped together in front of your chest.\nStep forward with one leg into a long stride, landing softly on the heel and rolling onto the foot.\nLower your back knee straight down toward the floor until both knees form roughly 90-degree angles.\nKeep your torso upright with your front knee tracking over your front foot at the bottom.\nPush through the front heel to drive yourself back up and step the front foot back to the start.\nAlternate legs each rep or finish all reps on one side before switching, depending on the program.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/forward-lunge/e98626ab1074c651ce644356d92c0621d412012ea2a4dac1cfc5889c69d8df5b.mp4",
-      thumbnailKey: "exercise-thumbnails/forward-lunge/f9f182a9eeeb8fabc95cb9c262173c85ba916617d95d61cbf072e3a5b321dfae.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/forward-lunge/e98626ab1074c651ce644356d92c0621d412012ea2a4dac1cfc5889c69d8df5b.mp4"
     ),
     WorkoutExercise(
       id: "freestyle-swim", name: "Freestyle Swim",
@@ -3928,8 +3760,7 @@ extension ProgramCatalog {
       instructions: "Float face down with your body straight and horizontal in the water.\nReach one arm forward, then angle the arm down to begin the pull.\nPull that hand down and back past your hip while the body rolls toward it.\nBring your bent recovering arm forward close to the surface as the opposite arm begins its pull.\nKick continuously from the hips with loose ankles and a small knee bend.\nLet your head follow your body roll with your face angled into the water.\n\nLog each timed swim or set distance as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/freestyle-swim/49a43f63c0305bd171811f996bced5e48e1d169104f555d13ce86d016199bcd1.mp4",
-      thumbnailKey: "exercise-thumbnails/freestyle-swim/f7a98fe1198fa825519e1cf9746c0e26672e6a0a8c7e57a966f33a142bb3f37c.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/freestyle-swim/49a43f63c0305bd171811f996bced5e48e1d169104f555d13ce86d016199bcd1.mp4"
     ),
     WorkoutExercise(
       id: "frog-pump", name: "Frog Pump",
@@ -3937,8 +3768,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back on the floor with your arms resting at your sides.\nPut the soles of your feet together and let your knees fall out to the sides.\nSlide your heels in toward your hips and flatten your lower back into the floor.\nTuck the pelvis under, then drive through the outer edges of your feet to lift the hips.\nSqueeze the glutes hard at the top without arching the lower back.\nLower the hips to just short of the floor and repeat for high reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/frog-pump/a503b3e0b9f0298e4a40e8aa3a194467c3645dced1d534ad187bb25552f4ba0b.mp4",
-      thumbnailKey: "exercise-thumbnails/frog-pump/0332441236d85e1c3572c7fd67ce1ef397c08ee2978c0351ccb39f8aa2958c5d.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/frog-pump/a503b3e0b9f0298e4a40e8aa3a194467c3645dced1d534ad187bb25552f4ba0b.mp4"
     ),
     WorkoutExercise(
       id: "frog-rock-back", name: "Frog Rock-Back",
@@ -3946,8 +3776,7 @@ extension ProgramCatalog {
       instructions: "Kneel on the floor and spread the knees to a comfortable width.\nPlace both hands on the floor ahead of the shoulders.\nKeep the knees, inner lower legs and feet supported on the floor.\nMaintain a comfortable back position as you move the hips gently backward.\nPause within an easy inner-thigh stretch without forcing the range.\nBring the hips forward to the starting position and repeat slowly.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/frog-rock-back/1ea091847ffe1df4b29a6dd771640291a094e9f28a7a0c3f2a1f299a5b0a32b0.mp4",
-      thumbnailKey: "exercise-thumbnails/frog-rock-back/e6e2255b27924f67f2b59d31a09639ae78f85b8e83a9d0b599b63e00fe3cb97a.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/frog-rock-back/1ea091847ffe1df4b29a6dd771640291a094e9f28a7a0c3f2a1f299a5b0a32b0.mp4"
     ),
     WorkoutExercise(
       id: "front-foot-elevated-split-squat", name: "Front-Foot-Elevated Split Squat",
@@ -3955,8 +3784,7 @@ extension ProgramCatalog {
       instructions: "Place a one to two inch riser on the floor and hold a dumbbell at each side.\nStep the working foot onto the riser and the other foot back into a split stance.\nStand tall with the rear heel lifted and your weight on the front foot.\nBend both knees together and lower until the rear knee is just above the floor.\nDrive through the front foot and extend the front knee to stand back up.\nFinish all reps on one side, then switch the front foot and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/front-foot-elevated-split-squat/933263a8179cc63e97ef260c7f711934095dc8f46c0b48fb8a62fffccd81363f.mp4",
-      thumbnailKey: "exercise-thumbnails/front-foot-elevated-split-squat/f1540ba6755a353ba9902dac65e334dc2cb59d0bbeedef24a2689a1c070b301b.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/front-foot-elevated-split-squat/933263a8179cc63e97ef260c7f711934095dc8f46c0b48fb8a62fffccd81363f.mp4"
     ),
     WorkoutExercise(
       id: "front-raise-to-pullover", name: "Front Raise to Pullover",
@@ -3964,8 +3792,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back with the knees bent, feet flat, and a dumbbell in each hand beside the hips.\nKeep a slight bend in the elbows and the ribs down.\nRaise both dumbbells from beside your hips in an arc over your chest, then continue lowering them behind your head until your upper arms near the floor.\nPull the bells back over the chest, then continue the arc toward the thighs.\nReverse the path to the overhead stretch and repeat.\nDo not bounce the weights off the floor or flare the ribs.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/front-raise-to-pullover/1688598fbb05b4f6371d63a062acd3ef0ec2e304acd571ec52150a5a409a3ce8.mp4",
-      thumbnailKey: "exercise-thumbnails/front-raise-to-pullover/bc49ad7f61e72679e42ec048b1afe84f5ee5637ea9dee5d8e0c60e152006d558.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/front-raise-to-pullover/1688598fbb05b4f6371d63a062acd3ef0ec2e304acd571ec52150a5a409a3ce8.mp4"
     ),
     WorkoutExercise(
       id: "glute-bridge", name: "Glute Bridge",
@@ -3973,8 +3800,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back with your knees bent and feet flat, hip-width apart.\nSet your arms close alongside your torso with the palms down.\nDraw your ribs down and flatten your lower back into the floor.\nPress through your heels and lift the hips by squeezing the glutes.\nStop when knees, hips and shoulders line up, then hold briefly.\nLower the hips back to the floor under control and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/glute-bridge/3a1a6ac0ede42becc3b8d014291d696529d73f32d1578506c0a1c6db737a3ab2.mp4",
-      thumbnailKey: "exercise-thumbnails/glute-bridge/f252bbe45e5453b7e5c259e59ea95957229e4ce47e56736cea455ffec135f241.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/glute-bridge/3a1a6ac0ede42becc3b8d014291d696529d73f32d1578506c0a1c6db737a3ab2.mp4"
     ),
     WorkoutExercise(
       id: "goblet-squat-prying-hold", name: "Goblet Squat Prying Hold",
@@ -3982,8 +3808,7 @@ extension ProgramCatalog {
       instructions: "Hold a kettlebell by the horns at the chest with the elbows tucked.\nSet the feet wide enough that you can sit between them with both heels down.\nSquat to the deepest position you can keep the torso tall.\nPlace the elbows inside the knees and gently press the knees out.\nShift the hips slightly side to side without standing up.\nKeep the kettlebell against the chest and the heels glued to the floor.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/goblet-squat-prying-hold/965dfc4945d90e576a2b96072cb21dd3db53151a0d23bd9aa58ac69197a58b0d.mp4",
-      thumbnailKey: "exercise-thumbnails/goblet-squat-prying-hold/1fe9340fe0c7612d089eb69719c593b16cabbef9a6aa0af6dcce06e2ce3b2a8b.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/goblet-squat-prying-hold/965dfc4945d90e576a2b96072cb21dd3db53151a0d23bd9aa58ac69197a58b0d.mp4"
     ),
     WorkoutExercise(
       id: "good-morning", name: "Bodyweight Good Morning",
@@ -3991,8 +3816,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with your feet hip-width apart and your hands behind your head.\nBrace your core, soften your knees, and let them bend slightly as your hips move back.\nPush your hips backward and bow your torso forward, keeping your back flat from head to tailbone.\nLower until you feel a deep stretch in the hamstrings or your torso is roughly parallel to the floor.\nDrive your hips forward to lift your torso back up to standing, squeezing your glutes at the top.\nReturn to standing, pause briefly, and start the next rep with soft knees.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/good-morning/77d585426b42b8e3cece079fca8d2d16a7441b22509f91c222b1291b266e3804.mp4",
-      thumbnailKey: "exercise-thumbnails/good-morning/7da5b2f4c8b017825b9e8df0e097f9940aab7a2f4858a4d66067dab088bdac74.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/good-morning/77d585426b42b8e3cece079fca8d2d16a7441b22509f91c222b1291b266e3804.mp4"
     ),
     WorkoutExercise(
       id: "half-kneeling-cable-face-pull", name: "Half-Kneeling Cable Face Pull",
@@ -4000,8 +3824,7 @@ extension ProgramCatalog {
       instructions: "Set the pulley above head height and attach a rope, then half-kneel facing the cable stack with one knee down and the other foot planted forward.\nGrip the rope with palms facing each other and arms extended forward at eye level with cable tension.\nPull the rope toward your forehead with the elbows flaring wide and high, leading with the upper arms.\nSeparate the rope ends as you pull, finishing with hands by your ears and elbows above your shoulders near head height.\nSqueeze the rear delts and mid-back hard at the end of the pull, keeping the chest tall.\nSlowly let the rope travel back to the start over 2 seconds and repeat for the prescribed reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/half-kneeling-cable-face-pull/2649179dbd8782a898e7fc243063abb6d8cd411b8c328c4050975f2a238e063c.mp4",
-      thumbnailKey: "exercise-thumbnails/half-kneeling-cable-face-pull/70023cc91fb10f1022aa39c5598ad5859065c963956048ab393a4b7f9e7646ed.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/half-kneeling-cable-face-pull/2649179dbd8782a898e7fc243063abb6d8cd411b8c328c4050975f2a238e063c.mp4"
     ),
     WorkoutExercise(
       id: "half-kneeling-hip-flexor-rock", name: "Half-Kneeling Hip Flexor Rock",
@@ -4009,8 +3832,7 @@ extension ProgramCatalog {
       instructions: "Kneel with the front foot flat, front shin vertical, and the rear knee on a small pad.\nKeep the torso upright and rest both hands on the hips.\nSqueeze the glute on the kneeling side and tuck the pelvis slightly.\nShift the hips forward until you feel a stretch in the front of the rear hip.\nRock back to the stacked start without losing the glute squeeze.\nFinish the reps, then switch the kneeling knee.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/half-kneeling-hip-flexor-rock/37603ecd26c72c2cec389b8bfc002714324f9e6b2dc082fbff797bcea4e26b5f.mp4",
-      thumbnailKey: "exercise-thumbnails/half-kneeling-hip-flexor-rock/18ff2d63b6cb725e9ebf544bbfbfcbe89a5dd979b6e2c6d911859febd332b226.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/half-kneeling-hip-flexor-rock/37603ecd26c72c2cec389b8bfc002714324f9e6b2dc082fbff797bcea4e26b5f.mp4"
     ),
     WorkoutExercise(
       id: "heel-and-toe-walk", name: "Heel and Toe Walk",
@@ -4018,8 +3840,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with the feet together and the arms hanging at the sides.\nRise onto the balls of both feet and walk forward with short steps, heels high.\nTurn around at the end of the lane.\nPull both toes up and walk back on the heels only, forefeet off the floor.\nKeep the torso upright and the steps short during both phases.\nDo not roll through a normal heel-to-toe gait in either half.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/heel-and-toe-walk/9e54c2d2d9ce97664cb960065b28346550ff904902860ee1cbdc2de8f8a9115b.mp4",
-      thumbnailKey: "exercise-thumbnails/heel-and-toe-walk/b256393830abdce1eb330c160ce1508b3cd9dcbf528f313e60291d6ec12c0a64.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/heel-and-toe-walk/9e54c2d2d9ce97664cb960065b28346550ff904902860ee1cbdc2de8f8a9115b.mp4"
     ),
     WorkoutExercise(
       id: "heel-elevated-dumbbell-front-squat", name: "Heel-Elevated Dumbbell Front Squat",
@@ -4027,8 +3848,7 @@ extension ProgramCatalog {
       instructions: "Place a weight plate on the floor and set both heels on its front edge, toes on the ground.\nHold a hex dumbbell at each shoulder in a front-rack position.\nBrace the trunk and sit the hips down between the feet.\nKeep the elbows up and the torso as vertical as the rack allows.\nDrive through the midfoot to stand without the heels sliding off the plate.\nDo not let the knees cave in or the dumbbells roll off the shoulders.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/heel-elevated-dumbbell-front-squat/af6643be4944321b9a915c1f976cb4dc184c92a714625a2e3437bac7b6babd66.mp4",
-      thumbnailKey: "exercise-thumbnails/heel-elevated-dumbbell-front-squat/2d008504614ea967c834e14f3f6aa667b2c6247e77e360fcbad39f3a093f3187.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/heel-elevated-dumbbell-front-squat/af6643be4944321b9a915c1f976cb4dc184c92a714625a2e3437bac7b6babd66.mp4"
     ),
     WorkoutExercise(
       id: "high-plank", name: "High Plank",
@@ -4036,8 +3856,7 @@ extension ProgramCatalog {
       instructions: "Start on all fours with your hands flat on the floor directly under your shoulders.\nStep both feet back one at a time until your legs are straight and your body is in a long line.\nPress the floor away to spread your shoulder blades and keep a slight rounding through the upper back.\nSqueeze your glutes and brace your abs to stop your hips from sagging or piking up.\nHold the position with steady breathing, eyes looking down between your hands to keep a neutral neck.\nLower your knees back to the floor with control after the target time and rest before the next set.\n\nBrace your abs and glutes and hold for 20 to 60 seconds. Log the hold as one rep.",
       stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/high-plank/a3402a77bd1eb6314078b089ecb2a4a02faf8b1163ebcbdd17eb55486156eec2.mp4",
-      thumbnailKey: "exercise-thumbnails/high-plank/6fb296976d46443788701705b1581ed48956e57239769efc78b87b567f706ae9.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/high-plank/a3402a77bd1eb6314078b089ecb2a4a02faf8b1163ebcbdd17eb55486156eec2.mp4"
     ),
     WorkoutExercise(
       id: "hiking", name: "Hiking",
@@ -4045,8 +3864,7 @@ extension ProgramCatalog {
       instructions: "Set your poles to a length that lets the elbows sit near ninety degrees.\nSettle into a walking rhythm you could hold for hours before adding terrain.\nPlant the opposite pole as each foot lands to share the load with the arms.\nShorten your stride and keep the torso upright as the grade steepens.\nControl the descent with bent knees and let the poles take some of the braking.\nEase the pace over the last stretch and stand tall to recover your breathing.\n\nLog each timed hike as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/hiking/4cd5d71550b34302ec58d516e845e055a9d91d9e3f1aa5281a89f8a3ffaeea1d.mp4",
-      thumbnailKey: "exercise-thumbnails/hiking/51e1985236133415be3965458770af87e3b716439ecea6c67686e8697a6f26ce.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/hiking/4cd5d71550b34302ec58d516e845e055a9d91d9e3f1aa5281a89f8a3ffaeea1d.mp4"
     ),
     WorkoutExercise(
       id: "hip-circles", name: "Hip Circles",
@@ -4054,8 +3872,7 @@ extension ProgramCatalog {
       instructions: "Stand with the feet hip-width apart and the toes slightly out.\nPlace both hands on the hips and stand tall through the trunk.\nPush the hips forward, then circle them to the side, back, and other side.\nKeep the feet flat and the knees almost straight.\nMake the circle as large as you can without twisting from the waist.\nReverse direction after the assigned number of turns.\n\nCount each circle as one rep.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/hip-circles/59f68ca06d210fcbad53429b35637962764751199ec7aa8ed76c9855d2301166.mp4",
-      thumbnailKey: "exercise-thumbnails/hip-circles/51bf88e154d912351c928ff2f81956e5c39057557410ad018f117bba215504df.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/hip-circles/59f68ca06d210fcbad53429b35637962764751199ec7aa8ed76c9855d2301166.mp4"
     ),
     WorkoutExercise(
       id: "hip-hinge-bodyweight-deadlift", name: "Bodyweight Deadlift",
@@ -4063,8 +3880,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with feet hip-width apart, arms hanging loose at your sides, and your core lightly braced.\nPush your hips back as if closing a car door with your butt, letting your knees bend just slightly.\nHinge forward at the hips with a flat back and let your open hands track alongside your thighs toward your upper shins.\nLower until you feel a strong stretch in your hamstrings, stopping before your torso reaches parallel to the floor.\nDrive through your heels and squeeze your glutes hard to stand back up to a tall position.\nLock out at the top by squeezing the glutes — do not lean back, just stand fully upright.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/hip-hinge-bodyweight-deadlift/d627ccc0781deff4b49a732eec79dcabae63be22b9405c01d773a52b89612f8d.mp4",
-      thumbnailKey: "exercise-thumbnails/hip-hinge-bodyweight-deadlift/b4daabcde7b71cfbfd10ce250ef7ef8384b77f2060109b0d3a3c039a580d8660.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/hip-hinge-bodyweight-deadlift/d627ccc0781deff4b49a732eec79dcabae63be22b9405c01d773a52b89612f8d.mp4"
     ),
     WorkoutExercise(
       id: "hip-hinge-drill", name: "Hip Hinge Drill",
@@ -4072,8 +3888,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with the feet about hip width and both hands resting on the hips.\nSoften the knees and brace the trunk so the spine stays long.\nPush the hips straight back and let the torso tip forward as one piece.\nStop when the torso is nearly parallel to the floor or the hamstrings pull.\nDrive the hips forward and stand tall by squeezing the glutes.\nRepeat slow hinges without rounding the low back or turning the move into a squat.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/hip-hinge-drill/25009c6c61dfa901e856cdbdfa1fd4d6ba4790e7e54a0ceb97ed14f51f5ada8b.mp4",
-      thumbnailKey: "exercise-thumbnails/hip-hinge-drill/8c8377a06417c7d2cac768d24d93d6e0a00544379a4001a94f94789cfd518375.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/hip-hinge-drill/25009c6c61dfa901e856cdbdfa1fd4d6ba4790e7e54a0ceb97ed14f51f5ada8b.mp4"
     ),
     WorkoutExercise(
       id: "hip-switch-90-90", name: "90/90 Hip Switch",
@@ -4081,8 +3896,7 @@ extension ProgramCatalog {
       instructions: "Start in a low half-kneeling position with your front foot on the floor, your front shin raised, and your back knee and shin down.\nPlace your hands lightly on the floor beside your front hip for balance, letting them lift off the floor as you rotate through the center.\nSit back onto your glutes, extending the back leg out to the side as you pivot through a wide seated position toward the opposite side.\nFinish in the mirrored low half-kneeling position with your new front foot on the floor and your back knee and shin down.\nKeep your chest upright and control the leg sweep smoothly as you rotate through the center.\nReverse the same path back to the start and continue alternating sides.\n\nCount each switch as one rep.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/hip-switch-90-90/a93eca6989a967e07c52956d1036da93e5e430797d8e0c12bcc8276b1ecd033c.mp4",
-      thumbnailKey: "exercise-thumbnails/hip-switch-90-90/f7e783ff550057618869f67f091f0458718424e23c18594d3698ed9e56f7cbc2.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/hip-switch-90-90/a93eca6989a967e07c52956d1036da93e5e430797d8e0c12bcc8276b1ecd033c.mp4"
     ),
     WorkoutExercise(
       id: "horizontal-leg-press", name: "Horizontal Leg Press",
@@ -4090,8 +3904,7 @@ extension ProgramCatalog {
       instructions: "Set the seat so your knees start bent to about 90 degrees.\nSit with your back and hips flat against the pad.\nPlace your feet on the plate at shoulder width and grip the handles.\nPress through both feet to straighten your legs almost fully and move the seat away from the fixed footplate.\nBend the knees and let the seat travel toward the fixed plate under control.\nPress back out just short of lockout and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/horizontal-leg-press/91d86a2339501d3f66f8a0b8db82b23e6a0a114f7a794743e6282c40f8d35242.mp4",
-      thumbnailKey: "exercise-thumbnails/horizontal-leg-press/be28a66f1bd3ee2611f2749a36c2a67e79186fa7578e9971bb77828c2ba089c4.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/horizontal-leg-press/91d86a2339501d3f66f8a0b8db82b23e6a0a114f7a794743e6282c40f8d35242.mp4"
     ),
     WorkoutExercise(
       id: "incline-bench-single-arm-preacher-curl", name: "Single-Arm Incline Bench Preacher Curl",
@@ -4099,8 +3912,7 @@ extension ProgramCatalog {
       instructions: "Set an adjustable bench to a steep incline and stand behind the high end of the pad.\nDrape the working upper arm over the top edge so the triceps rest flat on the backrest.\nHold a dumbbell with a supinated grip and let the arm hang long along the pad.\nBrace the free hand on the bench and keep the wrist straight.\nCurl the dumbbell by bending only at the elbow, stopping before the forearm goes vertical.\nLower under control until the arm is nearly straight, then switch arms.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/incline-bench-single-arm-preacher-curl/5ca3ac5170cb7514f3c5a4889b58fed18e9f06fcae4a55d257712b35be527a11.mp4",
-      thumbnailKey: "exercise-thumbnails/incline-bench-single-arm-preacher-curl/42e15ce454846f76336337c7f9a0a47e2e5133076dee4f6832a2acc80d83e91b.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/incline-bench-single-arm-preacher-curl/5ca3ac5170cb7514f3c5a4889b58fed18e9f06fcae4a55d257712b35be527a11.mp4"
     ),
     WorkoutExercise(
       id: "incline-dumbbell-fly-with-twist", name: "Incline Dumbbell Fly With Twist",
@@ -4108,8 +3920,7 @@ extension ProgramCatalog {
       instructions: "Sit on an incline bench with a dumbbell in each hand.\nLie back with the head and back supported and both feet planted.\nHold the dumbbells above the chest with the palms facing inward and elbows softly bent.\nOpen the arms in a wide arc, gradually rotating the hands through the demonstrated grip change.\nReverse the arc at a comfortable chest stretch and rotate back toward the starting grip.\nBring the weights above the chest without striking them together, then repeat under control.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/incline-dumbbell-fly-with-twist/466f842670defbfa6a0a699cb20a9a9e264d7517238800681509f4aa205918b3.mp4",
-      thumbnailKey: "exercise-thumbnails/incline-dumbbell-fly-with-twist/c75c6878d83be66df123e454112cf471018df9a1e34c3c9d85885bd53c2a38c5.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/incline-dumbbell-fly-with-twist/466f842670defbfa6a0a699cb20a9a9e264d7517238800681509f4aa205918b3.mp4"
     ),
     WorkoutExercise(
       id: "incline-push-up", name: "Incline Push-Up",
@@ -4117,8 +3928,7 @@ extension ProgramCatalog {
       instructions: "Place your hands on a sturdy box, slightly wider than shoulder-width, with arms straight.\nWalk your feet back until your body forms a long line from your head to your heels.\nBrace your core and squeeze your glutes so your hips don't sag or lift through the rep.\nLower your chest toward the box by bending your elbows at about a 45-degree angle from your torso.\nStop just before your chest touches the box, then press through your palms back to the start.\nLock out the arms at the top with your shoulder blades spread, then start the next rep.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/incline-push-up/8d472f61bed6336f78370e68d67b91cf38b68a77a3941ead4ba86a907562cca4.mp4",
-      thumbnailKey: "exercise-thumbnails/incline-push-up/5a9384d0beb26fa090a873fc132b69e542e1104c27f09aeffada079218e29d9d.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/incline-push-up/8d472f61bed6336f78370e68d67b91cf38b68a77a3941ead4ba86a907562cca4.mp4"
     ),
     WorkoutExercise(
       id: "inverted-row", name: "Inverted Row",
@@ -4126,8 +3936,7 @@ extension ProgramCatalog {
       instructions: "Set a barbell in a squat rack at about hip height.\nLie on your back under the bar and grip it with hands slightly wider than shoulder-width, palms facing forward.\nWalk your feet out and lift your hips so your body forms a straight line from your heels to your head.\nPull your chest up to the bar by driving your elbows down and back, keeping your core braced.\nTouch the bar with your chest and hold for a count, squeezing your shoulder blades together at the top.\nLower yourself slowly back to a full-arm hang over 2 to 3 seconds, then start the next rep.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/inverted-row/040dc93e51075db87be7de9185f57b7bcd29d089873b1079cc43733f4ab7f182.mp4",
-      thumbnailKey: "exercise-thumbnails/inverted-row/908920f689ccef85c1b6307f7691798f524d877422b5bc46796a4454c151bdb2.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/inverted-row/040dc93e51075db87be7de9185f57b7bcd29d089873b1079cc43733f4ab7f182.mp4"
     ),
     WorkoutExercise(
       id: "jump-rope", name: "Jump Rope",
@@ -4135,8 +3944,7 @@ extension ProgramCatalog {
       instructions: "Stand on the middle of the rope and check the handles reach your armpits.\nTake an athletic stance with your chest lifted and shoulders back.\nHold the handles out to either side with your elbows slightly bent.\nSweep both arms outward and up to bring the rope overhead, then lower your hands as the rope comes around.\nHop straight up with both feet to clear the rope.\nLand through the balls of your feet and keep your knees soft.\n\nLog each timed round as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/jump-rope/63a400d8a115e5c3a1e71cc1877c7d5df13a1fe0bf34adfec190ae1810cd77ab.mp4",
-      thumbnailKey: "exercise-thumbnails/jump-rope/73cd6d76039629b4a5d4c51ca4a35beb6460c9c8a7b162d81d581c6006ca5794.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/jump-rope/63a400d8a115e5c3a1e71cc1877c7d5df13a1fe0bf34adfec190ae1810cd77ab.mp4"
     ),
     WorkoutExercise(
       id: "jump-squat", name: "Jump Squat",
@@ -4144,8 +3952,7 @@ extension ProgramCatalog {
       instructions: "Stand with your feet shoulder-width apart and your hands together in front of your chest.\nDrop quickly into a quarter to half squat by bending your knees and pushing your hips back.\nBring your hands together in front of your chest as you lower into the squat.\nExplode upward by extending the hips, knees, and ankles all at once, sweeping your arms down and slightly behind your body.\nLand softly with bent knees and immediately absorb back into the squat position to cushion the impact.\nAfter absorbing the landing into the squat, drive straight into the next jump.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/jump-squat/f8fd7d576491959c39cec929d84e15c5529f9bd422102ddc2ef99fea5bb244f1.mp4",
-      thumbnailKey: "exercise-thumbnails/jump-squat/7040f263c0aad5754d2ff12eddc3510a55c38b1f28d3e0a512ebf7e2f54bf71e.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/jump-squat/f8fd7d576491959c39cec929d84e15c5529f9bd422102ddc2ef99fea5bb244f1.mp4"
     ),
     WorkoutExercise(
       id: "jumping-jack", name: "Jumping Jack",
@@ -4153,8 +3960,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with your legs straight and your arms at your sides.\nBend your knees slightly and load the feet ready to jump.\nJump your feet out past hip width as your arms sweep overhead.\nLand softly with your feet apart and your knees slightly bent, letting the balls of your feet touch first.\nJump the feet back together and bring your arms down to your sides.\nKeep the rhythm continuous for the prescribed time or repetitions.\n\nLog each round as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/jumping-jack/f1c79dcf32fbd6c8140cc12049e6d09fb92704985fe2585a3a0fda37371e9418.mp4",
-      thumbnailKey: "exercise-thumbnails/jumping-jack/0890592e4db435eb6e5102b6778f9c5d399a7a89a3c97c1e210f2b3d0810f68e.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/jumping-jack/f1c79dcf32fbd6c8140cc12049e6d09fb92704985fe2585a3a0fda37371e9418.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-bench-press", name: "Kettlebell Bench Press",
@@ -4162,8 +3968,7 @@ extension ProgramCatalog {
       instructions: "Sit on a flat bench with two kettlebells resting on your thighs, gripping the handles with palms facing in.\nLie back on the bench while using your knees to kick the kettlebells up to a racked position at your shoulders.\nSet your back with your shoulder blades pulled down and squeezed together against the bench.\nPress both kettlebells straight up to full arm extension, rotating the palms slightly inward at the top.\nLower the kettlebells slowly back to the racked position with the bells resting against your forearms.\nPause briefly at the bottom, then press back up explosively for the next rep.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-bench-press/28406387953a5699932c88d963ad6958c99868c0a6626c6ae67c42963a6bfb5f.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-bench-press/249ef78ae4099f8c0731a0da4cdf0e46cf647fd1e91790a83efd0935cc3980cb.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-bench-press/28406387953a5699932c88d963ad6958c99868c0a6626c6ae67c42963a6bfb5f.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-bench-supported-row", name: "Kettlebell Bench-Supported Row",
@@ -4171,8 +3976,7 @@ extension ProgramCatalog {
       instructions: "Stand in a staggered stance beside a flat bench, hinge forward with a flat back and brace your free hand on the bench.\nHold one kettlebell by the handle in the other hand, arm hanging straight down beneath your shoulder.\nBrace your core and keep your hips and shoulders square to the floor.\nRow the kettlebell up to the side of your ribs, driving the elbow back close to your body.\nSqueeze your shoulder blade toward your spine at the top, then lower the bell slowly until the arm is straight again.\nFinish all reps on one side, then switch hands and stance and repeat on the other arm.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-bench-supported-row/1b7c5d7c51488c2c4f8f9608377ce0d1f240ba8e6bc91bb9498e679dc717baca.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-bench-supported-row/ec242404cde079674155dd977f9ddd8730c3fb6fa6b4fd8bddadabc09ace8bf1.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-bench-supported-row/1b7c5d7c51488c2c4f8f9608377ce0d1f240ba8e6bc91bb9498e679dc717baca.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-bent-over-row", name: "Kettlebell Bent-Over Row",
@@ -4180,8 +3984,7 @@ extension ProgramCatalog {
       instructions: "Stand with feet shoulder-width apart and a kettlebell on the floor outside each foot.\nHinge at the hips with a flat back and grip both handles, letting the bells hang from straight arms.\nBrace your core and drive both elbows back to row the kettlebells toward the sides of your hips.\nSqueeze your shoulder blades together at the top and keep the elbows tucked close to your sides.\nLower the bells slowly back toward the floor, fighting the descent for the full range.\nRepeat for the full set without losing the hinge position or rocking the torso for momentum.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-bent-over-row/ef8ce585a7e97a3f467a922426c354aa560eb915b74a75b56463aedd02dee912.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-bent-over-row/74ec1df27e980d7d8eb8d8a170eeec51ca34217532c84c23ddc0b7b68e6b714a.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-bent-over-row/ef8ce585a7e97a3f467a922426c354aa560eb915b74a75b56463aedd02dee912.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-calf-raise", name: "Kettlebell Calf Raise",
@@ -4189,8 +3992,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with your feet hip-width apart, holding a kettlebell in each hand with your arms down at your sides.\nPlace both feet flat on the floor with the balls of your feet and heels in contact with the ground.\nBrace your core and keep your knees soft but straight throughout the entire rep.\nPress up onto the balls of your feet by squeezing your calves and lifting your heels as high as possible.\nPause for a count at the top with the calves fully contracted and your weight balanced.\nLower your heels slowly back to the floor over 2 to 3 seconds for a deep stretch, then drive back up.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/kettlebell-calf-raise/64658934d526478206d9ec4f9a033da923b8be9d20d7c15fcfb4c7b8fd7fbc15.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-calf-raise/a3a76c3a583e6d8be3bbd1803ef21e4dff5283627f3ef89d05609c69a907c47e.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/kettlebell-calf-raise/64658934d526478206d9ec4f9a033da923b8be9d20d7c15fcfb4c7b8fd7fbc15.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-curl", name: "Kettlebell Curl",
@@ -4198,8 +4000,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with your feet hip-width apart, holding a kettlebell in each hand by the handle, palms facing forward.\nLet the bells hang naturally below your wrists with your arms fully extended at your sides.\nBrace your core and keep your elbows pinned to your ribs throughout the rep.\nCurl both kettlebells up toward your shoulders by bending only at the elbows.\nSqueeze the biceps hard at the top with the bells hanging below your wrists for a clean contraction.\nLower the kettlebells slowly back to full arm extension over 2 to 3 seconds, then start the next rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/kettlebell-curl/694075216787d03c77ece9cc84d1ce66bfb5a6859c00d7c04804011f92752f01.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-curl/4a8cace580d906c2e758aaf926565e5aaa6f57018a5dd004f030d8ace092cd52.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/kettlebell-curl/694075216787d03c77ece9cc84d1ce66bfb5a6859c00d7c04804011f92752f01.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-curtsy-lunge", name: "Kettlebell Curtsy Lunge",
@@ -4207,8 +4008,7 @@ extension ProgramCatalog {
       instructions: "Hold a kettlebell at chest height in a goblet grip with both hands cupping the horns.\nStand tall with your feet hip-width apart and your core braced.\nStep one foot diagonally back and across behind your front leg, like you're starting a curtsy.\nLower your back knee toward the floor by bending both legs, keeping the front knee tracking over the front foot.\nDrive through the heel of your front foot to push back up to the start, returning the back leg to neutral.\nAlternate sides each rep, keeping your torso upright and the kettlebell tight to your chest throughout.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-curtsy-lunge/0e472469943eb447cb4c034c372a30a9d2d376ca51a30e994f590339f148ee10.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-curtsy-lunge/4ad5bc73b11a2dd47dcfc8147d712d99eca1e652459ac5303205ef5d613c6d61.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-curtsy-lunge/0e472469943eb447cb4c034c372a30a9d2d376ca51a30e994f590339f148ee10.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-farmers-carry", name: "Kettlebell Farmer's Carry",
@@ -4216,8 +4016,7 @@ extension ProgramCatalog {
       instructions: "Set two heavy kettlebells on the floor at your sides, just outside your feet.\nHinge down to grip both handles with a strong, full-fist grip and a neutral spine.\nStand up by pushing through your heels and locking out your hips and knees at the top.\nPull your shoulders down and back to stand tall with the kettlebells hanging at your sides.\nWalk forward with short, controlled steps, keeping your core braced and ribs stacked over hips.\nWalk for the target distance or time, then hinge to set the kettlebells down with control.\n\nLog each trip as one rep.",
       stoppingGuidance: "Set the weights down when your grip or posture starts to slip, before you lose control.",
       warmupGuidance: "Start with one shorter trip at a lighter weight, then build to your working load.",
-      restSeconds: 120, videoKey: "exercise-videos/kettlebell-farmers-carry/dced2d133bb36d36b0419933cf4b70d815764bc642145a07240f440037aea873.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-farmers-carry/d8892f3c8abbc24fc2702b71131fb9f94cdd8d76edea9f5d6be02b7d417fd3d3.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/kettlebell-farmers-carry/dced2d133bb36d36b0419933cf4b70d815764bc642145a07240f440037aea873.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-front-raise", name: "Kettlebell Front Raise",
@@ -4225,8 +4024,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with your feet hip-width apart, holding a kettlebell with both hands side by side on top of the handle.\nLet the kettlebell hang in front of your hips with your arms hanging down and shoulders pulled down and back.\nBrace your core to lock the torso in place so it can't swing or arch through the rep.\nRaise the kettlebell in an arc in front of you, letting your elbows bend as the bell rises.\nContinue lifting until your hands are above your head, with your elbows slightly bent and angled outward.\nLower the kettlebell slowly back to the start over 2 to 3 seconds, then begin the next rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/kettlebell-front-raise/877af4527c1d8b313b983808c30de90c669c926374a82bb1bdb60b80da899090.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-front-raise/6353e20babd0eec3b674f70852f16370eb43fde414cd19a9f380a5eeb277e6db.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/kettlebell-front-raise/877af4527c1d8b313b983808c30de90c669c926374a82bb1bdb60b80da899090.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-goblet-curl", name: "Kettlebell Goblet Curl",
@@ -4234,8 +4032,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with your feet hip-width apart and cup the sides of a single kettlebell near the base of its handle.\nLet the kettlebell hang in front of your hips with your arms straight and elbows pinned to your ribs.\nBrace your core to lock your torso so it doesn't swing or rock through the rep.\nCurl the kettlebell up toward your chest by bending both elbows together in a smooth motion.\nSqueeze your biceps hard at the top with the kettlebell at chest height, holding briefly for the contraction.\nLower the kettlebell slowly back to full arm extension over 2 to 3 seconds, then start the next rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/kettlebell-goblet-curl/346384b9bd8817477910997e0903291e7514e83b05587fc0c71c29a1d50de29b.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-goblet-curl/362a31f17b2209adef0203605923c304a7a30f26f0c98274a50ccc3dcb3a3bbe.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/kettlebell-goblet-curl/346384b9bd8817477910997e0903291e7514e83b05587fc0c71c29a1d50de29b.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-goblet-squat", name: "Kettlebell Goblet Squat",
@@ -4243,8 +4040,7 @@ extension ProgramCatalog {
       instructions: "Stand with your feet about shoulder width and your toes turned out slightly.\nHold a kettlebell by the horns with both hands at chest height.\nKeep the elbows tucked close to your ribs and brace your trunk.\nPush the hips back and bend the knees together to descend.\nLower into a partial squat, stopping with your hips above your knees.\nDrive through the whole foot to stand and reset at the top.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-goblet-squat/b4e9ed56daa3efddf7c9ab77b7762235080a194278fd71bed84c160b237c8ef9.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-goblet-squat/5d4c30c1e32115d85c54289b39078e9cc49b8f4fa5eb7ad2d691e1212504c892.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-goblet-squat/b4e9ed56daa3efddf7c9ab77b7762235080a194278fd71bed84c160b237c8ef9.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-gorilla-row", name: "Kettlebell Gorilla Row",
@@ -4252,8 +4048,7 @@ extension ProgramCatalog {
       instructions: "Stand over two kettlebells with feet wider than shoulder width and toes turned slightly out.\nHinge at the hips and grip both handles with a flat back, chest proud, and arms hanging straight down.\nBrace your core and row the working hand's kettlebell to your hip, keeping the elbow close to the ribs.\nLower the working hand's bell back to the floor under control while keeping the other arm extended on the grounded bell.\nRow the other kettlebell toward your hip, allowing your upper torso to turn with the pull while keeping your hips steady and your core braced.\nContinue alternating sides for the full set, keeping the hips square and the back flat throughout.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-gorilla-row/cd1511f53659d77b74dfa456769daf6e02ac8cda8210ab8f945cad79f02123a9.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-gorilla-row/f2d8c29acb8a09f95936fa0300074311e6faa07871c05e87487554d452c90294.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-gorilla-row/cd1511f53659d77b74dfa456769daf6e02ac8cda8210ab8f945cad79f02123a9.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-halo", name: "Kettlebell Halo",
@@ -4261,8 +4056,7 @@ extension ProgramCatalog {
       instructions: "Stand with the feet about hip width and hold one kettlebell by the horns at chest height, bell up.\nBrace the trunk and keep the ribs stacked over the pelvis.\nCircle the kettlebell around your head, letting the bell turn as it passes behind the crown.\nKeep both hands on the same horns for the whole circle.\nReturn to the chest and reverse the direction.\nRepeat slow, even circles without leaning the torso to make range.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/kettlebell-halo/626798cb270d7f50d03fd0a0fd17cf4329dfc3d5db88d89772812a8dbc11e151.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-halo/14850ba38e2712ead2c47053c2daecc2024ec2119f025b13c9a7f89887aff39f.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/kettlebell-halo/626798cb270d7f50d03fd0a0fd17cf4329dfc3d5db88d89772812a8dbc11e151.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-hip-thrust", name: "Kettlebell Hip Thrust",
@@ -4270,8 +4064,7 @@ extension ProgramCatalog {
       instructions: "Rest your upper back on a sturdy bench with your hips raised, holding a kettlebell on your hips with both hands.\nPlant your feet shoulder-width apart, knees bent, with your shins close to vertical at the top of the rep.\nBrace your core and drive through your heels to lift your hips up toward the ceiling.\nSqueeze your glutes hard at the top, with your torso and thighs forming a straight line.\nLower your hips slowly back toward the floor, keeping tension on the glutes the whole way down.\nReverse direction with your hips still above the floor and drive back up for the next rep without losing position.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-hip-thrust/a9c56e9b37a5ebc7669238d6499175c2c3757ba92dc937a82fc4042b66b1d6e2.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-hip-thrust/dcd6b7c8881949bf02100b1b42f534a5489bd44381ba1f2fbd785744af815b6b.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-hip-thrust/a9c56e9b37a5ebc7669238d6499175c2c3757ba92dc937a82fc4042b66b1d6e2.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-incline-bench-press", name: "Kettlebell Incline Bench Press",
@@ -4279,8 +4072,7 @@ extension ProgramCatalog {
       instructions: "Set an adjustable bench to a 30 to 45 degree incline and sit with a kettlebell in each hand on your thighs.\nLie back and use your knees to kick the kettlebells up to the rack position at your shoulders.\nPull your shoulder blades back and down into the bench and brace your core before pressing.\nPress both kettlebells up and slightly together until the arms are extended over the upper chest.\nLower the bells slowly back to the rack position with elbows tracking at about 45 degrees from the torso.\nPause briefly at the bottom with the chest stretched, then press back up for the next rep.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-incline-bench-press/b69ceadde92fb646a20370ad3d763b253e648101438858d941f866eb887482e7.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-incline-bench-press/5037dfb49283e74df48f28216f860500ced8827ea3828ef1317bfd810cbc15f0.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-incline-bench-press/b69ceadde92fb646a20370ad3d763b253e648101438858d941f866eb887482e7.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-jefferson-curl", name: "Kettlebell Jefferson Curl",
@@ -4288,8 +4080,7 @@ extension ProgramCatalog {
       instructions: "Stand on the floor holding a light kettlebell with both hands in front of your thighs.\nTuck your chin to your chest and begin rolling your spine down one vertebra at a time.\nLet the kettlebell travel down toward the floor as the spine flexes through its full range.\nReach the deepest comfortable stretch with knees mostly straight, not locked out.\nReverse the motion by stacking the spine back up from the lower back to the head.\nFinish standing tall with the kettlebell in front of the thighs and reset before the next rep.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/kettlebell-jefferson-curl/6c275f858e99ce1fc8855d46a0dcb360df13bbea9721b63116f3331727565d2f.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-jefferson-curl/1374894352d355aa3e097aba31dde7e7b780649aa0c13b2b5cd3558aeddd377d.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/kettlebell-jefferson-curl/6c275f858e99ce1fc8855d46a0dcb360df13bbea9721b63116f3331727565d2f.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-push-press", name: "Kettlebell Push Press",
@@ -4297,8 +4088,7 @@ extension ProgramCatalog {
       instructions: "Stand with feet shoulder-width apart and clean two kettlebells to the rack position at your shoulders, one in each hand.\nBrace your core and dip slightly at the knees and hips, keeping your torso vertical.\nDrive explosively through your heels to extend the legs and launch both kettlebells upward.\nPress both bells to full lockout overhead with your biceps alongside your ears and your wrists stacked.\nLower both kettlebells back to the rack position under control while standing tall.\nReset your stance and brace, then dip and drive again for the next rep.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-push-press/f2f77de738f130a11efd350e6eaffd68392942740ec1f0c3c5f9ab21e3493a60.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-push-press/eaec845f4cfb55a373d13fae409f1549e17693234df26edb82d4d5fb14261fba.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-push-press/f2f77de738f130a11efd350e6eaffd68392942740ec1f0c3c5f9ab21e3493a60.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-renegade-row", name: "Kettlebell Renegade Row",
@@ -4306,8 +4096,7 @@ extension ProgramCatalog {
       instructions: "Set two kettlebells on the floor about shoulder width apart and grip the handles.\nWalk the feet back and wide into a rigid high plank, wrists stacked under the shoulders.\nBrace the trunk so the hips stay level and do not pike or sag.\nRow one kettlebell to the lower ribs without rotating the pelvis.\nLower that bell under control, then row the other side.\nKeep the supporting arm straight and the head looking slightly ahead of the bells.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/kettlebell-renegade-row/d512d329c4fb4ba1afd7b9f7574ccd99ba30d1a20e381725dd8289b9ee4df834.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-renegade-row/e57a673671636caec56e3a3e6d7e5625c1ac3c08d15811973dce1e326c02d979.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/kettlebell-renegade-row/d512d329c4fb4ba1afd7b9f7574ccd99ba30d1a20e381725dd8289b9ee4df834.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-romanian-deadlift", name: "Kettlebell Romanian Deadlift",
@@ -4315,8 +4104,7 @@ extension ProgramCatalog {
       instructions: "Stand with feet hip-width apart and hold a kettlebell with both hands in front of your thighs.\nPull your shoulder blades back and brace your core to lock the spine in a neutral position.\nPush your hips back and let the kettlebell travel down the front of your legs with a slight knee bend.\nLower the bell until you feel a deep stretch in the hamstrings, usually around mid-shin.\nDrive your hips forward to stand back up, keeping the kettlebell close to your body the whole way.\nSqueeze your glutes hard at the top and reset your brace before the next rep.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-romanian-deadlift/35fe64f493175d5f60d60bf93a8194a2589b81d99bb905824f0e7763d3f652bc.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-romanian-deadlift/7a5d05dc23426cb457f15c424647e3fba0f0d00b35445759cf3e7e0e75243c9a.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-romanian-deadlift/35fe64f493175d5f60d60bf93a8194a2589b81d99bb905824f0e7763d3f652bc.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-seated-overhead-press", name: "Seated Kettlebell Overhead Press",
@@ -4324,8 +4112,7 @@ extension ProgramCatalog {
       instructions: "Sit on a bench with back support and a kettlebell in each hand, racked at your shoulders.\nPlant your feet flat on the floor and brace your core to lock the torso in place.\nPress both kettlebells straight up overhead until the arms are fully extended.\nFinish with the wrists stacked over the elbows and the bells resting on the back of the forearms.\nLower both bells slowly under control, letting the elbows bend out to the sides before bringing them into the shoulder rack.\nPause briefly at the bottom, reset the brace, and press again for the next rep.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-seated-overhead-press/18593fd25cffe0e0ba8fed5865a9f9b371aff2c143687f637ede36e7ee3b2927.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-seated-overhead-press/9e03f890288c8ee41046e05ff930f6088aa62cfc17fbca9dcffe8111297ee5fc.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-seated-overhead-press/18593fd25cffe0e0ba8fed5865a9f9b371aff2c143687f637ede36e7ee3b2927.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-shrug", name: "Kettlebell Shrug",
@@ -4333,8 +4120,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with feet hip-width apart and a kettlebell in each hand hanging at your sides.\nPull your shoulder blades back and down to set a tall, neutral starting position.\nLift both shoulders straight up toward your ears without bending the elbows.\nPause briefly at the top with the traps fully contracted, keeping the chin neutral.\nLower the kettlebells slowly back to the start by letting the shoulders drop under control.\nRepeat for the full set, keeping the lift purely vertical without rolling the shoulders.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/kettlebell-shrug/858821ff5dd5abe18b3fd7b7baaf703a6d0dbc392f00f77a42515c40dacc7537.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-shrug/a623d70350b9116a7a6da6b7a7eaf997ce5bd3a6c990fe63a0d5cdc799afaba1.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/kettlebell-shrug/858821ff5dd5abe18b3fd7b7baaf703a6d0dbc392f00f77a42515c40dacc7537.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-single-arm-row", name: "Standing Single-Arm Kettlebell Row",
@@ -4342,8 +4128,7 @@ extension ProgramCatalog {
       instructions: "Stand with both feet planted in a wide stance, bend one knee, and brace your free forearm across that thigh near the knee.\nReach down and grip a kettlebell with the working hand, letting the arm hang straight from the shoulder.\nBrace your core and keep your back flat with your torso angled above horizontal.\nRow the kettlebell up to your hip, leading with the elbow and keeping it close to your ribs.\nSqueeze your shoulder blade in toward the spine at the top, then lower the bell slowly back down.\nFinish all reps on one side before switching positions and repeating on the other arm.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-single-arm-row/fa784b0c3f58023a4a483da8a1e55ca1a3895ffc96077d8fbf2278ccf4662b9e.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-single-arm-row/0a67db9cc0e70eb5ce4cbdfecba2f05f5143278659b963effb1acb51bfc90ac2.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-single-arm-row/fa784b0c3f58023a4a483da8a1e55ca1a3895ffc96077d8fbf2278ccf4662b9e.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-suitcase-carry", name: "Kettlebell Suitcase Carry",
@@ -4351,8 +4136,7 @@ extension ProgramCatalog {
       instructions: "Deadlift one kettlebell in a firm grip and stand tall with the arm hanging at your side.\nBrace your abs so the shoulders and hips stay level.\nKeep the free arm relaxed and the eyes forward.\nWalk a set distance with even, controlled steps.\nDo not lean toward the weight or hike the loaded shoulder.\nSet the kettlebell down, switch hands, and walk back.\n\nSwitch hands each trip and log each trip as one rep.",
       stoppingGuidance: "Set the weights down when your grip or posture starts to slip, before you lose control.",
       warmupGuidance: "Start with one shorter trip at a lighter weight, then build to your working load.",
-      restSeconds: 120, videoKey: "exercise-videos/kettlebell-suitcase-carry/01b410a1bdcea21f87243e630a54e892a0d169aa02eaef66a0a553969753c454.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-suitcase-carry/248c7add9df9e0ce405b0ff0b635615decbd69f00aa03741f3237456cbf34b0b.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/kettlebell-suitcase-carry/01b410a1bdcea21f87243e630a54e892a0d169aa02eaef66a0a553969753c454.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-sumo-deadlift", name: "Kettlebell Sumo Deadlift",
@@ -4360,8 +4144,7 @@ extension ProgramCatalog {
       instructions: "Stand with feet wider than shoulder width and toes turned out about 30 degrees.\nSet the kettlebell on the floor between your feet, directly under your hips.\nHinge at the hips, bend the knees, and grip the kettlebell handle with both hands.\nBrace your core, lift your chest, and flatten your back into a strong starting position.\nDrive through your heels to stand up tall, finishing with squeezed glutes and locked-out hips.\nLower the kettlebell back to the floor under control by hinging the hips back and bending the knees.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-sumo-deadlift/d18723ee32441f8eaea529c0323f2a6fd68a506146e8b9354e77c1e3f0886661.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-sumo-deadlift/3751387875ca4bae6a863f4f84c4c9b0084d80b3c6aef189fb886d93690a45b6.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-sumo-deadlift/d18723ee32441f8eaea529c0323f2a6fd68a506146e8b9354e77c1e3f0886661.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-swing", name: "Kettlebell Swing",
@@ -4369,8 +4152,7 @@ extension ProgramCatalog {
       instructions: "Set your feet shoulder-width apart and hold a kettlebell by the handle with both hands.\nHinge at the hips, keeping both hands on the handle as the bell swings back between your legs.\nHike the kettlebell back between your legs, keeping your back flat and arms relaxed.\nSnap your hips forward explosively to launch the kettlebell up to chest height with straight arms.\nLet the bell float briefly at the top, then let it fall back down and load the next hinge.\nCatch the bell between your legs with a soft hinge and immediately drive into the next rep.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-swing/5173302d1cb9cd65030df46336bfe70888d8c6c83694c5e9ca8e66f2a331986a.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-swing/44248c131554018f7bf31420af3d41f0ee1f062864e4ed81f8c3f855bb922bd7.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-swing/5173302d1cb9cd65030df46336bfe70888d8c6c83694c5e9ca8e66f2a331986a.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-thruster", name: "Kettlebell Thruster",
@@ -4378,8 +4160,7 @@ extension ProgramCatalog {
       instructions: "Stand with feet shoulder-width apart and a kettlebell racked at each shoulder.\nBrace your core and squat down by pushing your hips back and bending the knees.\nLower until your hips are below your knees, keeping the chest tall and bells racked.\nDrive explosively through your heels to rise out of the squat.\nAs you rise, use the leg drive to launch the kettlebells overhead and lock out at the top with arms extended.\nLower the bells back to the rack position and immediately squat into the next rep.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-thruster/bba11b6ab77945d77165acefe2f7e0db2a3546d849beb1b64e60d3180e2d6330.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-thruster/4fc8ad8101b5111f54c5b1059ac811952f52021a08549f574e44819e9f967af1.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-thruster/bba11b6ab77945d77165acefe2f7e0db2a3546d849beb1b64e60d3180e2d6330.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-turkish-get-up", name: "Kettlebell Turkish Get-Up",
@@ -4387,8 +4168,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back and press the kettlebell straight up over the shoulder with a firm grip.\nBend the knee on the loaded side and plant that foot, with the free arm out at forty-five degrees.\nDrive through the planted foot, roll toward the free side, and press through the planted free hand to raise your torso.\nLift your hips and sweep the straight leg back underneath you into a half-kneeling position.\nBring your torso upright in half-kneeling, then drive through the front foot and bring the rear foot forward to stand tall with the kettlebell overhead.\nReverse every step in order to return to the floor and finish the repetition.\n\nCount each side as one rep.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-turkish-get-up/5289a6df8faace5745876c4d9defaacf68e83fb39f37f570bae84eb0c20af4c9.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-turkish-get-up/7fde814e4e7b9ff89dea7e1d263ab57ec8e4a581feb432b2bfd582f6ae36f1d3.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-turkish-get-up/5289a6df8faace5745876c4d9defaacf68e83fb39f37f570bae84eb0c20af4c9.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-walking-lunge", name: "Kettlebell Walking Lunge",
@@ -4396,8 +4176,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a kettlebell hanging in each hand and the feet about hip width.\nBrace the trunk and keep the bells still against the thighs.\nStep forward and drop until the front thigh is near parallel and the back knee is close to the floor.\nDrive through the front foot and bring the trailing leg through into the next step.\nKeep the torso upright and the front knee tracking over the second toe.\nContinue walking lunges for the set, then set the bells down with a hinge.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-walking-lunge/f8fd3aa418a6b290753b01879471660b12e0717d2a5aa6dc73551191f6ff9b5b.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-walking-lunge/69785d929ffcda183aa00cb3eca8f183c19101a1e26fb735741f39215f4ab50b.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-walking-lunge/f8fd3aa418a6b290753b01879471660b12e0717d2a5aa6dc73551191f6ff9b5b.mp4"
     ),
     WorkoutExercise(
       id: "kettlebell-windmill", name: "Kettlebell Windmill",
@@ -4405,8 +4184,7 @@ extension ProgramCatalog {
       instructions: "Stand with feet wider than shoulder width and press a kettlebell straight overhead with one arm.\nTurn your front foot out about 45 degrees before you hinge. Keep your gaze on the overhead kettlebell as you lower.\nPush your hips toward the side of the locked-out arm while keeping the bell straight up.\nHinge sideways and reach the lower hand down the inside of the front leg toward the floor.\nPause at the deepest position with the bell stacked over the shoulder and the back leg straight.\nReverse the hinge by driving the hips back under the kettlebell to return to standing.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kettlebell-windmill/39cdc997f9ab1899c35d07eedb0096028cba9059939745dd1232144290c36002.mp4",
-      thumbnailKey: "exercise-thumbnails/kettlebell-windmill/99c7e7dc19007299637ccb213ea24942e53039169a34b1995d87927e5be50555.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kettlebell-windmill/39cdc997f9ab1899c35d07eedb0096028cba9059939745dd1232144290c36002.mp4"
     ),
     WorkoutExercise(
       id: "kickstand-dumbbell-romanian-deadlift", name: "Kickstand Dumbbell Romanian Deadlift",
@@ -4414,8 +4192,7 @@ extension ProgramCatalog {
       instructions: "Hold a dumbbell in each hand and stand with your feet hip-width apart.\nStep one foot back so its toes sit well behind the front heel.\nLift the rear heel and shift your weight onto the front foot.\nSoften the front knee and push the hips straight back.\nLower until you feel the front hamstring stretch, keeping the spine long.\nDrive the hips forward to stand, then finish the set and switch sides.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/kickstand-dumbbell-romanian-deadlift/98fde5c92139df49aae8190e88dddb65744465393fbc1da788890476903e1d77.mp4",
-      thumbnailKey: "exercise-thumbnails/kickstand-dumbbell-romanian-deadlift/d57f5e819a2c402ff8535ca9ef4985272a4fc3e30e077fb9a4fa5a96f8ed8390.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/kickstand-dumbbell-romanian-deadlift/98fde5c92139df49aae8190e88dddb65744465393fbc1da788890476903e1d77.mp4"
     ),
     WorkoutExercise(
       id: "knee-push-up", name: "Knee Push-Up",
@@ -4423,8 +4200,7 @@ extension ProgramCatalog {
       instructions: "Start on all fours with hands placed slightly wider than shoulder width on the floor.\nWalk your hands forward and lower your hips so your body forms a straight line from head to knees.\nBrace your core, squeeze your glutes, and pull your shoulder blades back and down.\nLower your chest toward the floor under control with elbows tracked at about 45 degrees from your torso.\nPause briefly with your chest just above the floor, keeping full-body tension throughout.\nPress back up through the palms until your arms lock out, then reset for the next rep.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/knee-push-up/89e311bb5ee6ce99f78472fa8b38ad4d9a845bcff5538ad088b2f9b70cc5cbfc.mp4",
-      thumbnailKey: "exercise-thumbnails/knee-push-up/c578e86918889dca78070cc34262270568d6a4354fa6bad4480e14132817b4e9.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/knee-push-up/89e311bb5ee6ce99f78472fa8b38ad4d9a845bcff5538ad088b2f9b70cc5cbfc.mp4"
     ),
     WorkoutExercise(
       id: "landmine-press", name: "Landmine Press",
@@ -4432,8 +4208,7 @@ extension ProgramCatalog {
       instructions: "Wedge one end of a barbell into a landmine sleeve or a padded corner.\nStand facing the free end of the bar with your feet about hip-width apart. Start with the bar alone or add plates as needed.\nCup the free end with both hands and bring it to chest height.\nBrace your core, squeeze your glutes and keep your torso upright.\nPress the bar up and away along its arc until both arms are straight.\nHold briefly, then lower the bar back to your chest under control.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/landmine-press/4dc0b50af1c513bfbe7bec817be016e0aee49b13b5717751af3e701c63f30326.mp4",
-      thumbnailKey: "exercise-thumbnails/landmine-press/a9e518caa65aad37d9c362a9b7c7cef0dbae7de93427a7e204bc0b749cf3f28d.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/landmine-press/4dc0b50af1c513bfbe7bec817be016e0aee49b13b5717751af3e701c63f30326.mp4"
     ),
     WorkoutExercise(
       id: "landmine-t-bar-row", name: "Landmine T-Bar Row",
@@ -4441,8 +4216,7 @@ extension ProgramCatalog {
       instructions: "Anchor a barbell in a landmine attachment and load plates on the open end.\nStraddle the bar near the loaded end and place both hands directly around the shaft behind the plates.\nHinge at the hips with a flat back and grip the bar with both hands, arms extended.\nBrace your core and row the bar up toward your upper abdomen, leading with the elbows.\nSqueeze your shoulder blades together at the top with your hands close to your upper abdomen.\nLower the bar slowly back to the start, fighting the descent through the full range.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/landmine-t-bar-row/cef628c4c259d6202792be4ad40d539b9b71cd0f1c4997741231252d0c6221d7.mp4",
-      thumbnailKey: "exercise-thumbnails/landmine-t-bar-row/49d4be3790c19e6cc867b2e7fe111bf91c573da04b360d755872d30dd77d44e1.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/landmine-t-bar-row/cef628c4c259d6202792be4ad40d539b9b71cd0f1c4997741231252d0c6221d7.mp4"
     ),
     WorkoutExercise(
       id: "lat-pulldown", name: "Lat Pulldown",
@@ -4450,8 +4224,7 @@ extension ProgramCatalog {
       instructions: "Attach a wide bar to the high pulley and set the thigh pad snug.\nSit down and take the bar with palms forward and hands well outside your shoulders.\nSit tall with a slight backward lean and your arms fully extended.\nPull your shoulder blades down before you bend your elbows.\nDraw the bar down in front of your head to just below chin height and pause with the lats contracted.\nLet the bar rise slowly to full arm extension and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/lat-pulldown/d0f7f22aadc09a337893d2467d5d2b61d04a79f2062179deec71365b337eea4c.mp4",
-      thumbnailKey: "exercise-thumbnails/lat-pulldown/29dcbd2092709dfea604f68446f8423e83e791492728492aec53429d6707f0d4.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/lat-pulldown/d0f7f22aadc09a337893d2467d5d2b61d04a79f2062179deec71365b337eea4c.mp4"
     ),
     WorkoutExercise(
       id: "lateral-lunge", name: "Lateral Lunge",
@@ -4459,8 +4232,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with feet hip-width apart, hands at your chest, and your core braced for balance.\nTake a wide step out to one side and plant the foot flat with toes pointing forward.\nSit your hips back and bend the stepping leg, keeping the trailing leg straight and the chest tall.\nLower until the working thigh is roughly parallel to the floor and you feel a stretch in the inner thigh.\nPush through the heel of the working leg to drive back up to standing in one strong motion.\nRepeat on the opposite side and continue alternating for the prescribed reps.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/lateral-lunge/3f09cee270b6f03237c0789f4722568f918c65e30aa01df12d2df04256cd7f78.mp4",
-      thumbnailKey: "exercise-thumbnails/lateral-lunge/f01907bcb43cb36ea4d654bd9ec63dd1400ff78c05762cd9416027ff54b58d3c.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/lateral-lunge/3f09cee270b6f03237c0789f4722568f918c65e30aa01df12d2df04256cd7f78.mp4"
     ),
     WorkoutExercise(
       id: "lateral-raise-to-front-raise", name: "Lateral Raise to Front Raise",
@@ -4468,8 +4240,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with a dumbbell in each hand in front of the outer thighs, palms facing the thighs.\nBrace the trunk and keep a slight bend in both elbows.\nRaise both bells out to the sides until the upper arms are about parallel to the floor.\nSweep the bells forward at that same height until they are in front of the chest, about shoulder-width apart.\nLower under control back to the thighs.\nRepeat without shrugging the traps or swinging the torso.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/lateral-raise-to-front-raise/e4908846e4b1199e5676e96bc57b2c6a91a4f8a8e9e59fc76fdf779fb88f611e.mp4",
-      thumbnailKey: "exercise-thumbnails/lateral-raise-to-front-raise/11a5892b3a1804129f82675973d5acbc8bb5d4ac2c806e9204c22c09902d5a92.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/lateral-raise-to-front-raise/e4908846e4b1199e5676e96bc57b2c6a91a4f8a8e9e59fc76fdf779fb88f611e.mp4"
     ),
     WorkoutExercise(
       id: "leaning-single-arm-lateral-raise", name: "Leaning Single-Arm Lateral Raise",
@@ -4477,8 +4248,7 @@ extension ProgramCatalog {
       instructions: "Stand beside a sturdy post and grip it with the inside hand at about chest height.\nPlace both feet near the post and lean away until the working arm hangs clear of the hip.\nHold one dumbbell in the outside hand with a slight elbow bend and the palm facing in.\nBrace the trunk so only the working arm moves.\nRaise the dumbbell out to the side until the working elbow is above shoulder height.\nLower slowly into the hang, then finish the set and switch sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/leaning-single-arm-lateral-raise/0ae4b3b27073684ab66ae8c7d76ca2f6fd1994e70de947b452b7fc8e015c7af2.mp4",
-      thumbnailKey: "exercise-thumbnails/leaning-single-arm-lateral-raise/d7338d1766c2657cd1bd1481a6fb3f75909c8320f14575d2230928084a388512.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/leaning-single-arm-lateral-raise/0ae4b3b27073684ab66ae8c7d76ca2f6fd1994e70de947b452b7fc8e015c7af2.mp4"
     ),
     WorkoutExercise(
       id: "leg-swing", name: "Leg Swing",
@@ -4486,8 +4256,7 @@ extension ProgramCatalog {
       instructions: "Stand in profile next to a wall and place the inside hand on it for balance.\nShift onto the far stance leg with a soft knee and a quiet torso.\nSwing the near leg forward from the hip, keeping it nearly straight without locking the knee.\nLet the same leg swing back past the stance leg under control.\nKeep the toes pointing forward and the pelvis from twisting.\nBuild range as the hip warms, then switch sides.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/leg-swing/9b1eeda89e00a0b9e3b719105f645a872b499b29fe6a84136e201bbed8c05f8c.mp4",
-      thumbnailKey: "exercise-thumbnails/leg-swing/213922e3f0a860f4961d7175d8f525752bfe03a0fb578f38c2e3d7e671b675bf.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/leg-swing/9b1eeda89e00a0b9e3b719105f645a872b499b29fe6a84136e201bbed8c05f8c.mp4"
     ),
     WorkoutExercise(
       id: "lunge-sprint", name: "Lunge Sprint",
@@ -4495,8 +4264,7 @@ extension ProgramCatalog {
       instructions: "Stand tall, then step into a long split so the front thigh is near parallel.\nAt the bottom of the lunge, keep the back knee close to the floor and the front shin fairly vertical.\nSet the opposite arm forward and the same-side arm back, as in a sprint.\nBrace the trunk so the hips stay square and the torso does not collapse.\nDrive through the front foot to stand tall, bring the rear knee to hip height, then step back into the same lunge.\nFinish the reps on that leg, then switch the split and the arm drive.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/lunge-sprint/f5fdea38c183271121dbf55d7cb096e127504200b1bb9d5cd006e3b0ed15681e.mp4",
-      thumbnailKey: "exercise-thumbnails/lunge-sprint/5b63b3eef348ee772ab84b1281a5b42d582d780877a5f4d391f8c15df4ef5772.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/lunge-sprint/f5fdea38c183271121dbf55d7cb096e127504200b1bb9d5cd006e3b0ed15681e.mp4"
     ),
     WorkoutExercise(
       id: "lying-single-arm-lateral-raise", name: "Side-Lying Single-Arm Lateral Raise",
@@ -4504,8 +4272,7 @@ extension ProgramCatalog {
       instructions: "Lie fully on your side with stacked legs and a dumbbell resting on your outer thigh.\nKeep the spine long and the neck in line with the torso, eyes facing forward.\nSet the shoulder blade slightly down and back, with a soft bend in the working elbow.\nRaise the dumbbell off the thigh on a slight scaption path, a little in front of the body.\nStop when the working arm is nearly vertical, with the dumbbell above the shoulder.\nLower under control without parking the dumbbell on the thigh, then switch sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/lying-single-arm-lateral-raise/f6e74911749db675573ab7dfff66607f3652f028dcdd4d481ae1dbf54d2bebcb.mp4",
-      thumbnailKey: "exercise-thumbnails/lying-single-arm-lateral-raise/cfbf77fbf958925a8d962717017be802a1f08921ddbf96cc2a1ad887ae4f51b2.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/lying-single-arm-lateral-raise/f6e74911749db675573ab7dfff66607f3652f028dcdd4d481ae1dbf54d2bebcb.mp4"
     ),
     WorkoutExercise(
       id: "lying-single-arm-rear-lateral-raise", name: "Lying Single-Arm Rear Lateral Raise",
@@ -4513,8 +4280,7 @@ extension ProgramCatalog {
       instructions: "Set an incline bench and rest your chest on the upper pad with both feet planted wide.\nHold one dumbbell in the working hand and let that arm hang straight down.\nBrace the free forearm across the top of the pad so the torso stays still.\nKeep a slight bend in the working elbow and raise the dumbbell out to the side.\nStop when the upper arm reaches about shoulder height without shrugging.\nLower under control to a full hang, finish the set, then switch arms.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/lying-single-arm-rear-lateral-raise/9f6525a0446b39b4db9f08c9edfc608be355b6c59a740b18798807764f919f7a.mp4",
-      thumbnailKey: "exercise-thumbnails/lying-single-arm-rear-lateral-raise/6540a0b9994fa110d290d046619303e9e12ee9e22dad97f0ebeb8c429d9c0ae5.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/lying-single-arm-rear-lateral-raise/9f6525a0446b39b4db9f08c9edfc608be355b6c59a740b18798807764f919f7a.mp4"
     ),
     WorkoutExercise(
       id: "machine-assisted-pull-up", name: "Machine-Assisted Pull-Up",
@@ -4522,8 +4288,7 @@ extension ProgramCatalog {
       instructions: "Select a counterweight on the stack; more weight means more assistance.\nTake the overhead handles with an overhand grip and rest both knees on the assistance pad.\nKeep both knees on the assist pad and let your arms straighten.\nBrace your core and pull your shoulder blades down.\nDrive your elbows down and back until your chin clears the handles.\nLower yourself under control to a full hang and repeat.\n\nLog the assistance weight in your notes.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/machine-assisted-pull-up/248f125ad1c4808ee24d0c70255bbeabbf657ff69a0cad9a7209128b8e468921.mp4",
-      thumbnailKey: "exercise-thumbnails/machine-assisted-pull-up/5033d1bd657b073e7d90f1d5d8caf3f737165cf8b52d95ace561ed2ca256eebf.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/machine-assisted-pull-up/248f125ad1c4808ee24d0c70255bbeabbf657ff69a0cad9a7209128b8e468921.mp4"
     ),
     WorkoutExercise(
       id: "machine-crunch", name: "Machine Crunch",
@@ -4531,8 +4296,7 @@ extension ProgramCatalog {
       instructions: "Sit on the machine and adjust the seat so your back rests against the support pad and the overhead handles are within reach.\nGrip the overhead handles with both hands and rest your lower legs against the padded roller, keeping your feet off the floor.\nBrace your core and curl your ribcage down toward your hips, keeping the motion in the abs.\nPause briefly at the bottom of the curl, squeezing the abs hard before reversing the motion.\nReturn slowly to the start over 2 to 3 seconds, keeping tension on the abs the entire way up.\nRepeat for the prescribed reps under control, never letting the weight stack slam back to rest between reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/machine-crunch/6558a3024c9a5f7d7f7a9d0c4490a50105643f32f2bb9675d4c6a86b07b4e5d3.mp4",
-      thumbnailKey: "exercise-thumbnails/machine-crunch/ef858a459db5ddbb4c40202e24239dd7bc06650b323137bd8c7e3943eac8e3ee.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/machine-crunch/6558a3024c9a5f7d7f7a9d0c4490a50105643f32f2bb9675d4c6a86b07b4e5d3.mp4"
     ),
     WorkoutExercise(
       id: "machine-dip", name: "Machine Dip",
@@ -4540,8 +4304,7 @@ extension ProgramCatalog {
       instructions: "Set the seat height so the handles sit beside your hips and upper thighs when your arms are fully extended down.\nGrip the handles with palms facing each other and press your back firmly into the pad.\nPush the handles down and slightly forward by extending the elbows and engaging the chest and triceps.\nLock out at the bottom without slamming the joints, holding the squeeze for a beat.\nLet the handles return slowly over 2 to 3 seconds to lower-chest height, letting your elbows travel back and bend past 90 degrees as far as comfortable.\nReset your posture and repeat for the prescribed reps, keeping the chest tall the whole set.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/machine-dip/456cd7f88d643a944fcf4fc3f075c55b9b90d4627d7a5f9eccf7898c4648eade.mp4",
-      thumbnailKey: "exercise-thumbnails/machine-dip/b254c60c467a49137d6673914b94f518e8a729d3175dd0b37080798f5ffeb128.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/machine-dip/456cd7f88d643a944fcf4fc3f075c55b9b90d4627d7a5f9eccf7898c4648eade.mp4"
     ),
     WorkoutExercise(
       id: "machine-goblet-sissy-squat", name: "Machine Goblet Sissy Squat",
@@ -4549,8 +4312,7 @@ extension ProgramCatalog {
       instructions: "Stand on the sissy-squat station with both feet on the footplate, your ankles against the rollers, and your calves against the pad.\nHold one dumbbell at the chest in a goblet grip with the elbows tucked.\nBrace your trunk and keep your torso upright throughout the squat.\nBend your knees and sit your hips back and down while keeping your shins vertical between the pads.\nDescend as far as you can control without losing the upright chest.\nDrive through the feet to extend the knees and return to standing.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/machine-goblet-sissy-squat/5a25e9f6e722e2c0366cf95f38dc1c3b5b174661531f5262fbf8290334a13418.mp4",
-      thumbnailKey: "exercise-thumbnails/machine-goblet-sissy-squat/11bba13753395f590f717b4bad4d871258c67af77ba74295c0d28eb25bb9f14c.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/machine-goblet-sissy-squat/5a25e9f6e722e2c0366cf95f38dc1c3b5b174661531f5262fbf8290334a13418.mp4"
     ),
     WorkoutExercise(
       id: "machine-hip-abduction", name: "Machine Hip Abduction",
@@ -4558,8 +4320,7 @@ extension ProgramCatalog {
       instructions: "Set the starting width so your knees begin just inside neutral.\nSit upright with your back flat against the pad.\nPlace the outside of each thigh against the pads and grip the handles.\nPress the legs apart until the hips reach the end of comfortable range.\nHold the open position for a beat and keep the pelvis still.\nReturn slowly to the start, letting the stack settle at its resting position.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/machine-hip-abduction/8023ca8249ddc7a3639d4fdc7a91ebef4edec50727bdfc37084738e40a9e537c.mp4",
-      thumbnailKey: "exercise-thumbnails/machine-hip-abduction/d952f4736945b35fd7ae0a4c0751c8ce6d8726a4caa8d252c0eecc7a8c771067.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/machine-hip-abduction/8023ca8249ddc7a3639d4fdc7a91ebef4edec50727bdfc37084738e40a9e537c.mp4"
     ),
     WorkoutExercise(
       id: "machine-hip-thrust", name: "Machine Hip Thrust",
@@ -4567,8 +4328,7 @@ extension ProgramCatalog {
       instructions: "Set the seat and lap pad so the pad sits across your hips, not your stomach.\nSit with your back flat against the pad and your feet on the platform.\nSet your feet so your shins will be vertical at the top of the movement.\nDraw your ribs down, then drive your hips up by squeezing the glutes.\nStop when your torso and thighs form a straight line and hold briefly.\nLower under control until your hips return to the starting position, then repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/machine-hip-thrust/b5c1dd97111a78d8b069a7b138d8c9c3b3e57be90c41df4648973f5a01315644.mp4",
-      thumbnailKey: "exercise-thumbnails/machine-hip-thrust/b95e8ad496a1231fba7a9a0b00d0c6c87fa64e376bdc649c797246ed38a64e0a.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/machine-hip-thrust/b5c1dd97111a78d8b069a7b138d8c9c3b3e57be90c41df4648973f5a01315644.mp4"
     ),
     WorkoutExercise(
       id: "machine-lat-pullover", name: "Machine Lat Pullover",
@@ -4576,8 +4336,7 @@ extension ProgramCatalog {
       instructions: "Set the seat so your shoulders line up with the machine's pivot and load the weight.\nSit down, fasten the seat belt if one is fitted, and press your back into the pad.\nBrace the backs of your elbows against the pads and grip the overhead crossbar with both hands, keeping a bend in your elbows.\nPull your upper arms down and forward in an arc until your elbows reach your ribs.\nHold the contraction briefly with the shoulder blades depressed.\nLet the arms travel back overhead under control until the lats lengthen, then repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/machine-lat-pullover/920f321deac6271ae9e7bc5a4abd33b3e7be35ff620b3ee037b4b51f3d800174.mp4",
-      thumbnailKey: "exercise-thumbnails/machine-lat-pullover/616688594a80424edc77a53ad2467c2416fb4c801b67c9f29159f33ed27e1854.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/machine-lat-pullover/920f321deac6271ae9e7bc5a4abd33b3e7be35ff620b3ee037b4b51f3d800174.mp4"
     ),
     WorkoutExercise(
       id: "machine-neutral-grip-row", name: "Machine Neutral-Grip Row",
@@ -4585,8 +4344,7 @@ extension ProgramCatalog {
       instructions: "Set the chest pad so it sits across your upper chest with your shoulders just above the handle position.\nGrip both neutral handles with palms facing each other and extend your arms forward with your chest against the pad.\nBrace your core and press your chest firmly into the pad to lock your torso in place.\nPull the handles toward your ribs by driving the elbows back and squeezing the shoulder blades together.\nPause at the top of the pull with the elbows behind the body, feeling the mid-back contract hard.\nLower the handles slowly over 2 to 3 seconds back to a full stretch, then repeat without losing chest contact.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/machine-neutral-grip-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4",
-      thumbnailKey: "exercise-thumbnails/machine-neutral-grip-row/9809800d862e52788784518c642733fa3b9af77d7536a24f0af064ba1d80cd12.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/machine-neutral-grip-row/febf728f099962f405c90fb658e6a4922893f3119828fc8f8d5e4a2f54a3a7c9.mp4"
     ),
     WorkoutExercise(
       id: "machine-underhand-row", name: "Machine Underhand Row",
@@ -4594,8 +4352,7 @@ extension ProgramCatalog {
       instructions: "Set the chest pad height so it sits across your upper chest with your shoulders just above the handles.\nGrip the underhand handles with palms facing up and let your arms extend fully forward toward the machine.\nBrace your core and press your chest firmly into the pad to lock the torso in place.\nPull the handles back toward your lower ribs by driving the elbows back and down close to the body.\nPause at the top with the elbows behind you, squeezing the lats and biceps for a full beat.\nLet the handles move forward slowly over 2 to 3 seconds back to a full stretch before the next rep.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/machine-underhand-row/9a522c6a4a5d3c418e796c01a8401ab84e3d015f1cbcb031e0d659353133cc93.mp4",
-      thumbnailKey: "exercise-thumbnails/machine-underhand-row/4dee5433a4da8f13c18f30a56c8241639b7087ee42bce09c0b124e99ef56be0d.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/machine-underhand-row/9a522c6a4a5d3c418e796c01a8401ab84e3d015f1cbcb031e0d659353133cc93.mp4"
     ),
     WorkoutExercise(
       id: "man-maker", name: "Man Maker",
@@ -4603,8 +4360,7 @@ extension ProgramCatalog {
       instructions: "Set two dumbbells on the floor about shoulder-width apart and take a high plank with one hand on each handle.\nKeep your arms straight and your body in a high plank, with your feet wide enough to stay stable.\nPerform a push-up on the dumbbells, then row one dumbbell at a time toward your ribs while keeping your hips level before setting both weights back down.\nStep or jump both feet up outside your hands so you finish in a crouch with the dumbbells still on the floor.\nClean both dumbbells to your shoulders as you drop into a squat, then drive up through your legs and press both weights overhead.\nLower the dumbbells from overhead to your shoulders, then bring them back to the floor and return to the plank for the next repetition.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/man-maker/76225d6f1e631ccf961856eecab7b62706a4364869177725a72916c8c99d2131.mp4",
-      thumbnailKey: "exercise-thumbnails/man-maker/859665c2d854a448da75162b35ceff2e359651595ba3eb2653a1006c08d0a033.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/man-maker/76225d6f1e631ccf961856eecab7b62706a4364869177725a72916c8c99d2131.mp4"
     ),
     WorkoutExercise(
       id: "medicine-ball-overhead-throw", name: "Medicine Ball Overhead Throw",
@@ -4612,8 +4368,7 @@ extension ProgramCatalog {
       instructions: "Stand in a staggered stance facing a wall, holding a medicine ball in both hands.\nBrace the trunk and keep the eyes on the target.\nSwing the ball overhead and bend the elbows so it sits behind the head.\nShift weight onto the back leg as you load the throw.\nKeep the staggered stance and throw the ball by extending the hips, knees, and arms together.\nCatch the rebound or reset, then repeat without collapsing the ribs.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/medicine-ball-overhead-throw/c913e3c8bcc616deb9365a3b59e1f1465c5a211134858d80f1056c4a0054c962.mp4",
-      thumbnailKey: "exercise-thumbnails/medicine-ball-overhead-throw/3e7f26627d6322b595955eb403eb8a2f1a2eacce7ee42053276c3aaeedb56d0d.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/medicine-ball-overhead-throw/c913e3c8bcc616deb9365a3b59e1f1465c5a211134858d80f1056c4a0054c962.mp4"
     ),
     WorkoutExercise(
       id: "mountain-climber", name: "Mountain Climber",
@@ -4621,8 +4376,7 @@ extension ProgramCatalog {
       instructions: "Set up in a high-plank position with your hands directly under your shoulders and arms locked out.\nBrace your core hard and squeeze your glutes to keep your hips level with your shoulders.\nDrive the working knee toward your chest, keeping the foot off the floor at the front of the motion.\nSnap the working leg back as you drive the other knee forward in a smooth, alternating rhythm.\nKeep the hips low and the shoulders stacked over the wrists the entire set.\nContinue for 20 to 40 seconds at a controlled pace, prioritizing form over raw speed.\n\nCount each leg as one rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/mountain-climber/28a8bf204fe5bb92f5f5c929d3354260562ff1d35dffd895eb5791249157512b.mp4",
-      thumbnailKey: "exercise-thumbnails/mountain-climber/3e31942c7e9be5aa82c40951549bbd141a820cc3ce9ef322a9c01679d9999dd2.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/mountain-climber/28a8bf204fe5bb92f5f5c929d3354260562ff1d35dffd895eb5791249157512b.mp4"
     ),
     WorkoutExercise(
       id: "muscle-up", name: "Muscle-Up",
@@ -4630,8 +4384,7 @@ extension ProgramCatalog {
       instructions: "Hang from a pull-up bar with an overhand grip slightly wider than the shoulders.\nSet an active hang with the legs together and the trunk braced.\nPull the bar toward the lower chest or stomach, keeping both sides even.\nAs the chest clears the bar, lean the shoulders forward and turn the wrists over together.\nPress to straight-arm support with the torso stacked over the bar.\nLower under control through the dip and the hang, then reset.\n\nLog zero added weight.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/muscle-up/2ae27bb82f8a03c98e02167cc8f360725eb3553fb89abfe0857a3d5d777487f0.mp4",
-      thumbnailKey: "exercise-thumbnails/muscle-up/35f6a682e16041b6fe98fb28a6197191396a6f33cbdeaf49e13c7396113edb96.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/muscle-up/2ae27bb82f8a03c98e02167cc8f360725eb3553fb89abfe0857a3d5d777487f0.mp4"
     ),
     WorkoutExercise(
       id: "neutral-grip-dumbbell-bench-press", name: "Neutral-Grip Dumbbell Bench Press",
@@ -4639,8 +4392,7 @@ extension ProgramCatalog {
       instructions: "Sit on the end of a flat bench holding a dumbbell in each hand with palms facing inward.\nRest the dumbbells on your thighs, then lie back and bring them to chest level.\nSet your shoulder blades back into the bench and plant both feet on the floor.\nPress both dumbbells up over your chest with your palms facing each other, keeping a clear bend in your elbows at the top.\nLower them under control until the handles reach chest level, keeping your elbows close to your sides.\nRepeat for the prescribed reps, then bring your knees up to help you sit back up safely.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/neutral-grip-dumbbell-bench-press/16c8d68fe68e4c3ee3ba2807a70d7247eb78f5dfbbf5bbc021b4c966172bcc04.mp4",
-      thumbnailKey: "exercise-thumbnails/neutral-grip-dumbbell-bench-press/457a721bc2168005391b6bf893a978299fa41afe030f9e64cb9c3c2c9e5e4d0b.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/neutral-grip-dumbbell-bench-press/16c8d68fe68e4c3ee3ba2807a70d7247eb78f5dfbbf5bbc021b4c966172bcc04.mp4"
     ),
     WorkoutExercise(
       id: "neutral-grip-dumbbell-bent-over-row", name: "Neutral-Grip Dumbbell Bent-Over Row",
@@ -4648,8 +4400,7 @@ extension ProgramCatalog {
       instructions: "Stand with a dumbbell in each hand using a neutral grip, palms facing in.\nHinge at the hips with a slight knee bend until the torso sits just above horizontal.\nLet the dumbbells hang below the shoulders with a flat back and braced abs.\nPull both elbows back and up until the weights reach the sides of the waist.\nSqueeze the shoulder blades together at the top without shrugging the neck.\nLower the dumbbells under control to full arm extension and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/neutral-grip-dumbbell-bent-over-row/6af6666a444ff1e45feb0f5cb7a2182b5d7d76dfe54aa09ad9ef7483b0c5ac47.mp4",
-      thumbnailKey: "exercise-thumbnails/neutral-grip-dumbbell-bent-over-row/48237b00262d7cdc9b2b81f5c7aab9f1bc5009ce913690c259cfbbd9383638cc.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/neutral-grip-dumbbell-bent-over-row/6af6666a444ff1e45feb0f5cb7a2182b5d7d76dfe54aa09ad9ef7483b0c5ac47.mp4"
     ),
     WorkoutExercise(
       id: "neutral-grip-pull-up", name: "Neutral-Grip Pull-Up",
@@ -4657,8 +4408,7 @@ extension ProgramCatalog {
       instructions: "Use the fixed parallel handles built into the pull-up rack.\nGrip the handles so your palms face each other and hang with a bend in your elbows.\nBrace your core and squeeze your glutes to stop your legs swinging.\nPull your shoulder blades down and back to begin the movement.\nDrive your elbows toward your ribs until your chin reaches handle height.\nLower under control until your arms are mostly extended with a visible bend still in the elbows, then repeat.\n\nLog zero added weight for bodyweight reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/neutral-grip-pull-up/dc3336a07d190c66381f7e4a9e2ee35a28d38fc0e3f91e9bb83be78a488bcb0e.mp4",
-      thumbnailKey: "exercise-thumbnails/neutral-grip-pull-up/93ce34b897b5d195e15739a5c7190663966ce0263424ab585c3e332258786c7e.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/neutral-grip-pull-up/dc3336a07d190c66381f7e4a9e2ee35a28d38fc0e3f91e9bb83be78a488bcb0e.mp4"
     ),
     WorkoutExercise(
       id: "neutral-grip-single-arm-overhead-press", name: "Single-Arm Neutral-Grip Dumbbell Overhead Press",
@@ -4666,8 +4416,7 @@ extension ProgramCatalog {
       instructions: "Stand with your feet about shoulder-width apart holding one dumbbell in a neutral grip.\nBring the weight to shoulder height with the palm facing in and the elbow under the wrist.\nPlace the free hand on your hip and brace your abs and glutes.\nPress the dumbbell overhead until the arm is straight and the biceps sit near the ear.\nKeep the ribs down so the torso does not lean away from the working arm.\nLower under control to shoulder height, finish the set, then switch arms.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/neutral-grip-single-arm-overhead-press/71de64017b141bc80648521fb5fba45d4f61e79194eb90a7159f050b1dccb2f0.mp4",
-      thumbnailKey: "exercise-thumbnails/neutral-grip-single-arm-overhead-press/bb01bfa97408a3892f26db9d8aa61680a36fceada110840475d07f9e44a02543.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/neutral-grip-single-arm-overhead-press/71de64017b141bc80648521fb5fba45d4f61e79194eb90a7159f050b1dccb2f0.mp4"
     ),
     WorkoutExercise(
       id: "nordic-hamstring-curl", name: "Nordic Hamstring Curl",
@@ -4675,8 +4424,7 @@ extension ProgramCatalog {
       instructions: "Kneel on both knees on the floor with your lower legs angled back toward the ankle anchor.\nAnchor your ankles under a loaded barbell.\nStand tall through the hips so knees, hips and shoulders form one line.\nReach your arms forward and lower your torso slowly, keeping the hips extended.\nCatch yourself on your hands once you can no longer control the descent.\nPush back just enough to let the hamstrings pull you upright, then repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/nordic-hamstring-curl/8e49c6ccddc9f9c4986ad4cebfd5db922112e6874a25eb9e01f982699eaca632.mp4",
-      thumbnailKey: "exercise-thumbnails/nordic-hamstring-curl/5706082f7a7850b79cafa7e7309284ec71d042ac654218d51d10e13d60920cca.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/nordic-hamstring-curl/8e49c6ccddc9f9c4986ad4cebfd5db922112e6874a25eb9e01f982699eaca632.mp4"
     ),
     WorkoutExercise(
       id: "open-book-rotation", name: "Open Book Rotation",
@@ -4684,8 +4432,7 @@ extension ProgramCatalog {
       instructions: "Lie on your side with hips and knees bent and a folded towel under your head.\nStack both arms in front of the chest at about shoulder height.\nKeep the knees glued together so the pelvis stays on its side.\nSweep the top arm in a wide arc across the chest and open toward the floor behind you.\nKeep the head resting on the towel as the chest turns up.\nReturn the top hand to the bottom hand and repeat, then switch sides.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/open-book-rotation/32972b0d344ca94e4572bfc74e06171b052930447a43ffca5fcb4b7f0def5291.mp4",
-      thumbnailKey: "exercise-thumbnails/open-book-rotation/7e8d8b4747ba6a2ccdf6935d1355f8548ab45b5d7bb37d6a6de58a12508a2c99.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/open-book-rotation/32972b0d344ca94e4572bfc74e06171b052930447a43ffca5fcb4b7f0def5291.mp4"
     ),
     WorkoutExercise(
       id: "pause-squat", name: "Pause Squat",
@@ -4693,8 +4440,7 @@ extension ProgramCatalog {
       instructions: "Stand with your feet slightly wider than hip width and toes turned out a little.\nPull your shoulders down and back and brace your trunk.\nPush the hips back and bend the knees together to descend.\nLower until your thighs are at least parallel, keeping the heels down.\nHold the bottom position for about 2 seconds without relaxing.\nPress through the whole foot to stand and reset before the next rep.\n\nSquat to a comfortable depth, hold still for two seconds, then stand. Log zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/pause-squat/0b742aebca031bc1557d02005f3897e529048d4da48d9a10478fd9ee2d91f4e9.mp4",
-      thumbnailKey: "exercise-thumbnails/pause-squat/f4fb988a6abf0aadcb1a6c232b6228c218cdb37c436299e912efe7322b81be2d.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/pause-squat/0b742aebca031bc1557d02005f3897e529048d4da48d9a10478fd9ee2d91f4e9.mp4"
     ),
     WorkoutExercise(
       id: "pendulum-squat", name: "Pendulum Squat",
@@ -4702,8 +4448,7 @@ extension ProgramCatalog {
       instructions: "Load the machine and set the foot plate to suit your height and ankle range.\nPosition your back and shoulders against the pads with your hips settled.\nPlace your feet hip to shoulder width on the plate, toes turned out slightly.\nRelease the safeties and brace your trunk.\nDescend along the arc until your thighs pass parallel.\nDrive through both feet to swing the lever up, finishing with your knees still noticeably bent.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/pendulum-squat/81042b55a344453d59702bfd06f8954364c19576239e4f864e98bb3131258f44.mp4",
-      thumbnailKey: "exercise-thumbnails/pendulum-squat/7a087bd6fa118b5a35bb8afa63c076c3088c1ce3778106bf7b835f9960750622.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/pendulum-squat/81042b55a344453d59702bfd06f8954364c19576239e4f864e98bb3131258f44.mp4"
     ),
     WorkoutExercise(
       id: "pike-push-up", name: "Pike Push-Up",
@@ -4711,8 +4456,7 @@ extension ProgramCatalog {
       instructions: "Set both hands on the floor about shoulder width and lift the hips into an inverted V.\nKeep the legs long, heels reaching down, and the head hanging between the arms.\nBrace the trunk so the pike does not sag.\nBend the elbows about 45 degrees from the body and lower the head toward the floor.\nStop when the head is close to the hands without collapsing the shoulders.\nPress through the palms to straight arms and return to the pike.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/pike-push-up/7703c51572cd85d84677b87c475f74a9e83fe65956c622c029468464f479a493.mp4",
-      thumbnailKey: "exercise-thumbnails/pike-push-up/5f124e0e9ff65c358a4327fad87d0c2ef93f0c7ab8ac2e6aa118af07f5f55885.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/pike-push-up/7703c51572cd85d84677b87c475f74a9e83fe65956c622c029468464f479a493.mp4"
     ),
     WorkoutExercise(
       id: "pistol-squat", name: "Pistol Squat",
@@ -4720,8 +4464,7 @@ extension ProgramCatalog {
       instructions: "Stand on one leg with the other leg straight out in front and the supporting knee slightly bent.\nReach both arms forward and keep your weight over the middle of the supporting foot.\nSit the hips down and back as the supporting knee flexes, chest staying tall.\nDescend until the working hamstring meets the calf, or stop if the lower back rounds.\nPause with the free leg still off the floor.\nDrive the heel down to stand, then switch legs.\n\nLog zero added weight.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/pistol-squat/8b9402db00db138a1f2b12ae97dc3cbfbf62ff8d6cffcf854943bfd2f4d11859.mp4",
-      thumbnailKey: "exercise-thumbnails/pistol-squat/43e51f9aba2bb156463cc9aa7cb91e8c47364dc3895a35dc0832b9e2576ce09f.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/pistol-squat/8b9402db00db138a1f2b12ae97dc3cbfbf62ff8d6cffcf854943bfd2f4d11859.mp4"
     ),
     WorkoutExercise(
       id: "plate-forward-lunge", name: "Plate Forward Lunge",
@@ -4729,8 +4472,7 @@ extension ProgramCatalog {
       instructions: "Stand tall holding a weight plate vertically against your upper chest with both hands.\nBrace your core, pull your shoulders back, and set your feet hip-width apart.\nStep one foot forward into a long stride, lowering your back knee toward the floor.\nStop when your front thigh is roughly parallel to the floor and your back knee hovers above it.\nDrive through the heel of your front foot to push back to the standing start position.\nRepeat with the same lead leg while keeping the plate steady in front of the chest, then switch sides.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/plate-forward-lunge/d98007aa28ef4154bb6c2fef417042f4a69e0e50797f5f76c85cf80688ba0ba0.mp4",
-      thumbnailKey: "exercise-thumbnails/plate-forward-lunge/b6301199b12a686d69b522688958423c2927eaf444cb45603b69b96e07d21702.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/plate-forward-lunge/d98007aa28ef4154bb6c2fef417042f4a69e0e50797f5f76c85cf80688ba0ba0.mp4"
     ),
     WorkoutExercise(
       id: "plate-loaded-high-row", name: "Plate-Loaded High Row",
@@ -4738,8 +4480,7 @@ extension ProgramCatalog {
       instructions: "Load plates on both weight horns and set the seat so the handles sit above your shoulders.\nSit down, press your chest into the pad and settle your thighs under the pads.\nReach up and grasp both angled handles with a neutral grip (palms facing inward).\nDepress your shoulder blades before the weight starts moving.\nPull the handles down and back until your elbows pass your torso.\nReturn to full arm extension under control and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/plate-loaded-high-row/d28839516f5d6ef0f8932472bdc18e5c3194f6c848fe22a71911e86b967f67c4.mp4",
-      thumbnailKey: "exercise-thumbnails/plate-loaded-high-row/b906a0c3516f634b5d425425056101b4b220773dcbf760b3b24dbe78d13741f8.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/plate-loaded-high-row/d28839516f5d6ef0f8932472bdc18e5c3194f6c848fe22a71911e86b967f67c4.mp4"
     ),
     WorkoutExercise(
       id: "plate-loaded-iso-lateral-row", name: "Plate-Loaded Iso-Lateral Row",
@@ -4747,8 +4488,7 @@ extension ProgramCatalog {
       instructions: "Load both weight horns and set the seat so the handles line up with your chest.\nSit with your chest firmly against the pad and your feet braced on the machine's raised foot supports.\nTake a handle in each hand with your arms fully extended.\nDraw your shoulder blades back and down to start the pull.\nRow both handles toward your ribs until your elbows pass your torso.\nExtend your arms slowly back to the stretched position and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/plate-loaded-iso-lateral-row/a88081f40dbd300eff32df9c657cd93a846f3c274bd6f760dbf97c6590585fbf.mp4",
-      thumbnailKey: "exercise-thumbnails/plate-loaded-iso-lateral-row/1c0b68f5c231b6cae3581996dccf4c2b43852ad6ab960133995cfbda2045d024.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/plate-loaded-iso-lateral-row/a88081f40dbd300eff32df9c657cd93a846f3c274bd6f760dbf97c6590585fbf.mp4"
     ),
     WorkoutExercise(
       id: "plate-loaded-shoulder-press", name: "Plate-Loaded Shoulder Press",
@@ -4756,8 +4496,7 @@ extension ProgramCatalog {
       instructions: "Set the seat so the handles sit just above shoulder height when your arms are bent and ready to press.\nGrip both handles with palms facing forward and press your back firmly into the pad.\nBrace your core and press the handles overhead along the machine’s guided arc, exhaling as you drive.\nLock out softly at the top with the arms extended, keeping the shoulders down away from the ears.\nLower the handles slowly over 2 to 3 seconds until they return to shoulder level.\nReset the breath and repeat for the prescribed reps, keeping the chest proud the whole set.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/plate-loaded-shoulder-press/2b0e911685b4b09bb5e4263de849ab749dcdd4d9491a9578d8062e57ab840ff8.mp4",
-      thumbnailKey: "exercise-thumbnails/plate-loaded-shoulder-press/4c3332a5e1afc0aea1a2c35eeba6f1d3833b8f76dc53501e6724a0c47a99fea4.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/plate-loaded-shoulder-press/2b0e911685b4b09bb5e4263de849ab749dcdd4d9491a9578d8062e57ab840ff8.mp4"
     ),
     WorkoutExercise(
       id: "plate-loaded-t-bar-row", name: "Plate-Loaded T-Bar Row",
@@ -4765,8 +4504,7 @@ extension ProgramCatalog {
       instructions: "Load plates onto the T-bar's loading sleeve and step astride the bar with feet shoulder-width apart.\nHinge forward at the hips with a flat back and bend the knees until you can grip the handles.\nBrace your core hard and squeeze your shoulder blades back and down to lock the torso position.\nPull the handles toward your lower ribs and upper abdomen by driving the elbows back, leading with the upper back.\nPause briefly at the top of the pull, squeezing the lats and mid-back hard before reversing.\nLower the bar slowly over 2 to 3 seconds back to the start, keeping the hinge position locked the whole rep.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/plate-loaded-t-bar-row/8f4a09b39c19e1ec4094b42f4c0d9e8e3d53c141a6f26b80ae5949537b894b69.mp4",
-      thumbnailKey: "exercise-thumbnails/plate-loaded-t-bar-row/bf5ee4783ba932627735e768242386d3e96f4533cc503711721e969bf25d0d7b.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/plate-loaded-t-bar-row/8f4a09b39c19e1ec4094b42f4c0d9e8e3d53c141a6f26b80ae5949537b894b69.mp4"
     ),
     WorkoutExercise(
       id: "plate-loaded-wide-pulldown", name: "Plate-Loaded Wide Pulldown",
@@ -4774,8 +4512,7 @@ extension ProgramCatalog {
       instructions: "Sit on the machine and set the thigh pads so the hips stay planted.\nGrip the wide handles overhead with a secure overhand grip.\nSit tall with the chest up and both feet flat.\nPull the handles down by driving the elbows toward the ribs.\nPause when the elbows are about in line with the torso.\nReturn the arms to full overhead reach without shrugging the traps up.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/plate-loaded-wide-pulldown/82125f551efea7cd8f3c29b3f8acfc11b698f04953d035814d670940342259cd.mp4",
-      thumbnailKey: "exercise-thumbnails/plate-loaded-wide-pulldown/fbf5a76b1c5b7a6d10c241a5439ba80264b526cb3951fb6dc8ec874046c7477e.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/plate-loaded-wide-pulldown/82125f551efea7cd8f3c29b3f8acfc11b698f04953d035814d670940342259cd.mp4"
     ),
     WorkoutExercise(
       id: "plate-neck-flexion", name: "Plate Neck Flexion",
@@ -4783,8 +4520,7 @@ extension ProgramCatalog {
       instructions: "Lie face up on a bench with your head just past the edge.\nHold a weight plate against your forehead with both hands and keep your shoulders flat on the bench.\nLet your head lower until you feel a light stretch at the front of the neck.\nTuck your chin slightly toward your chest and hold that position.\nCurl your head up toward your chest without lifting your shoulders.\nPause at the top, then lower slowly through the full range and repeat.\n\nUse light weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/plate-neck-flexion/8226ed40c29ac78a20d2579377b5d2c013b1aa18c2967e69e459f8834afadc08.mp4",
-      thumbnailKey: "exercise-thumbnails/plate-neck-flexion/3675e536712da49bc5fa115860a4c1ed5047cdfde9c865537cd40adf5ca74a34.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/plate-neck-flexion/8226ed40c29ac78a20d2579377b5d2c013b1aa18c2967e69e459f8834afadc08.mp4"
     ),
     WorkoutExercise(
       id: "plyometric-decline-push-up", name: "Plyometric Decline Push-Up",
@@ -4792,8 +4528,7 @@ extension ProgramCatalog {
       instructions: "Set a sturdy box behind you and two low platforms just outside shoulder width.\nPlace both feet on the box and both hands on the platforms in a rigid plank.\nLower into a push-up, then press hard enough that the hands leave the platforms.\nLand the hands on the floor between the platforms with soft elbows.\nPress again and jump the hands back onto the platforms.\nKeep the hips level and the trunk braced through every drop and rebound.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/plyometric-decline-push-up/a5fea2d75e1dd7c9cbf06bd40f84e1370ab8b93f80f799bf2879672c8ad71a28.mp4",
-      thumbnailKey: "exercise-thumbnails/plyometric-decline-push-up/c8b4b4db9d2c7e803ad625ab30d973348276370904c9e249d5ab19a4035f3475.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/plyometric-decline-push-up/a5fea2d75e1dd7c9cbf06bd40f84e1370ab8b93f80f799bf2879672c8ad71a28.mp4"
     ),
     WorkoutExercise(
       id: "plyometric-kettlebell-push-up", name: "Plyometric Kettlebell Push-Up",
@@ -4801,8 +4536,7 @@ extension ProgramCatalog {
       instructions: "Place one stable kettlebell on a level surface with room on either side.\nTake a plank position with one hand gripping the handle and the other palm on the floor.\nBrace the trunk and bend the elbows to lower the chest.\nPress explosively to move the upper body laterally across the fixed bell.\nSwitch hands so the opposite hand grips the handle and the free palm lands on the floor.\nSettle into the new support position and perform the next push-up before switching again.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/plyometric-kettlebell-push-up/3a8543b09ab438c3685cd746e9f93a792ce8972ea58479353ec653151432e521.mp4",
-      thumbnailKey: "exercise-thumbnails/plyometric-kettlebell-push-up/7d9a643e69840f2515474e7143222881f30ea7f052dccfd3192530b291e4eec0.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/plyometric-kettlebell-push-up/3a8543b09ab438c3685cd746e9f93a792ce8972ea58479353ec653151432e521.mp4"
     ),
     WorkoutExercise(
       id: "pogo-hop", name: "Pogo Hop",
@@ -4810,8 +4544,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with the feet hip-width and the arms relaxed at your sides.\nRise onto the balls of the feet with the knees almost straight.\nHop in place by pushing through the ankles, not by sitting into a squat.\nKeep the feet pointed downward in the air, ready for the next springy contact.\nLand quietly under the hips and rebound right away.\nKeep the torso tall and repeat for short, fast contacts.\n\nLog each set of hops as one rep.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/pogo-hop/f91d756f87ca2fdeff10dc9a55be296a60c44a24c3d84e310ce5ddf0747658bc.mp4",
-      thumbnailKey: "exercise-thumbnails/pogo-hop/cad5515b82d3e9bca87468bd9afa3c5ff8025aea0aae60ce71dd5b448eb988c2.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/pogo-hop/f91d756f87ca2fdeff10dc9a55be296a60c44a24c3d84e310ce5ddf0747658bc.mp4"
     ),
     WorkoutExercise(
       id: "prone-lateral-raise", name: "Prone Lateral Raise",
@@ -4819,8 +4552,7 @@ extension ProgramCatalog {
       instructions: "Set an incline bench and lie chest-down with a dumbbell in each hand.\nLet both arms hang toward the floor with a slight bend in the elbows.\nUse a pronated grip so the palms face behind you at the start.\nRaise both dumbbells out to the sides until the arms are about parallel to the floor.\nSqueeze the rear delts at the top without shrugging the traps to the ears.\nLower under control and repeat without swinging the torso.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/prone-lateral-raise/4b830206e96434eed3173fedfedfec7a69231d883ac94bcd1ecdd6059fce3c96.mp4",
-      thumbnailKey: "exercise-thumbnails/prone-lateral-raise/72738a2b34052892c1e4a1d68be9ecb30fd0ba3527f4d47dd8066093b66c6552.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/prone-lateral-raise/4b830206e96434eed3173fedfedfec7a69231d883ac94bcd1ecdd6059fce3c96.mp4"
     ),
     WorkoutExercise(
       id: "prone-neck-extension", name: "Prone Neck Extension",
@@ -4828,8 +4560,7 @@ extension ProgramCatalog {
       instructions: "Lie face down on a flat bench with your hips centered and your upper chest raised above the bench.\nRest your elbows and forearms on the bench with your elbows under your shoulders and your hands together in front.\nLower your head toward your hands, keeping it above the bench surface.\nLift your head back until your neck lines up with your upper back.\nHold the top for a beat with your jaw and shoulders relaxed.\nLower your head slowly to the start and repeat for the prescribed reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/prone-neck-extension/df3967efbd0305ee858ee5939c45fd42bd4a5dd89f23a93e809c9b6741f34ed3.mp4",
-      thumbnailKey: "exercise-thumbnails/prone-neck-extension/edad5a886ffdc19677eb40f81be2586a7120befa4b4ef4818e49422b109fa70f.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/prone-neck-extension/df3967efbd0305ee858ee5939c45fd42bd4a5dd89f23a93e809c9b6741f34ed3.mp4"
     ),
     WorkoutExercise(
       id: "prone-press-up-ab-stretch", name: "Prone Press-Up Ab Stretch",
@@ -4837,8 +4568,7 @@ extension ProgramCatalog {
       instructions: "Lie face down with your legs extended, forearms on the floor, elbows beneath the shoulders, and palms planted.\nPress through your hands and begin lifting your chest as your elbows move away from the floor.\nContinue straightening your arms into a comfortable cobra-style position while keeping your hips and thighs grounded.\nDraw your shoulders down away from your ears and breathe slowly into the stretch across the abdomen.\nBend your elbows to lower with control until your forearms return to the floor.\nRepeat through the same smooth forearm-to-extended-arm path without forcing the height.\n\nPress your chest up while your hips stay down and hold for 20 to 40 seconds. Log the hold as one rep.",
       stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/prone-press-up-ab-stretch/04ed7cee736e0da0b854194201090fff8c18cd1caec43da6a3e3265a4e3f6c7d.mp4",
-      thumbnailKey: "exercise-thumbnails/prone-press-up-ab-stretch/e2d5be6b8c5e7f55922f6b931618a3f64627804044e7391bfd5081fc3b61b460.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/prone-press-up-ab-stretch/04ed7cee736e0da0b854194201090fff8c18cd1caec43da6a3e3265a4e3f6c7d.mp4"
     ),
     WorkoutExercise(
       id: "prone-y-t-raise", name: "Prone Y-T Raise",
@@ -4846,8 +4576,7 @@ extension ProgramCatalog {
       instructions: "Lie face down with the legs long and the forehead toward the floor.\nBrace the trunk so the lower back stays quiet.\nReach both arms overhead at about 45 degrees to form a Y, thumbs up.\nLift the arms a few inches by drawing the shoulder blades down and back, then lower.\nMove the arms out to the sides to form a T, thumbs still up, and lift again.\nLower with control and keep cycling Y and T without shrugging the ears.\n\nCount each Y-T pair as one rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/prone-y-t-raise/bff213ba23caf25a84a4f139226c40a41e367acdf4fe3e178ad8b509fd261c45.mp4",
-      thumbnailKey: "exercise-thumbnails/prone-y-t-raise/02b6f2039fa45806d87f8f23b917a55793c85ae6ffca8028fa259235cc0100f8.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/prone-y-t-raise/bff213ba23caf25a84a4f139226c40a41e367acdf4fe3e178ad8b509fd261c45.mp4"
     ),
     WorkoutExercise(
       id: "pull-up", name: "Pull-Up",
@@ -4855,8 +4584,7 @@ extension ProgramCatalog {
       instructions: "Reach up and grip a fixed pull-up bar with palms facing forward, hands slightly wider than shoulders.\nHang from the bar with arms fully extended, then engage the lats by pulling the shoulder blades down.\nBrace your core, squeeze the glutes, and keep the feet side by side to keep the body in a tight line.\nPull yourself up by driving the elbows down toward the ribs until your chin clears the bar.\nPause briefly at the top with the chin over the bar, squeezing the lats and upper back.\nLower yourself slowly over 2 to 3 seconds back to a full dead hang before the next rep.\n\nLog zero added weight for bodyweight reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/pull-up/82a50412c73f40928f703397256698bf3a538990c03992eeef3168f4a886fdfb.mp4",
-      thumbnailKey: "exercise-thumbnails/pull-up/360dd2fa9427a40a292595c0fc8f9ab6bc950460edc6b5f6ff2e2c09fcc4e00b.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/pull-up/82a50412c73f40928f703397256698bf3a538990c03992eeef3168f4a886fdfb.mp4"
     ),
     WorkoutExercise(
       id: "push-up", name: "Push-Up",
@@ -4864,8 +4592,7 @@ extension ProgramCatalog {
       instructions: "Set up in a high-plank position with your hands slightly wider than shoulder width and arms locked.\nBrace your core, squeeze the glutes, and keep your body in a straight line from head to heels.\nLower your chest slowly toward the floor over 2 to 3 seconds, keeping the elbows at about 45 degrees.\nStop when your chest hovers just above the floor, holding the bottom briefly with full body tension.\nPress back up by driving the floor away through the palms until the arms reach full extension.\nReset your breath and repeat for the full set, keeping the body line tight on every rep.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/push-up/702890d5f270bf691fa7e36e35f2da3c14eca36ac9db4da597690c33aa14e2b9.mp4",
-      thumbnailKey: "exercise-thumbnails/push-up/c127afa870cba79eb4eee6db6aae2c2c3271a01ca0af89a4760aae4138685d7f.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/push-up/702890d5f270bf691fa7e36e35f2da3c14eca36ac9db4da597690c33aa14e2b9.mp4"
     ),
     WorkoutExercise(
       id: "quadruped-thoracic-rotation", name: "Quadruped Thoracic Rotation",
@@ -4873,8 +4600,7 @@ extension ProgramCatalog {
       instructions: "Kneel on all fours with the knees under the hips and one hand planted under the same-side shoulder.\nPlace the free hand on the back of the head with that elbow tucked down toward the planted arm.\nBrace the trunk so the hips stay level and stacked over the knees.\nRotate the ribcage and lift the moving elbow toward the ceiling, letting the head follow.\nPause when the chest opens without the hips rolling or the planted arm collapsing.\nReverse the same path until the elbow tucks again, then repeat before switching sides.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/quadruped-thoracic-rotation/bfbdf3b88e9e29f0a6f6d595fe2833a39c800409c08b8c271f837458ff7d5934.mp4",
-      thumbnailKey: "exercise-thumbnails/quadruped-thoracic-rotation/277ec2d305aa0bc0050af5fe9377e2666a2e81bfbe8bf22a2b7470bf79f21cd9.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/quadruped-thoracic-rotation/bfbdf3b88e9e29f0a6f6d595fe2833a39c800409c08b8c271f837458ff7d5934.mp4"
     ),
     WorkoutExercise(
       id: "reverse-crunch", name: "Reverse Crunch",
@@ -4882,8 +4608,7 @@ extension ProgramCatalog {
       instructions: "Lie face up on a mat with your arms alongside your torso, palms down near your hips, for balance.\nLift your feet and raise the knees until they sit directly over the hips, still bent about ninety degrees.\nBrace the abdominals and press the lower back toward the mat before the first repetition.\nExhale and roll the hips toward the ribcage so the knees travel toward the head.\nPause at the top with your knees bent, without swinging the legs.\nInhale and lower the hips back until the pelvis and spine rest on the mat, keeping the feet off the floor.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/reverse-crunch/d4c2ea304188e815585d3ffbb18e44b24371f0f0e16aee7b25865e7febcef126.mp4",
-      thumbnailKey: "exercise-thumbnails/reverse-crunch/cad293ba59862543703e84a706266380003f4ce6d9600c9bab3218da1bf2c8d9.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/reverse-crunch/d4c2ea304188e815585d3ffbb18e44b24371f0f0e16aee7b25865e7febcef126.mp4"
     ),
     WorkoutExercise(
       id: "reverse-grip-incline-push-up", name: "Reverse-Grip Incline Push-Up",
@@ -4891,8 +4616,7 @@ extension ProgramCatalog {
       instructions: "Grip a fixed horizontal bar with both hands using a reverse (underhand) grip, with your thumbs pointing outward.\nSet both feet on the platform behind you and straighten your elbows so your body forms a line from head to heels.\nBrace the trunk and keep the elbows close to the ribs rather than flared into a T.\nLower the chest toward the bar by bending the elbows until the chest is close to the bar.\nPress the bar away until the elbows straighten, without shrugging the shoulders.\nReset the plank if the hips sag or pike, then repeat.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/reverse-grip-incline-push-up/355e2961819914c63e93952c7411c8b4f1890fc1976d1f8d90a70995e1a05da5.mp4",
-      thumbnailKey: "exercise-thumbnails/reverse-grip-incline-push-up/dea5c7125b05fb5751f1ba82c66bf56c4c6c985f485e43b9f9696b3fb542b5c4.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/reverse-grip-incline-push-up/355e2961819914c63e93952c7411c8b4f1890fc1976d1f8d90a70995e1a05da5.mp4"
     ),
     WorkoutExercise(
       id: "reverse-grip-triceps-pushdown", name: "Reverse-Grip Triceps Pushdown",
@@ -4900,8 +4624,7 @@ extension ProgramCatalog {
       instructions: "Set an angled bar on the high pulley of a cable stack and select your weight.\nFace the machine and grip the bar palms up with your hands shoulder-width apart.\nPull your elbows in against your ribs and hinge forward very slightly.\nPress the bar down by straightening your elbows, keeping your upper arms still.\nStop just short of lockout and hold the bottom for a beat.\nLet the bar rise under control toward chest height, bending your elbows past 90 degrees while keeping your upper arms by your ribs.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/reverse-grip-triceps-pushdown/2a8b4fd904e328a156e846235f29ad918ad0290365ff91f61ac7733712182a8b.mp4",
-      thumbnailKey: "exercise-thumbnails/reverse-grip-triceps-pushdown/60418e875b157ba27ee2a70b8ac6174c3cb3dac77ee238b63b6d830f0d7773c6.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/reverse-grip-triceps-pushdown/2a8b4fd904e328a156e846235f29ad918ad0290365ff91f61ac7733712182a8b.mp4"
     ),
     WorkoutExercise(
       id: "reverse-hyperextension", name: "Reverse Hyperextension",
@@ -4909,8 +4632,7 @@ extension ProgramCatalog {
       instructions: "Lie face down on a flat bench with your hip crease at the front edge.\nLet both legs hang toward the floor with your knees bent to about 90 degrees.\nReach under the bench and grip the frame so your torso cannot slide forward.\nSqueeze your glutes and lift your legs until your thighs are roughly in line with your torso. Let your knees partly straighten.\nPause at the top without arching your lower back past flat.\nLower your legs slowly, bending your knees back to about 90 degrees, and repeat for the prescribed reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/reverse-hyperextension/28aa989a6560e7a236b46a6e72eb3c83897495487631cdaa18ac93fe7bf8e080.mp4",
-      thumbnailKey: "exercise-thumbnails/reverse-hyperextension/ed2ce07440d13c3916179d5185f7bc0e068c8a965bed9a4d25c571cfb4ffc83e.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/reverse-hyperextension/28aa989a6560e7a236b46a6e72eb3c83897495487631cdaa18ac93fe7bf8e080.mp4"
     ),
     WorkoutExercise(
       id: "reverse-lunge", name: "Reverse Lunge",
@@ -4918,8 +4640,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with feet hip-width apart and your hands on your hips or at your chest.\nTake a long step back with one leg, planting the ball of the back foot down lightly.\nBend both knees to lower the rear knee toward the floor, letting the front knee travel comfortably forward over the foot while keeping the whole front foot planted.\nDrop until the back knee is just above the ground and the front thigh is roughly parallel to the floor.\nDrive through the heel of the front foot to push yourself back up to a tall standing position.\nRepeat on the same leg for the prescribed reps, then switch sides without losing form.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/reverse-lunge/5f38fca449cc8224a63a52d922e86a453dfe0c8dab523d12f890ba3a242a15ab.mp4",
-      thumbnailKey: "exercise-thumbnails/reverse-lunge/29203d4e5ddb312503ee337ab6627e5e11dbcba19d2636c5ae0676575e4b0816.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/reverse-lunge/5f38fca449cc8224a63a52d922e86a453dfe0c8dab523d12f890ba3a242a15ab.mp4"
     ),
     WorkoutExercise(
       id: "rkc-plank", name: "RKC Plank",
@@ -4927,8 +4648,7 @@ extension ProgramCatalog {
       instructions: "Set a forearm plank with the elbows under the chest and the body in one line from head to heels.\nKeep the forearms parallel and rest your closed fists separately in front of the elbows.\nSqueeze the legs together, lock the knees, and tuck the pelvis by squeezing the glutes.\nPull the elbows toward the toes and the toes toward the elbows without letting either end slide.\nBreathe while holding that tension for a short effort, about ten to twenty seconds.\nRelease, reset the line, and repeat rather than hanging on in a sagging plank.\n\nHold for 10 to 20 seconds. Log the hold as one rep.",
       stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/rkc-plank/18297e554ee2c04c252a29601b5adbed58e4c2dc1b74f96d8c3864f66a271428.mp4",
-      thumbnailKey: "exercise-thumbnails/rkc-plank/6db4d29fcaf7dc17763e5ff936d1fe65db5c271a8ea1968a0e557c1f22a1c95a.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/rkc-plank/18297e554ee2c04c252a29601b5adbed58e4c2dc1b74f96d8c3864f66a271428.mp4"
     ),
     WorkoutExercise(
       id: "romanian-deadlift-hamstring-sweep", name: "Hamstring Sweep",
@@ -4936,8 +4656,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with your feet under your hips and your arms by your sides.\nStep one foot forward and set the heel down with the toes lifted.\nKeep the front leg nearly straight, let the supporting knee bend, and brace your trunk lightly.\nHinge at the hips and sweep both arms from behind your hips down toward the front foot.\nSweep the arms forward and up as you drive the hips forward to stand.\nBring the front foot back under your hips, then reach the other foot forward and repeat, alternating sides.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/romanian-deadlift-hamstring-sweep/7a93ead33f591326be39fc456cf8ebdcee490aee3a558e88fc8a75942098ab6d.mp4",
-      thumbnailKey: "exercise-thumbnails/romanian-deadlift-hamstring-sweep/3f3fcd48835db4767856d9488a1f8e1aa537283bc1e5ceb0b0e4bafd500323c8.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/romanian-deadlift-hamstring-sweep/7a93ead33f591326be39fc456cf8ebdcee490aee3a558e88fc8a75942098ab6d.mp4"
     ),
     WorkoutExercise(
       id: "running", name: "Running",
@@ -4945,8 +4664,7 @@ extension ProgramCatalog {
       instructions: "Finish the hard effort and keep moving instead of stopping, dropping straight into an easy jog.\nShorten your stride and let cadence settle to a rhythm you could hold in conversation.\nKeep the torso tall and the shoulders loose, with the arms swinging low and relaxed.\nLand under the hips with a quiet foot strike rather than reaching out in front.\nHold the easy pace for several minutes until breathing and heart rate come down.\nFinish by walking for a minute or two before you stop moving entirely.\n\nLog each timed run as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/running/d5986a73fd4e97bf7dcca44d58723652911dbb97b07e456a99db15e0e350a455.mp4",
-      thumbnailKey: "exercise-thumbnails/running/ec3b92af366368163875fcdfa15b04c65c4acc97e4459e30c125816cd768d884.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/running/d5986a73fd4e97bf7dcca44d58723652911dbb97b07e456a99db15e0e350a455.mp4"
     ),
     WorkoutExercise(
       id: "running-intervals", name: "Running Intervals",
@@ -4954,8 +4672,7 @@ extension ProgramCatalog {
       instructions: "Warm up with easy running until breathing has lifted and the legs feel loose.\nSet a target work duration and a matching recovery duration before you start the first bout.\nAccelerate into the work bout and settle at a pace you can only hold for the planned interval.\nRun tall with a quick cadence, driving the hips forward and swinging the arms straight back and forward.\nEase down into the recovery and keep jogging or walking rather than stopping in place.\nRepeat the work and recovery pairs for the planned number of repetitions, then jog easy to finish.\n\nLog each hard interval as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/running-intervals/7360a533b338d268194e78de81d1936c9c6bdadf020cc8b12c97f02abe56ef64.mp4",
-      thumbnailKey: "exercise-thumbnails/running-intervals/7f6773939a9cf5bedca114176caf63b249fe3c21043e0526505e00bacad38605.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/running-intervals/7360a533b338d268194e78de81d1936c9c6bdadf020cc8b12c97f02abe56ef64.mp4"
     ),
     WorkoutExercise(
       id: "scapular-pull-up", name: "Scapular Pull-Up",
@@ -4963,8 +4680,7 @@ extension ProgramCatalog {
       instructions: "Take an overhand grip on a secure overhead pull-up bar.\nHang with your feet clear of the floor and elbows straight.\nKeep the body quiet and allow the shoulders to rise into the starting hang.\nDraw the shoulder blades down and slightly back to lift the body a small distance.\nPause briefly without bending the elbows or reaching the chin upward.\nRelease the shoulder blades slowly and return to the hang.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/scapular-pull-up/6b195537442a662b4fb02c8a555f7d5d20e100c7943b7ed4e071ab9ad9df361f.mp4",
-      thumbnailKey: "exercise-thumbnails/scapular-pull-up/6bb56e0026630c767ba2a5f054b07322ba4383f67ceb2f60ae0ff13584ca2d0f.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/scapular-pull-up/6b195537442a662b4fb02c8a555f7d5d20e100c7943b7ed4e071ab9ad9df361f.mp4"
     ),
     WorkoutExercise(
       id: "seated-adductor-stretch", name: "Seated Adductor Stretch",
@@ -4972,8 +4688,7 @@ extension ProgramCatalog {
       instructions: "Sit tall on the floor and spread both legs into a wide straddle with the knees facing up.\nPoint the toes upward, keep the heels down, and rest both hands on the floor between the thighs.\nLengthen the spine, then hinge forward from the hips rather than rounding the lower back.\nSlide the hands farther forward between the legs until you feel a smooth pull along the inner thighs.\nPause in that forward position without bouncing or twisting.\nReverse the same hinge back to the upright sit and repeat.\n\nHinge forward with a long spine until you feel your inner thighs and hold for 20 to 40 seconds. Log the hold as one rep.",
       stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/seated-adductor-stretch/eb815efea20349287a28cc24b065d8d11cd8d5dc28ac591f0c5cbabb3898ab3d.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-adductor-stretch/23cb4e6a4de59bc059cc3d47d4c0a9b81c6ceb60f3d0f415f689e81c303f679b.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/seated-adductor-stretch/eb815efea20349287a28cc24b065d8d11cd8d5dc28ac591f0c5cbabb3898ab3d.mp4"
     ),
     WorkoutExercise(
       id: "seated-ankle-circle", name: "Seated Ankle Circle",
@@ -4981,8 +4696,7 @@ extension ProgramCatalog {
       instructions: "Sit tall on a chair with one foot flat on the floor and the hands resting on the seat edges beside the hips.\nLift the other foot just off the floor so the ankle can move without scraping.\nKeep the shin and knee still so the circle comes from the ankle, not the hip.\nTrace a slow, complete circle with the foot in one direction.\nReverse and trace the same size circle the other way.\nSwitch feet and repeat, staying seated and quiet through the trunk.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/seated-ankle-circle/34b2a73997c2add298c1f9ea669e12b99a6f3c57102e9edb9a3132ddc0aaaa98.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-ankle-circle/d989480aca397b4a21d0b362d4e199a236783b73870a804ed7ad94235dc541aa.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/seated-ankle-circle/34b2a73997c2add298c1f9ea669e12b99a6f3c57102e9edb9a3132ddc0aaaa98.mp4"
     ),
     WorkoutExercise(
       id: "seated-cable-rope-face-pull", name: "Seated Cable Rope Face Pull",
@@ -4990,8 +4704,7 @@ extension ProgramCatalog {
       instructions: "Set the pulley above head height and attach a rope, then sit on the floor facing the cable stack.\nGrip the rope with palms facing each other and arms extended diagonally upward, hands above head level with cable tension.\nSit tall with feet planted, brace your core, and start with no slack in the cable.\nPull the rope toward your forehead with elbows flaring wide and high, leading with the upper arms.\nSeparate the rope ends and squeeze the rear delts and upper back hard at the end of the pull.\nSlowly let the rope travel back to the start over 2 seconds and repeat for the prescribed reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/seated-cable-rope-face-pull/6afa4d284570877da9500059646a91fff0ca8359b14a751c3e4dbd1f05fa39fb.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-cable-rope-face-pull/a230c713d6e59b78a70361274eba1b12b187758aa84a0f2ea0ccc1f8274a385f.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/seated-cable-rope-face-pull/6afa4d284570877da9500059646a91fff0ca8359b14a751c3e4dbd1f05fa39fb.mp4"
     ),
     WorkoutExercise(
       id: "seated-cable-row", name: "Seated Cable Row",
@@ -4999,8 +4712,7 @@ extension ProgramCatalog {
       instructions: "Sit on the machine and brace your feet against the platform with your knees slightly bent.\nGrip the handle, keep your torso upright or slightly reclined, and let the cable pull your arms fully extended.\nSit tall with a flat back and pull your shoulder blades down and back to set the start position.\nPull the handle to your lower chest or upper stomach by driving the elbows back behind the body.\nSqueeze the mid-back hard at the top of the pull, pausing for a full beat before reversing.\nLet the handle travel slowly back forward over 2 to 3 seconds, fighting the cable the whole way.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/seated-cable-row/3c58d22db43f0d488c6b20f294d72bc72d44f35215fb0282bfbe5cb2de7ab298.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-cable-row/7e1237f05cfee12966c9a3acc95c217e401c3e8a8263f69eb9b2ff5bce5917b4.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/seated-cable-row/3c58d22db43f0d488c6b20f294d72bc72d44f35215fb0282bfbe5cb2de7ab298.mp4"
     ),
     WorkoutExercise(
       id: "seated-chin-tuck", name: "Seated Chin Tuck",
@@ -5008,8 +4720,7 @@ extension ProgramCatalog {
       instructions: "Sit tall on a chair with your feet flat, your shoulders relaxed, and your eyes level.\nLook straight ahead and lengthen the back of your neck without lifting your chin.\nGlide your chin straight back over your shoulders, as if your head slid on a horizontal rail.\nStop at a gentle contraction after a small travel, not at the end of range.\nHold the retracted position for several seconds while breathing normally.\nRelease slowly back to neutral and repeat for the prescribed repetitions.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/seated-chin-tuck/979133edc82eeba1c4592605b35d0c0af053eecde24ec0daf4f79319eb9f2ca8.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-chin-tuck/c7df2459d19563d0a8b3ab516d6ec3aa9b73ca1ebec03317477dc9bb81442680.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/seated-chin-tuck/979133edc82eeba1c4592605b35d0c0af053eecde24ec0daf4f79319eb9f2ca8.mp4"
     ),
     WorkoutExercise(
       id: "seated-dumbbell-curl", name: "Seated Dumbbell Curl",
@@ -5017,8 +4728,7 @@ extension ProgramCatalog {
       instructions: "Set an adjustable bench upright and sit with your back flat against the pad.\nPlant your feet on the floor about hip-width apart with your knees bent.\nHold a dumbbell in each hand with your arms hanging and palms facing forward.\nCurl both dumbbells toward your shoulders, moving only at the elbows.\nSqueeze the biceps at the top without letting your shoulders shrug.\nLower the dumbbells slowly to full extension and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/seated-dumbbell-curl/11fc38a5f965c81143d95ee288385660685f5055486b6259088d70f0943058d5.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-dumbbell-curl/9fd69b01d114a5ea1934ab285c56d63654ebd354b2655f04a04e2d28ee49f08b.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/seated-dumbbell-curl/11fc38a5f965c81143d95ee288385660685f5055486b6259088d70f0943058d5.mp4"
     ),
     WorkoutExercise(
       id: "seated-dumbbell-lateral-raise", name: "Seated Dumbbell Lateral Raise",
@@ -5026,8 +4736,7 @@ extension ProgramCatalog {
       instructions: "Sit on a bench with the backrest supporting your torso and a dumbbell in each hand.\nPlant your feet and let the dumbbells hang at your sides with palms facing in.\nSet a slight bend in both elbows and keep the chest tall against the pad.\nRaise both arms out to the sides until they reach about shoulder height.\nPause without shrugging the shoulders toward the ears.\nLower under control to the hang and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/seated-dumbbell-lateral-raise/b25d1da594522fa6460b32654f696a2c1e79154838ba1b3d91e4770af1c39d1e.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-dumbbell-lateral-raise/a32eb44d97d0ed0de7570d108e6ccfb11fc1d212b0aebf669dee0811b9cfe4bf.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/seated-dumbbell-lateral-raise/b25d1da594522fa6460b32654f696a2c1e79154838ba1b3d91e4770af1c39d1e.mp4"
     ),
     WorkoutExercise(
       id: "seated-dumbbell-overhead-triceps-extension", name: "Seated Dumbbell Overhead Triceps Extension",
@@ -5035,8 +4744,7 @@ extension ProgramCatalog {
       instructions: "Sit on a flat, backless bench and hold one dumbbell vertically with both hands gripping the handle between its plates.\nPress the dumbbell straight overhead with your elbows slightly bent and close to your ears.\nBrace your core and keep your back upright throughout the set.\nLower the dumbbell slowly behind your head by bending only at the elbows until you feel a deep triceps stretch.\nPause briefly in the stretched position, keeping the upper arms still and pointing straight up.\nExtend the elbows to drive the dumbbell back overhead, squeezing the triceps hard at the top.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/seated-dumbbell-overhead-triceps-extension/193b793392bb810d3dd94a3ef9b5532d9706d7057fbe14be5bdf2e29655375e2.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-dumbbell-overhead-triceps-extension/b35415f8fd324807747e81861ae87b44a9635cad0c863714610b4f1c9e6600c3.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/seated-dumbbell-overhead-triceps-extension/193b793392bb810d3dd94a3ef9b5532d9706d7057fbe14be5bdf2e29655375e2.mp4"
     ),
     WorkoutExercise(
       id: "seated-dumbbell-shoulder-press", name: "Seated Dumbbell Shoulder Press",
@@ -5044,8 +4752,7 @@ extension ProgramCatalog {
       instructions: "Sit on a bench with back support and a dumbbell in each hand resting on top of your thighs.\nKick the dumbbells up to shoulder height with palms facing forward and elbows bent at about 90 degrees.\nBrace your core, plant your feet, and press your back firmly against the bench pad.\nPress both dumbbells up and slightly inward until your arms reach near-lockout, keeping the bells separated.\nLower the dumbbells under control to the starting position with elbows out to the sides at about shoulder height.\nPause briefly at the bottom, reset your breath, and repeat for the prescribed number of reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/seated-dumbbell-shoulder-press/5f0645776442226ba75bc6742a4667d6b2d43a29f91cd23bd7e68b81815d48fd.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-dumbbell-shoulder-press/c92ce0c51bb25c17ef6c13ea56019a009c0b10ff8e6e9223cbf775a7c4d4c6d2.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/seated-dumbbell-shoulder-press/5f0645776442226ba75bc6742a4667d6b2d43a29f91cd23bd7e68b81815d48fd.mp4"
     ),
     WorkoutExercise(
       id: "seated-lateral-neck-stretch", name: "Seated Lateral Neck Stretch",
@@ -5053,8 +4760,7 @@ extension ProgramCatalog {
       instructions: "Sit tall on a chair with both feet planted and the shoulders down.\nKeep the face looking forward so the head does not rotate as it tilts.\nDrop the opposite shoulder and slowly bring one ear toward the same-side shoulder.\nRest the same-side hand on the crown of the head and add only light pressure.\nHold the side-bent position while breathing, without shrugging the raised shoulder.\nReturn the head to center, then repeat on the other side.\n\nHold for 20 to 30 seconds per side. Log each side as one rep.",
       stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/seated-lateral-neck-stretch/e767b93e845d2d3a2f44536da6f034f72dc5f9e703d4599958cf5003247cf086.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-lateral-neck-stretch/287171ed6fc007471e2098c832d8cee23a4bed355a37df79c222fdf89d0ac77c.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/seated-lateral-neck-stretch/e767b93e845d2d3a2f44536da6f034f72dc5f9e703d4599958cf5003247cf086.mp4"
     ),
     WorkoutExercise(
       id: "seated-pelvic-tilt", name: "Seated Pelvic Tilt",
@@ -5062,8 +4768,7 @@ extension ProgramCatalog {
       instructions: "Sit toward the back of a chair with both feet planted and the hands resting on the thighs.\nKeep the upper body and shoulders quiet so the motion stays at the pelvis.\nRoll the pelvis forward so you sit through the sitting bones and the low back gently arches.\nPause in that anterior tilt without turning it into a big backbend.\nRoll the pelvis backward so the tail tucks and the low back flattens.\nMove slowly between the two positions and repeat.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/seated-pelvic-tilt/31bc82488f46f7aa0b198953bd59ea32eae9b05598099607db04ddbd45033c6b.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-pelvic-tilt/4cc55ccd1b667a238797450384dc77eb030d673dd82e45b95574e1fc7ab1ee8c.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/seated-pelvic-tilt/31bc82488f46f7aa0b198953bd59ea32eae9b05598099607db04ddbd45033c6b.mp4"
     ),
     WorkoutExercise(
       id: "seated-scapular-retraction", name: "Seated Scapular Retraction",
@@ -5071,8 +4776,7 @@ extension ProgramCatalog {
       instructions: "Sit tall with the chest facing away from the camera, feet planted, and the elbows bent near the sides.\nLet the shoulders start level and relaxed, not shrugged toward the ears.\nDraw both shoulder blades back and slightly down toward the spine.\nHold the retracted position briefly without rocking the trunk.\nRelease along the same path to the opening pose.\nRepeat the squeeze, keeping the neck long and the elbows at the same angle.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/seated-scapular-retraction/83fcbf58877db59761be562238a7d533d1588e9d434b780a90928dca4fcbfb64.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-scapular-retraction/ebd07b3243f926a7cd052c9ac2d43a5ad3f640fb797747f74d8a5f28e5677d75.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/seated-scapular-retraction/83fcbf58877db59761be562238a7d533d1588e9d434b780a90928dca4fcbfb64.mp4"
     ),
     WorkoutExercise(
       id: "seated-single-arm-dumbbell-overhead-extension", name: "Seated Single-Arm Dumbbell Overhead Extension",
@@ -5080,8 +4784,7 @@ extension ProgramCatalog {
       instructions: "Sit upright on a flat bench with your feet flat and about hip-width apart.\nPress one dumbbell overhead until the arm is straight and beside your ear.\nPoint the working elbow at the ceiling and rest your free hand on your thigh.\nBend the working elbow to lower the dumbbell behind your head.\nPress the dumbbell back overhead without letting the upper arm drift.\nFinish the set, then move the weight to the other arm and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/seated-single-arm-dumbbell-overhead-extension/c1c977ad66df2429a0684fa036b3be01cc05887a8eabc9a615e628613a325dea.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-single-arm-dumbbell-overhead-extension/5f3284b09fde2e3c1b7fb49c64ab4cee9cb0ed3ffa51b0877459a24b44d9e812.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/seated-single-arm-dumbbell-overhead-extension/c1c977ad66df2429a0684fa036b3be01cc05887a8eabc9a615e628613a325dea.mp4"
     ),
     WorkoutExercise(
       id: "seated-thoracic-extension", name: "Seated Thoracic Extension",
@@ -5089,8 +4792,7 @@ extension ProgramCatalog {
       instructions: "Sit back on a sturdy chair so the upper back can rest against the top of the backrest.\nPlant both feet and interlace the hands behind the head with the elbows open.\nKeep the hips down on the seat so the chair, not the lower back, is the fulcrum.\nLean the chest open over the backrest, looking slightly up without cranking the neck.\nPause in the open position, then return to the upright sit.\nRepeat the extension, staying slow and stopping if the motion dumps into the lumbar spine.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/seated-thoracic-extension/66c3f7ddf30f2313b353cdfd1380c5371c88188766ff19f8b25fe9372dce2b39.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-thoracic-extension/a43153e353231ec6f983af45185c63ef9344e24a589ab6aa033990b1e71771fe.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/seated-thoracic-extension/66c3f7ddf30f2313b353cdfd1380c5371c88188766ff19f8b25fe9372dce2b39.mp4"
     ),
     WorkoutExercise(
       id: "seated-wrist-extensor-stretch", name: "Seated Wrist Extensor Stretch",
@@ -5098,8 +4800,7 @@ extension ProgramCatalog {
       instructions: "Sit tall on a chair with both feet planted and the shoulders relaxed.\nStraighten one arm forward at about chest height with the palm facing down.\nFlex that wrist so the fingers point toward the floor.\nPlace the other hand over the back of the working hand and fingers.\nGently draw the working hand farther into flexion until you feel a stretch along the top of the forearm.\nHold, then release and switch arms, keeping the working elbow straight.\n\nHold for 20 to 30 seconds per side. Log each side as one rep.",
       stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/seated-wrist-extensor-stretch/b2fa70bc69166c030fc0421103372f00a6bb2b92ccff1e85d0324cb663ff5ead.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-wrist-extensor-stretch/76d6c1e2a2e609188a5c91f106fa82668c9dc7009e62c251b5282c2a5e91ce74.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/seated-wrist-extensor-stretch/b2fa70bc69166c030fc0421103372f00a6bb2b92ccff1e85d0324cb663ff5ead.mp4"
     ),
     WorkoutExercise(
       id: "seated-wrist-flexor-stretch", name: "Seated Wrist Flexor Stretch",
@@ -5107,8 +4808,7 @@ extension ProgramCatalog {
       instructions: "Sit tall on a chair with both feet planted and the shoulders level.\nRaise your forearms in front of you with your elbows bent and turn the working palm up.\nExtend the working wrist so the fingers point toward the floor.\nTake hold of the working fingers with the other hand and maintain that grip as you straighten the working arm forward.\nGently add extension until you feel a stretch along the underside of the forearm.\nHold, then release and switch arms, keeping the working elbow straight.\n\nHold for 20 to 30 seconds per side. Log each side as one rep.",
       stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/seated-wrist-flexor-stretch/65ef712e154cc92bcb274766e6f992d0308b0629dfe5eb6cdb175b33ddaa531a.mp4",
-      thumbnailKey: "exercise-thumbnails/seated-wrist-flexor-stretch/18582c2b1c78a4cc4b37b4429c6f4b51b1c391a455416109d30eb524a8d72d03.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/seated-wrist-flexor-stretch/65ef712e154cc92bcb274766e6f992d0308b0629dfe5eb6cdb175b33ddaa531a.mp4"
     ),
     WorkoutExercise(
       id: "shadow-boxing", name: "Shadow Boxing",
@@ -5116,8 +4816,7 @@ extension ProgramCatalog {
       instructions: "Stand with your feet about shoulder-width apart, one foot slightly back, and your weight balanced.\nRaise both fists to chin height with the elbows tucked in to hold your guard.\nThrow a straight lead punch, turning the shoulder over and keeping the other hand up.\nDrive off the rear foot and rotate the waist to deliver the rear-hand punch through the same line.\nSnap each hand straight back to the guard rather than letting it drift down.\nKeep the feet moving and repeat combinations for the length of the round, then rest and go again.\n\nLog each timed round as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/shadow-boxing/af90c52b27f18e964ac1622138565477da9df8c27b2502b526af96556f0fcd42.mp4",
-      thumbnailKey: "exercise-thumbnails/shadow-boxing/b68736eba1d32602aebd426c4d402435cb7fd9e8b9f251d6edfd36913f977c2e.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/shadow-boxing/af90c52b27f18e964ac1622138565477da9df8c27b2502b526af96556f0fcd42.mp4"
     ),
     WorkoutExercise(
       id: "side-plank-lateral-raise", name: "Side Plank Lateral Raise",
@@ -5125,8 +4824,7 @@ extension ProgramCatalog {
       instructions: "Lie on one side with the supporting elbow under the shoulder, the forearm flat on the floor, and the legs stacked long.\nLift the hips so the body forms a straight line from head through the feet.\nHold one dumbbell at the top hip with the free arm nearly straight.\nBrace the trunk and raise the dumbbell until the arm stands vertical over the shoulder.\nPause without letting the hips drop or the top hand drift in front of the belly.\nLower the dumbbell to the hip under control and repeat, then switch sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/side-plank-lateral-raise/a9a4d78d40eafa460b77671ee5e624cc7bb996bc821ff5d8117f4317cee653f2.mp4",
-      thumbnailKey: "exercise-thumbnails/side-plank-lateral-raise/833564c5b2adaa1147f9f80513cdffbcf211b9c38af7f48a9290fa201e9dd37b.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/side-plank-lateral-raise/a9a4d78d40eafa460b77671ee5e624cc7bb996bc821ff5d8117f4317cee653f2.mp4"
     ),
     WorkoutExercise(
       id: "single-arm-dumbbell-overhead-press", name: "Single-Arm Dumbbell Overhead Press",
@@ -5134,8 +4832,7 @@ extension ProgramCatalog {
       instructions: "Stand with your feet shoulder-width apart holding one dumbbell.\nBring the dumbbell to shoulder height with your palm facing forward and your elbow under your wrist.\nBrace your abs and squeeze your glutes so your ribs stay down.\nPress the dumbbell overhead by extending the elbow and flexing the shoulder.\nFinish with your biceps close to your ear and the arm almost straight.\nLower under control to shoulder height, complete the reps, then switch arms.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/single-arm-dumbbell-overhead-press/364738fa9fc12ef191e7e374869875e57c33c93544e1b0a334876f7353ba83c0.mp4",
-      thumbnailKey: "exercise-thumbnails/single-arm-dumbbell-overhead-press/ccf0b97461f76dc2076c64ac03ba7c7b85578ab269c6f1f0ab553222e3430130.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/single-arm-dumbbell-overhead-press/364738fa9fc12ef191e7e374869875e57c33c93544e1b0a334876f7353ba83c0.mp4"
     ),
     WorkoutExercise(
       id: "single-arm-incline-lateral-raise", name: "Single-Arm Incline Lateral Raise",
@@ -5143,8 +4840,7 @@ extension ProgramCatalog {
       instructions: "Set an incline bench and lie on your side along the pad with the working arm hanging free.\nHold one dumbbell in the upper-side working hand with a neutral grip and a slight bend in the elbow.\nBrace the free hand on the top of the bench and keep the torso quiet on the pad.\nRaise the dumbbell out to the side and continue upward until it is above head level.\nPause without shrugging the working shoulder toward the ear.\nLower under control to the hang and repeat, then switch sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/single-arm-incline-lateral-raise/4a0864919e2e74b4b4e53b1d8d04fee766e5ddc5d26ab196510a9f9228311180.mp4",
-      thumbnailKey: "exercise-thumbnails/single-arm-incline-lateral-raise/53704750bb4097d70393474bb9ced9c37c310c67ce1cdeea0d9ec86e24627bb5.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/single-arm-incline-lateral-raise/4a0864919e2e74b4b4e53b1d8d04fee766e5ddc5d26ab196510a9f9228311180.mp4"
     ),
     WorkoutExercise(
       id: "single-arm-kettlebell-military-press", name: "Single-Arm Kettlebell Military Press",
@@ -5152,8 +4848,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with the feet about hip-width apart and one kettlebell in the front rack.\nRest the bell on the forearm, wrist stacked, free arm hanging at the side.\nBrace the trunk and keep the ribs stacked over the pelvis.\nOpen the bent working arm out to the side until the upper arm is roughly at shoulder height, then press the kettlebell straight up to an overhead lockout.\nPause with the biceps near the ear and the shoulder packed, not shrugged.\nLower to the rack under control, finish the set, then switch sides.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/single-arm-kettlebell-military-press/31ffd93448bfef18165f97db41bff371d95e9fc46fc9567cdecf99af6fd2299d.mp4",
-      thumbnailKey: "exercise-thumbnails/single-arm-kettlebell-military-press/148d8f2ee1a0add9054b7503f06e1d5a541f147bb37176d0ee6a4220b910d94a.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/single-arm-kettlebell-military-press/31ffd93448bfef18165f97db41bff371d95e9fc46fc9567cdecf99af6fd2299d.mp4"
     ),
     WorkoutExercise(
       id: "single-arm-lat-pulldown", name: "Single-Arm Lat Pulldown",
@@ -5161,8 +4856,7 @@ extension ProgramCatalog {
       instructions: "Set a single handle on a high pulley and choose a load you can control through the full range.\nSit facing the stack with the working shoulder lined up under the cable.\nReach up and let the shoulder blade rise, keeping your ribs down and your abs braced.\nDepress the shoulder blade first, then drive the elbow down and back toward your hip.\nPause where the lat is fully shortened and hold the torso square to the stack.\nReturn slowly to a full overhead stretch, finish the reps, then switch sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/single-arm-lat-pulldown/52b548cbe815ee3227012de3c9cf55885580dbfaf729da57635849912b2326dc.mp4",
-      thumbnailKey: "exercise-thumbnails/single-arm-lat-pulldown/6fad0a73d972da31e990365da52d39e20e78e14dbeff827b011c712958ae58f7.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/single-arm-lat-pulldown/52b548cbe815ee3227012de3c9cf55885580dbfaf729da57635849912b2326dc.mp4"
     ),
     WorkoutExercise(
       id: "single-arm-overhead-cable-extension", name: "Single-Arm Overhead Cable Extension",
@@ -5170,8 +4864,7 @@ extension ProgramCatalog {
       instructions: "Attach a single handle to the low pulley of a cable stack and select your weight.\nTake the handle in one hand and turn to face away from the machine.\nRaise the working arm overhead so the upper arm sits beside your head.\nBend the elbow to let the handle travel down behind your head under control.\nExtend the elbow to press the handle back overhead, stopping short of a hard lockout.\nComplete the set, then swap hands and repeat on the other side.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/single-arm-overhead-cable-extension/dcd26065389fe589aa49c1d65d4ac78f42a5c8aa4baed5caaeb393c2f8bfc71c.mp4",
-      thumbnailKey: "exercise-thumbnails/single-arm-overhead-cable-extension/60658f569881605ba7aa9b6a814f9de16e9190dffc6eb38741a80e223b9d2b2e.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/single-arm-overhead-cable-extension/dcd26065389fe589aa49c1d65d4ac78f42a5c8aa4baed5caaeb393c2f8bfc71c.mp4"
     ),
     WorkoutExercise(
       id: "single-leg-back-extension", name: "Single-Leg Back Extension",
@@ -5179,8 +4872,7 @@ extension ProgramCatalog {
       instructions: "Set the hip pad of a 45-degree back extension bench just below your pelvis.\nAnchor one leg under the ankle roller with that foot flat on the platform, and rest the other leg unhooked on top of the ankle roller.\nHold your hands together in front of your chest, brace your abdominals, and line up your head, spine and hips.\nHinge at the hips and lower your torso until you feel the hamstrings of the working leg lengthen.\nDrive the working hip into the pad and extend until your body forms a straight line.\nPause at the top, lower with the same tempo, then repeat and switch legs.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/single-leg-back-extension/759f50ef52878c31eef659abe050ee1dc568b5a771535cd8cb97e63497817b42.mp4",
-      thumbnailKey: "exercise-thumbnails/single-leg-back-extension/7e6f4e776fb39356116b3010cd9a25c7618f935d15a15af3bc2e30486c849918.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/single-leg-back-extension/759f50ef52878c31eef659abe050ee1dc568b5a771535cd8cb97e63497817b42.mp4"
     ),
     WorkoutExercise(
       id: "single-leg-balance", name: "Single-Leg Balance",
@@ -5188,8 +4880,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with your feet under your hips and your weight even through both feet.\nFix your eyes on a spot on the floor a few feet in front of you.\nShift your weight onto one foot and lift the other foot clear of the floor.\nBring the lifted knee up in front of you and keep your hips level.\nHold while breathing normally and letting the ankle make small corrections.\nLower the foot under control, return to standing, and repeat on the other leg.\n\nHold steady for 20 to 45 seconds per side. Log each side as one rep.",
       stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/single-leg-balance/53e12f34ac6801b463cca6d2869ecf6cfeabeb609287c30d43e8ffecab797618.mp4",
-      thumbnailKey: "exercise-thumbnails/single-leg-balance/62f14f2b2a0d4316e590e43eaeee4ce78bbd08bc20f12715fccba5953331502c.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/single-leg-balance/53e12f34ac6801b463cca6d2869ecf6cfeabeb609287c30d43e8ffecab797618.mp4"
     ),
     WorkoutExercise(
       id: "single-leg-balance-reach", name: "Single-Leg Balance Reach",
@@ -5197,8 +4888,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with the feet about hip-width apart and both hands on the hips.\nShift onto one foot and keep that knee softly bent, pelvis level.\nReach the free foot out to the side without putting weight on it.\nTap or hover at the far point, then return to center, reach across in front of the planted leg, and return to the start under control.\nKeep the stance heel down and the trunk quiet; do not hop the planted foot.\nRepeat the reaches, then switch stance legs and match the same directions.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/single-leg-balance-reach/2e3d6ac4a48c38b0a855726ef53ace78934bab46c0ecd4bb355e2051891159ef.mp4",
-      thumbnailKey: "exercise-thumbnails/single-leg-balance-reach/884cc1ec47c21fbddf8569e320cca2eddc3499a664d64feb8f742f13d2d36d6b.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/single-leg-balance-reach/2e3d6ac4a48c38b0a855726ef53ace78934bab46c0ecd4bb355e2051891159ef.mp4"
     ),
     WorkoutExercise(
       id: "single-leg-bound", name: "Single-Leg Bound",
@@ -5206,8 +4896,7 @@ extension ProgramCatalog {
       instructions: "Stand tall on one foot with the other foot lifted and the arms in a running carriage.\nLoad a small dip on the planted leg without sitting into a deep squat.\nDrive that foot into the floor and bound forward, keeping the free foot off the ground.\nLand on the same foot on the ball of the foot, then bound again immediately.\nKeep the torso upright and the flight phase visible; do not shuffle.\nContinue for the desired contacts, then switch stance legs.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/single-leg-bound/dc751240258de22df906eef3d648c53f75b383d94f1d8db1c1f019a5d76254b4.mp4",
-      thumbnailKey: "exercise-thumbnails/single-leg-bound/88c29dd1afe83c02149785da9f9419b9334e5cb892cf3538705a27ba3a680d52.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/single-leg-bound/dc751240258de22df906eef3d648c53f75b383d94f1d8db1c1f019a5d76254b4.mp4"
     ),
     WorkoutExercise(
       id: "single-leg-dumbbell-romanian-deadlift", name: "Single-Leg Dumbbell Romanian Deadlift",
@@ -5215,8 +4904,7 @@ extension ProgramCatalog {
       instructions: "Hold a dumbbell in each hand and stand with your weight on one leg.\nSoften the standing knee and set your shoulders back.\nPush the standing hip back and let the free leg lift behind you with its knee bent.\nLower the dumbbells along the standing leg to about the upper shin.\nKeep the hips level and the spine long throughout the descent.\nDrive the standing hip forward to stand, then switch sides.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/single-leg-dumbbell-romanian-deadlift/27cd99da8fb591b9f392c4a57fb956135ab88d4fac26f763987df6d820d9a0b0.mp4",
-      thumbnailKey: "exercise-thumbnails/single-leg-dumbbell-romanian-deadlift/bf70fabcc23a9b1db2af3bcb95af23bc4aa4a71ce87a214ce615b44487e86503.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/single-leg-dumbbell-romanian-deadlift/27cd99da8fb591b9f392c4a57fb956135ab88d4fac26f763987df6d820d9a0b0.mp4"
     ),
     WorkoutExercise(
       id: "single-leg-glute-bridge", name: "Single-Leg Glute Bridge",
@@ -5224,8 +4912,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back with both knees bent and your feet flat on the floor about hip width apart.\nLift one leg clear of the floor and hold it there, keeping both hip bones level.\nBrace your trunk and press the planted heel down into the floor.\nDrive your hips upward until your shoulders, hips, and working knee form one line.\nPause at the top and squeeze the working glute without arching your lower back.\nLower your hips under control until they hover just above the floor, then repeat before switching sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/single-leg-glute-bridge/435922d703b600d5f7d9d3e243916c9bde7607d55cb82ad4be32392a585242d4.mp4",
-      thumbnailKey: "exercise-thumbnails/single-leg-glute-bridge/567e88f25c4c08c50fb2c200df252d0b2813627b271079b6c3f67b08c5e63d2e.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/single-leg-glute-bridge/435922d703b600d5f7d9d3e243916c9bde7607d55cb82ad4be32392a585242d4.mp4"
     ),
     WorkoutExercise(
       id: "single-leg-hip-thrust", name: "Single-Leg Hip Thrust",
@@ -5233,8 +4920,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back with your head and upper back resting on the floor and your arms by your sides.\nPlant one foot flat with the shin close to vertical and the knee bent about ninety degrees.\nRaise the other leg and keep the knee straight, with the foot pointing diagonally upward.\nBrace your trunk and tuck your chin so the neck stays neutral.\nDrive through the planted foot until your hips reach the height of your torso.\nLower under control until the hips are just above the floor, then repeat and switch sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/single-leg-hip-thrust/228f2771b89424bfae8f3ae81fc7c3a0e12d032dd9156366ee2e1b14349d041a.mp4",
-      thumbnailKey: "exercise-thumbnails/single-leg-hip-thrust/a2ef9bd26410fcaadfa9a5213c0a3f5e768aff977260763108e87981201aae66.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/single-leg-hip-thrust/228f2771b89424bfae8f3ae81fc7c3a0e12d032dd9156366ee2e1b14349d041a.mp4"
     ),
     WorkoutExercise(
       id: "single-leg-hop", name: "Single-Leg Hop",
@@ -5242,8 +4928,7 @@ extension ProgramCatalog {
       instructions: "Stand on one foot with the other knee bent behind you and the arms in a running split.\nLoad a dip on your planted leg while hinging your torso forward over it.\nDrive that foot into the floor and hop, keeping the free foot off the ground.\nLand on the same foot, bending the hip, knee, and ankle to absorb.\nHold a quiet, balanced landing for a beat, or hop again if the set is continuous.\nReset and switch stance legs after the prescribed contacts.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/single-leg-hop/9cc2454da2698f926c9e4871e86bafc61725e178de5cc7c668089e0da136cf71.mp4",
-      thumbnailKey: "exercise-thumbnails/single-leg-hop/c0ab10e9c09ef83b498d77db497cca07c18a349ee90f46fae283c87ab2f6bbd1.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/single-leg-hop/9cc2454da2698f926c9e4871e86bafc61725e178de5cc7c668089e0da136cf71.mp4"
     ),
     WorkoutExercise(
       id: "single-leg-press", name: "Single-Leg Press",
@@ -5251,8 +4936,7 @@ extension ProgramCatalog {
       instructions: "Set the seat so your working knee starts bent without your hips rolling off the pad.\nPlace one foot flat on the machine's footplate and let the other leg rest clear of it.\nGrip the handles and press your lower back into the pad.\nPress the footplate away by extending the knee and hip, keeping a bend in the knee at the end of the press.\nLet the footplate return toward you under control until the working knee reaches roughly a right angle.\nFinish the reps on that side, return the footplate under control, and switch legs.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/single-leg-press/3af9a49590aa6c9f774a515eed117b2ba0b01ac62f55629b50d86282af65bbe9.mp4",
-      thumbnailKey: "exercise-thumbnails/single-leg-press/19389a3638a7f50065ed54c00f1bedd6a037459f3a3af422c06e9790bb88b94a.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/single-leg-press/3af9a49590aa6c9f774a515eed117b2ba0b01ac62f55629b50d86282af65bbe9.mp4"
     ),
     WorkoutExercise(
       id: "single-leg-romanian-deadlift", name: "Single-Leg Romanian Deadlift",
@@ -5260,8 +4944,7 @@ extension ProgramCatalog {
       instructions: "Stand tall on one leg with a slight bend in the standing knee and arms hanging at your sides.\nBrace your core and pull your shoulder blades down to set a tall, stable torso position.\nHinge at the hip by pushing the standing-leg hip back, letting the back leg float up behind you.\nKeep your head aligned with your torso as you lower toward the floor, allowing the back knee to remain bent.\nStop when you feel a deep stretch in the standing leg's hamstring, with the torso roughly parallel to the floor.\nDrive the standing-leg hip forward to return to the start position, squeezing the glute at the top.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/single-leg-romanian-deadlift/df94ac9246cb37f6b0d258419835e6e8a97e6e51281d3e4080451a5aec9695ea.mp4",
-      thumbnailKey: "exercise-thumbnails/single-leg-romanian-deadlift/6dbfff6c87c18a1ee25ffc0c807cc12752a7edb626d5d186e9f23bad1f56683e.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/single-leg-romanian-deadlift/df94ac9246cb37f6b0d258419835e6e8a97e6e51281d3e4080451a5aec9695ea.mp4"
     ),
     WorkoutExercise(
       id: "single-leg-standing-calf-raise", name: "Single-Leg Standing Calf Raise",
@@ -5269,8 +4952,7 @@ extension ProgramCatalog {
       instructions: "Stand on one foot on a flat floor, holding a dumbbell in each hand at your sides.\nBend the free knee and keep that foot lifted behind you, with both arms at your sides.\nStraighten the standing knee and hold it straight for the whole set.\nLower the standing heel under control until it lightly touches the floor.\nPress up through the ball of the foot to raise your heel as high as you can control.\nPause at the top, lower under control, and repeat before switching sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/single-leg-standing-calf-raise/80802ef22fa9426563463fca648815fb351af185c9e419cd73810383f9e59915.mp4",
-      thumbnailKey: "exercise-thumbnails/single-leg-standing-calf-raise/6b467f36c25d2ba686b111ed7986bd100b1098c644fd97bd41a426584af67b39.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/single-leg-standing-calf-raise/80802ef22fa9426563463fca648815fb351af185c9e419cd73810383f9e59915.mp4"
     ),
     WorkoutExercise(
       id: "single-leg-step-down", name: "Single-Leg Step-Down",
@@ -5278,8 +4960,7 @@ extension ProgramCatalog {
       instructions: "Stand tall on a low box or step with both feet on top.\nShift your weight onto one foot and reach both arms forward for balance.\nBend the standing knee slowly and lower the other foot down beside the box.\nTap the floor lightly with your toes without shifting any weight onto that foot.\nDrive back up through the standing leg and bring the free foot back onto the box.\nComplete your reps, then repeat on the other leg.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/single-leg-step-down/d88ca9b63e2107b036cc29a2de1445e8df1e5d72cae0e47c926ed432837d4ca1.mp4",
-      thumbnailKey: "exercise-thumbnails/single-leg-step-down/62e55710c794937287faf92b8c6e2f99d7f5b92a809d73f1553c857de2c98ae5.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/single-leg-step-down/d88ca9b63e2107b036cc29a2de1445e8df1e5d72cae0e47c926ed432837d4ca1.mp4"
     ),
     WorkoutExercise(
       id: "sit-up", name: "Sit-Up",
@@ -5287,8 +4968,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back with the knees bent and the feet on the floor.\nStart with your elbows bent, then reach toward your ankles as you sit up.\nBrace the abdominals and keep the neck from yanking the head forward.\nCurl the trunk off the floor, then continue until the torso is near upright.\nPause briefly at the top without using a jerk to finish the sit.\nLower slowly to the start without thumping the spine into the floor.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/sit-up/06f9d947da387b3c356c81e7ec7f519adac1048bf1e3186c7d5c379f1994735d.mp4",
-      thumbnailKey: "exercise-thumbnails/sit-up/2b9bda3c8442e77e2fe06a5948eca30bcc597faf26e4847ac4b3d5c33a047ec8.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/sit-up/06f9d947da387b3c356c81e7ec7f519adac1048bf1e3186c7d5c379f1994735d.mp4"
     ),
     WorkoutExercise(
       id: "skater-bound", name: "Skater Bound",
@@ -5296,8 +4976,7 @@ extension ProgramCatalog {
       instructions: "Stand with your weight on one foot in a slight athletic lean, your free foot trailing, and your arms ready to swing.\nLoad the planted hip and knee without collapsing inward.\nPush off sideways and bound, letting the free foot become the next landing foot.\nLand on the whole foot of the new stance leg, knee tracking over the toes.\nHold a quiet stacked landing for a beat, or bound back the other way.\nContinue alternating sides for the prescribed contacts.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/skater-bound/98592be2468904937ae49f0ce6f9b6b5f6f847326133738703a4f8403a7472e5.mp4",
-      thumbnailKey: "exercise-thumbnails/skater-bound/843fef0119aefcaf4fea553dd4cdce389e76a82babb3af0cd264279e89e89384.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/skater-bound/98592be2468904937ae49f0ce6f9b6b5f6f847326133738703a4f8403a7472e5.mp4"
     ),
     WorkoutExercise(
       id: "smith-machine-bench-press", name: "Smith-Machine Bench Press",
@@ -5305,8 +4984,7 @@ extension ProgramCatalog {
       instructions: "Position a flat bench under the Smith machine bar and load the desired weight.\nLie back so the bar tracks over your mid-chest and plant your feet on the floor.\nGrip the bar wider than shoulder width and set your shoulder blades into the bench.\nRotate and lift the bar to disengage it from the safety hooks.\nLower the bar under control until it sits about an inch above your chest, then pause.\nPress it back up without locking the elbows hard, and repeat for the prescribed reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/smith-machine-bench-press/e76f864073ba3917034cb9bd075359710c163578ee4869756aa861807eb88354.mp4",
-      thumbnailKey: "exercise-thumbnails/smith-machine-bench-press/ab03aeabd626349f13c53704ca2d1a722f298b7b628e972a310f65129a482a60.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/smith-machine-bench-press/e76f864073ba3917034cb9bd075359710c163578ee4869756aa861807eb88354.mp4"
     ),
     WorkoutExercise(
       id: "smith-machine-decline-bench-press", name: "Smith-Machine Decline Bench Press",
@@ -5314,8 +4992,7 @@ extension ProgramCatalog {
       instructions: "Position a decline bench beneath the Smith machine bar.\nLie back with feet firmly planted and the shoulders supported.\nTake a secure grip slightly wider than shoulder width.\nUnrack the bar while keeping the upper back set.\nLower the bar under control toward the lower chest.\nPress along the rails to extend the elbows and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/smith-machine-decline-bench-press/b42605da5b7eddc2168f4fd30958f04aa20ecea5756eac6ab5ce15fbc11dde4a.mp4",
-      thumbnailKey: "exercise-thumbnails/smith-machine-decline-bench-press/1f17a5ce768104cec43e1a699ef41fb1b96537b53da5a77eea61519af1df22ad.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/smith-machine-decline-bench-press/b42605da5b7eddc2168f4fd30958f04aa20ecea5756eac6ab5ce15fbc11dde4a.mp4"
     ),
     WorkoutExercise(
       id: "smith-machine-front-squat", name: "Smith-Machine Front Squat",
@@ -5323,8 +5000,7 @@ extension ProgramCatalog {
       instructions: "Set the Smith bar at shoulder height and step under it so it rests across your front deltoids.\nPlace your hands on top of the bar or use a front rack grip with two or three fingers.\nSet your feet slightly ahead of the bar, about shoulder width, with the toes turned out a little.\nRotate your wrists to unrack the bar and brace your trunk.\nBend the knees and push the hips back together until your thighs reach parallel.\nDrive the elbows up and press through the whole foot to return to standing.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/smith-machine-front-squat/803135f79da22ddff5753aa16039b0246845b041eb4cba51f6ce3285eb758677.mp4",
-      thumbnailKey: "exercise-thumbnails/smith-machine-front-squat/7d3f175184d1538d6f9450c2ca8af812a2082462b496dca43dd185cc0668e7a6.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/smith-machine-front-squat/803135f79da22ddff5753aa16039b0246845b041eb4cba51f6ce3285eb758677.mp4"
     ),
     WorkoutExercise(
       id: "smith-machine-seated-overhead-press", name: "Smith-Machine Seated Overhead Press",
@@ -5332,8 +5008,7 @@ extension ProgramCatalog {
       instructions: "Set a flat bench inside the Smith machine and center it under the bar.\nAdjust the bar to about chin level when you are seated, and load it.\nSit upright without back support and grip the bar just outside shoulder width with an overhand grip.\nUnrack the bar by rotating the hooks free, then brace your abs.\nPress the bar overhead until your elbows are almost straight.\nLower it under control until the bar reaches chin or upper-chest level, then repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/smith-machine-seated-overhead-press/a8ab2cf155a8bf2358ea7f327ccff7b030a4b6da2bc5364e467b4203ca977248.mp4",
-      thumbnailKey: "exercise-thumbnails/smith-machine-seated-overhead-press/f160b98e514991c24ebb37759fb865a9e10d6b3784a91b22d081598024102532.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/smith-machine-seated-overhead-press/a8ab2cf155a8bf2358ea7f327ccff7b030a4b6da2bc5364e467b4203ca977248.mp4"
     ),
     WorkoutExercise(
       id: "snap-down-landing", name: "Snap-Down Landing",
@@ -5341,8 +5016,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with the feet about shoulder-width apart and both arms reaching overhead.\nRise slightly onto the toes if the drill includes that reach, keeping the knees long.\nSnap both arms down while sitting the hips and knees into an athletic quarter squat.\nLand on the whole foot, knees tracking over the toes, chest controlled.\nHold the stacked landing for a beat without letting the knees cave inward.\nStand and reset the overhead reach, then repeat for the prescribed reps.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/snap-down-landing/98cadd8fd7e63d38462ad7720addc64613d432e83c60c473ee769662f06d4e26.mp4",
-      thumbnailKey: "exercise-thumbnails/snap-down-landing/ce25d93a70f8e85b49dbff1a07b6daacc84419079397d2bdd4ca44a84d519719.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/snap-down-landing/98cadd8fd7e63d38462ad7720addc64613d432e83c60c473ee769662f06d4e26.mp4"
     ),
     WorkoutExercise(
       id: "spider-curl", name: "Spider Curl",
@@ -5350,8 +5024,7 @@ extension ProgramCatalog {
       instructions: "Set an incline bench to roughly fifty degrees and stand at the low end facing up the pad.\nLie chest-down on the pad so your torso is supported from sternum to hips.\nPlant your feet on the floor behind the bench for a stable base.\nLet your arms hang straight down with a dumbbell in each hand, palms forward.\nCurl both dumbbells up while keeping your upper arms vertical and still.\nLower under control until the elbows are straight, then repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/spider-curl/5a4efbfb68fccff9479ec92833519ecaccb26106732dfd8e91e85baed4d48929.mp4",
-      thumbnailKey: "exercise-thumbnails/spider-curl/c06e8a820b3627cc00f13308dd1d2c4c1759e2671890d68dd649af43531c0cf8.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/spider-curl/5a4efbfb68fccff9479ec92833519ecaccb26106732dfd8e91e85baed4d48929.mp4"
     ),
     WorkoutExercise(
       id: "spiderman-stretch", name: "Spiderman Stretch",
@@ -5359,8 +5032,7 @@ extension ProgramCatalog {
       instructions: "Start with your hands under your shoulders, knees bent and toes on the floor.\nBrace the trunk so the hips stay level and do not pike or sag.\nStep one foot forward and outward, landing to the side and slightly behind the same-side hand with your heel slightly raised.\nKeep the hips low and let the trailing knee rest on the floor so the front of that hip opens.\nHold the open stance briefly, then return the foot to the bent-knee support position.\nAlternate sides, matching the clip's left-right cycle.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/spiderman-stretch/350aead1ae2eea9997b96fd51058d995c69b1a3df07aa012c6b574ed1a0f56d2.mp4",
-      thumbnailKey: "exercise-thumbnails/spiderman-stretch/95c01e3cb41d2d748536403cc4062ab22ac51b31f5afd1559bc14fd9a2ef0e72.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/spiderman-stretch/350aead1ae2eea9997b96fd51058d995c69b1a3df07aa012c6b574ed1a0f56d2.mp4"
     ),
     WorkoutExercise(
       id: "split-squat-isometric-hold", name: "Split Squat Isometric Hold",
@@ -5368,8 +5040,7 @@ extension ProgramCatalog {
       instructions: "Step one foot forward into a split stance with your hands at your sides.\nKeep your gaze forward and your trunk braced and upright.\nLower under control until your rear knee lightly touches the floor.\nDrive through the front foot so the rear knee lifts one to two inches off the ground.\nHold that position for the prescribed time without letting the front knee drift inward.\nLower the rear knee back to the floor, stand up, and repeat on the other side.\n\nHold for 20 to 45 seconds per side. Log each side as one rep.",
       stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/split-squat-isometric-hold/994d59ddd9b9edd9f57beac3f73da7f5905051161896aa8854c04cf949edafa9.mp4",
-      thumbnailKey: "exercise-thumbnails/split-squat-isometric-hold/5e03d9d0785a8c07895c055f1b5db0f593879f90c63f630226bb70f85e01c9d6.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/split-squat-isometric-hold/994d59ddd9b9edd9f57beac3f73da7f5905051161896aa8854c04cf949edafa9.mp4"
     ),
     WorkoutExercise(
       id: "squat-thrust", name: "Squat Thrust",
@@ -5377,8 +5048,7 @@ extension ProgramCatalog {
       instructions: "Stand with feet apart and arms relaxed.\nBend the hips and knees and place both palms on the floor.\nKeep the arms straight as both feet move back into a high plank.\nBrace the trunk while the feet are behind the body.\nBring the feet back beneath the hips into the crouch.\nStand tall to complete the repetition.\n\nLog each timed round as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/squat-thrust/fb53a899e07bcf9815dd815dcc16d281105666831494883527bc1cfbbac33717.mp4",
-      thumbnailKey: "exercise-thumbnails/squat-thrust/730c7c2a4d857aa2c2811bb47746fdfed8258ac03aaa304a6d1172f13ca4e54e.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/squat-thrust/fb53a899e07bcf9815dd815dcc16d281105666831494883527bc1cfbbac33717.mp4"
     ),
     WorkoutExercise(
       id: "squat-to-stand", name: "Squat to Stand",
@@ -5386,8 +5056,7 @@ extension ProgramCatalog {
       instructions: "Stand with the feet wider than shoulder-width apart and the toes slightly out.\nHinge forward, keep the legs nearly straight, and grip the toes of each foot.\nBend the knees and drop the hips into a deep squat while lifting the chest, hands still on the toes.\nPush the knees out with the elbows if they fit inside the thighs, and keep the heels down.\nStraighten the legs slowly and lift the hips back into the forward fold without releasing the toes.\nCycle between the squat and the fold for the desired reps, then stand up.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/squat-to-stand/02fb01fd9a94248e4061ad39a9237b643b8f1eb3d24e28cce7c65eae0dbcdb74.mp4",
-      thumbnailKey: "exercise-thumbnails/squat-to-stand/69b46c8eb376aed18f5aa79b3f644c56b4d09be3dba3feec22acb54ca96b3731.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/squat-to-stand/02fb01fd9a94248e4061ad39a9237b643b8f1eb3d24e28cce7c65eae0dbcdb74.mp4"
     ),
     WorkoutExercise(
       id: "stability-ball-back-stretch", name: "Stability Ball Back Stretch",
@@ -5395,8 +5064,7 @@ extension ProgramCatalog {
       instructions: "Sit just in front of a large stability ball with your feet planted about hip-width apart.\nLean back and position the ball beneath your lower-to-mid back while keeping your knees bent.\nLet your upper back follow the curve of the ball as you extend the torso and open the front of the abdomen.\nKeep both feet grounded and breathe slowly while the ball supports the extended position.\nUse your core to bring the torso back toward neutral without rolling abruptly off the ball.\nReset the ball under your back before repeating each controlled extension.\n\nLet your arms reach overhead and relax into the stretch for 20 to 40 seconds. Log the hold as one rep.",
       stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/stability-ball-back-stretch/d8e29a0cf6629306418522d093fa04769c30bf806b389fcd4d3b73a5e533ee75.mp4",
-      thumbnailKey: "exercise-thumbnails/stability-ball-back-stretch/6bbb04ea341e03c1a2f09b9ff708dfcfa20b883504595be4f49d05725562d8a3.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/stability-ball-back-stretch/d8e29a0cf6629306418522d093fa04769c30bf806b389fcd4d3b73a5e533ee75.mp4"
     ),
     WorkoutExercise(
       id: "stability-ball-leg-curl", name: "Stability Ball Leg Curl",
@@ -5404,8 +5072,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back with both heels resting on a stability ball.\nPlace your arms out to your sides, palms down, and brace your midsection.\nLift your hips off the floor into a low bridge.\nBend your knees and pull the ball toward your hips, letting your hips rise as the ball rolls in.\nPause with your knees bent and your shins angled down toward your heels on the ball.\nRoll the ball back out under control. Let your hips lower while keeping them off the floor, then repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/stability-ball-leg-curl/a410df02f7cc4abdec000904649e5d32449727d2eb5b7ee7b044ed620372b3e4.mp4",
-      thumbnailKey: "exercise-thumbnails/stability-ball-leg-curl/8b2a83816b625d03c0364b13ef477de870844d138c3b74c833a8863a0db4e5cf.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/stability-ball-leg-curl/a410df02f7cc4abdec000904649e5d32449727d2eb5b7ee7b044ed620372b3e4.mp4"
     ),
     WorkoutExercise(
       id: "standing-alternating-dumbbell-press", name: "Standing Alternating Dumbbell Press",
@@ -5413,8 +5080,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with feet about hip to shoulder width and a pair of dumbbells at the shoulders.\nTurn the palms forward so the handles sit just outside the shoulders, elbows down.\nBrace the trunk so the ribs stay stacked and the low back does not arch.\nPress one dumbbell overhead until the elbow is long, the other bell staying at the shoulder.\nLower that bell to the rack, then press the opposite arm.\nKeep the head quiet and the torso upright as you alternate.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/standing-alternating-dumbbell-press/906e5979c4caae5d578252e5e59ac4acf11f58636b279c4fb12e6b29e911ddfa.mp4",
-      thumbnailKey: "exercise-thumbnails/standing-alternating-dumbbell-press/65164d69a1976a0ded5a9b0c3e7f3dfa408ec3eb28afbe5c4b9e5a4c410a179c.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/standing-alternating-dumbbell-press/906e5979c4caae5d578252e5e59ac4acf11f58636b279c4fb12e6b29e911ddfa.mp4"
     ),
     WorkoutExercise(
       id: "standing-cable-chest-press", name: "Standing Cable Chest Press",
@@ -5422,8 +5088,7 @@ extension ProgramCatalog {
       instructions: "Set both cable pulleys near head height and grip a single handle in each hand with an overhand grip.\nStep forward into a staggered stance with one foot ahead of the other and brace your core hard.\nStart with the handles by your chest, elbows tucked at about 60 to 75 degrees from your torso.\nPress both handles forward and slightly downward until your arms reach full extension in front of your chest, keeping the handles about shoulder width apart.\nSqueeze the chest at the top, then return the handles slowly to the start over 2 to 3 seconds.\nRepeat for the prescribed reps, keeping the torso upright and the staggered stance locked the whole set.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/standing-cable-chest-press/997c512867f8110888b43312434d59f004bf29a6b5eba5c3e1132930dab42bfe.mp4",
-      thumbnailKey: "exercise-thumbnails/standing-cable-chest-press/83fc3ab682640af2eeb64afb0b721150581e548f34b03cc496ce49e60ab4fe6d.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/standing-cable-chest-press/997c512867f8110888b43312434d59f004bf29a6b5eba5c3e1132930dab42bfe.mp4"
     ),
     WorkoutExercise(
       id: "standing-cable-hip-abduction", name: "Standing Cable Hip Abduction",
@@ -5431,8 +5096,7 @@ extension ProgramCatalog {
       instructions: "Attach an ankle strap to the low pulley of a cable machine.\nFasten the strap around the ankle of the leg furthest from the machine.\nStand side on with the cable across the front of your standing leg and hold the frame for balance.\nBrace your trunk and keep both hips level and facing forward.\nLift the cuffed leg out to the side with the knee straight while keeping the pelvis level and trunk steady.\nReturn under control without letting the weight stack touch down, then repeat and switch sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/standing-cable-hip-abduction/53daa7909c241bee5bb82d1410f9f490a1c53bf1eb6b6f936a05e785ad55dc39.mp4",
-      thumbnailKey: "exercise-thumbnails/standing-cable-hip-abduction/fd90f6d33974ba47f8e50d89f2695bb26c527b14e535d984650713849c3d60ac.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/standing-cable-hip-abduction/53daa7909c241bee5bb82d1410f9f490a1c53bf1eb6b6f936a05e785ad55dc39.mp4"
     ),
     WorkoutExercise(
       id: "standing-cable-overhead-press", name: "Standing Cable Overhead Press",
@@ -5440,8 +5104,7 @@ extension ProgramCatalog {
       instructions: "Set both cable pulleys to the lowest position and grip a single handle in each hand with an overhand grip.\nStep into the cables with a hip-width stance, brace your core, and bring the handles to shoulder height.\nStart with your elbows bent and out to the sides, with your forearms angled inward toward your head.\nPress both handles straight up overhead until the arms lock out with the handles remaining apart above your head.\nSqueeze the shoulders at the top, then lower the handles slowly back to shoulder height over 2 seconds.\nRepeat for the prescribed reps under control without leaning back or pressing the hips forward.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/standing-cable-overhead-press/65e1099527c685a876893d69806033e6eec9e69de05db2ccddddf2475c60f7a4.mp4",
-      thumbnailKey: "exercise-thumbnails/standing-cable-overhead-press/7a011b20700751e904df630cab7c8350fcacfc715a333e76724087420e5bb946.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/standing-cable-overhead-press/65e1099527c685a876893d69806033e6eec9e69de05db2ccddddf2475c60f7a4.mp4"
     ),
     WorkoutExercise(
       id: "standing-cable-row", name: "Standing Cable Row",
@@ -5449,8 +5112,7 @@ extension ProgramCatalog {
       instructions: "Attach a paired neutral-grip row handle and set the pulley so the cable runs toward your mid-torso.\nHold the upright grips with your palms facing each other and step back until the cable is taut.\nStand with both feet planted and brace your trunk.\nPull the handle toward your torso, moving your elbows back alongside your body.\nReturn the handle smoothly as your arms extend.\nRepeat while keeping your stance steady and avoiding a large backward lean.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/standing-cable-row/6c77e8a249832147242567061ebde7e382071deffb24c2b485ca559da9b9f38f.mp4",
-      thumbnailKey: "exercise-thumbnails/standing-cable-row/e2d1c009743fd4f58aecc16a9b1ea71e595509aa95c6d779286ff97524625ebc.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/standing-cable-row/6c77e8a249832147242567061ebde7e382071deffb24c2b485ca559da9b9f38f.mp4"
     ),
     WorkoutExercise(
       id: "standing-hip-abduction", name: "Standing Hip Abduction",
@@ -5458,8 +5120,7 @@ extension ProgramCatalog {
       instructions: "Stand upright with your feet close together and your weight balanced.\nBring your hands together in front of your chest, as shown in the clip.\nShift your weight onto one leg without leaning the torso sideways.\nKeep the other knee straight and lift that leg out to the side.\nKeep your toes facing forward and stop before the pelvis hikes or turns.\nReturn the moving foot smoothly toward the starting position and repeat with control.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/standing-hip-abduction/0354eef44ce6b79bc6a62c7fc7a5ff9564115ec44f13b8b6e335ef9aa642c31f.mp4",
-      thumbnailKey: "exercise-thumbnails/standing-hip-abduction/4d0593028171def20a8272a1fdf1dc6d3eff4d8bc2ca50fcb8692117a9344690.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/standing-hip-abduction/0354eef44ce6b79bc6a62c7fc7a5ff9564115ec44f13b8b6e335ef9aa642c31f.mp4"
     ),
     WorkoutExercise(
       id: "standing-neutral-grip-dumbbell-press", name: "Standing Neutral-Grip Dumbbell Press",
@@ -5467,8 +5128,7 @@ extension ProgramCatalog {
       instructions: "Stand with feet about hip to shoulder width and a dumbbell in each hand.\nHold the dumbbells beside your head with a mostly palms-in grip, elbows out to the sides and forearms nearly vertical.\nBrace the trunk so the ribs stay stacked.\nPress both bells overhead together, keeping the palms mostly in.\nLower both dumbbells to either side of your head, letting the elbows track out to the sides as shown.\nRepeat, keeping the wrists stacked over the elbows.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/standing-neutral-grip-dumbbell-press/e3a3db5c166d4af4215984f4b031d8f9f98167b57d8220f65b44c36863719e3b.mp4",
-      thumbnailKey: "exercise-thumbnails/standing-neutral-grip-dumbbell-press/acffa04868ce0c8a547dc34bc78a72ab1e4aadde47037cc3fa3d20257a01fb32.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/standing-neutral-grip-dumbbell-press/e3a3db5c166d4af4215984f4b031d8f9f98167b57d8220f65b44c36863719e3b.mp4"
     ),
     WorkoutExercise(
       id: "standing-overhead-reach", name: "Standing Overhead Reach",
@@ -5476,8 +5136,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with your feet hip-width apart and both arms relaxed at your sides.\nSweep both arms outward to the sides and upward together until they reach overhead.\nClasp your hands above your head and keep your torso upright.\nReach both hands upward and breathe steadily while keeping your feet planted and hips controlled.\nRelease your hands as both arms sweep down to your sides.\nRepeat the bilateral overhead sweep smoothly, using only a comfortable range.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/standing-overhead-reach/80b5fdb55dc8febf72abf7b513b61643bf85c0842101aa72595cc0669bb71423.mp4",
-      thumbnailKey: "exercise-thumbnails/standing-overhead-reach/a487dbd2400ce56f036c9f2372ae22717e2ef843fb250de0382950572e93c430.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/standing-overhead-reach/80b5fdb55dc8febf72abf7b513b61643bf85c0842101aa72595cc0669bb71423.mp4"
     ),
     WorkoutExercise(
       id: "standing-side-bend-stretch", name: "Standing Side Bend Stretch",
@@ -5485,8 +5144,7 @@ extension ProgramCatalog {
       instructions: "Stand with your feet shoulder-width apart and reach one arm straight up overhead.\nBend your torso gently away from the raised arm as that arm reaches over the top of your head.\nKeep both hips and your chest facing forward so the movement stays a side bend rather than a twist.\nHold the position for 15 to 30 seconds, breathing slowly and lengthening through the raised arm.\nReturn to upright with control and lower the arm before changing sides.\nRepeat with the opposite arm overhead, increasing the lean gradually as the obliques warm up.\n\nHold for 20 to 30 seconds per side. Log each side as one rep.",
       stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/standing-side-bend-stretch/97a5d0d68ef0c5cf2bb726439966c29c947c098419ecf0a63192186fa2886380.mp4",
-      thumbnailKey: "exercise-thumbnails/standing-side-bend-stretch/1e3177ab49c6994e701a1932105d9e72730c2b8f0461203df65f3735558e9217.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/standing-side-bend-stretch/97a5d0d68ef0c5cf2bb726439966c29c947c098419ecf0a63192186fa2886380.mp4"
     ),
     WorkoutExercise(
       id: "step-down-to-balance", name: "Step-Down to Balance",
@@ -5494,8 +5152,7 @@ extension ProgramCatalog {
       instructions: "Stand on a low, stable block with one foot fully on it and the other foot free.\nClasp the hands in front of the chest and level the hips.\nBend the stance knee just enough to lower the free heel to a hover above the floor.\nLet the free toes point down so the forefoot can reach the floor.\nStraighten the stance knee to return to the tall start without hopping.\nStay on the same stance leg for the set, then switch.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/step-down-to-balance/a94ac5198e450a975c0b74e503cab3b6e895065998e0f0acd4d2c915d4c40a9a.mp4",
-      thumbnailKey: "exercise-thumbnails/step-down-to-balance/b369f9f513c096b848edb663df3e665cc09aefdfc538f26f3a8eed3a5df0ed5a.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/step-down-to-balance/a94ac5198e450a975c0b74e503cab3b6e895065998e0f0acd4d2c915d4c40a9a.mp4"
     ),
     WorkoutExercise(
       id: "straight-arm-rope-pulldown", name: "Straight-Arm Rope Pulldown",
@@ -5503,8 +5160,7 @@ extension ProgramCatalog {
       instructions: "Clip a rope to a high cable and stand facing the stack, feet about hip width.\nTake a neutral grip on the rope and hinge deeply forward at the hips with a neutral spine, reaching the arms long toward the high pulley.\nKeep both elbows nearly straight, not locked hard and not bent into a row.\nDepress the shoulder blades and sweep the hands down toward the thighs.\nStop when the lats are short, then raise the rope back to the high start under control.\nLet your torso rise as you pull down, then hinge forward on the return; do not squat or curl.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/straight-arm-rope-pulldown/9b158259fa44aabd1a2346704da6f81dfa890a822e6c9733e03b9f732253dde7.mp4",
-      thumbnailKey: "exercise-thumbnails/straight-arm-rope-pulldown/a0c4b92b74eafa8fe1802a508c87519e08160328fee8a41994c6968e23003d6d.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/straight-arm-rope-pulldown/9b158259fa44aabd1a2346704da6f81dfa890a822e6c9733e03b9f732253dde7.mp4"
     ),
     WorkoutExercise(
       id: "sumo-deadlift", name: "Sumo Deadlift",
@@ -5512,8 +5168,7 @@ extension ProgramCatalog {
       instructions: "Stand over the bar with a wide stance, toes turned out, bar over midfoot.\nHinge and sit the hips down between the feet until you can grip the bar inside the knees.\nBrace the trunk, set the lats, and keep the chest above the bar.\nPush the floor away and stand until the hips and knees are locked.\nLower the bar by pushing the hips back until it reaches the lower shins, keeping both plates above the floor.\nPause briefly with the plates above the floor, then repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 180, videoKey: "exercise-videos/sumo-deadlift/755f509020c25d5201b341adbe8f3dadf8a48659713c5db380f02d950a88e52b.mp4",
-      thumbnailKey: "exercise-thumbnails/sumo-deadlift/1dba506e77ba31a7150b7dd1e925b94cd7b0fe8e5b50f6efdaeb860dcbf9729f.jpg"
+      restSeconds: 180, videoKey: "exercise-videos/sumo-deadlift/755f509020c25d5201b341adbe8f3dadf8a48659713c5db380f02d950a88e52b.mp4"
     ),
     WorkoutExercise(
       id: "superman", name: "Superman",
@@ -5521,8 +5176,7 @@ extension ProgramCatalog {
       instructions: "Lie face-down on a mat with your arms extended overhead and your legs straight behind you.\nBrace your core and squeeze your glutes to set tension before lifting anything off the floor.\nLift your arms, chest, and legs off the floor at the same time.\nHold the top position for a full 1 to 2 seconds, squeezing the lower back and glutes tight.\nLower everything back to the floor slowly over 2 to 3 seconds, keeping the neck in line with the spine.\nRepeat for the prescribed reps, prioritizing a smooth lift and squeeze over how high you go.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/superman/21a0d8b458e418c2b0c1649d55bd06b8bedcbc2185e6f2011fdc752e872f2eed.mp4",
-      thumbnailKey: "exercise-thumbnails/superman/6e3bf22db97233254ee372cf3d54138659333eb8755da7d0d63a06efa2090fde.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/superman/21a0d8b458e418c2b0c1649d55bd06b8bedcbc2185e6f2011fdc752e872f2eed.mp4"
     ),
     WorkoutExercise(
       id: "supported-kettlebell-bulgarian-split-squat", name: "Supported Kettlebell Bulgarian Split Squat",
@@ -5530,8 +5184,7 @@ extension ProgramCatalog {
       instructions: "Stand a few feet in front of a bench and place the top of one foot back on the bench behind you.\nHold a light kettlebell by its handle in one hand beside your body, and grip a vertical support pole with the other hand.\nBrace your core and check that your front foot is far enough forward for the knee to bend cleanly.\nLower straight down by bending both legs until your back knee almost touches the floor.\nKeep the kettlebell hanging beside your body and your torso upright through the full descent.\nDrive through the front heel to stand back up to the starting position and reset for the next rep.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/supported-kettlebell-bulgarian-split-squat/cc54ad577e80cc84087103ee3a59475a1c5ac113c252bf23d98bb804cbf1baa0.mp4",
-      thumbnailKey: "exercise-thumbnails/supported-kettlebell-bulgarian-split-squat/10171e56d4fe063817cfa1da961ed15135dbf1d6d64282931ebcd75e9699c5c2.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/supported-kettlebell-bulgarian-split-squat/cc54ad577e80cc84087103ee3a59475a1c5ac113c252bf23d98bb804cbf1baa0.mp4"
     ),
     WorkoutExercise(
       id: "swim-kick-drill", name: "Swim Kick Drill",
@@ -5539,8 +5192,7 @@ extension ProgramCatalog {
       instructions: "Push off into a streamlined position on your front with the body long and the head neutral.\nHold one arm extended ahead and the other bent back with its hand beside your hip, so the arms take no part in propulsion.\nPoint the toes and keep the ankles loose so the feet can whip through the water.\nStart each down-kick from the hip, letting the knee bend follow and the ankle finish the movement.\nBring each leg back up with a soft knee bend and keep both feet submerged.\nKick at a quick rate over a small range for the length of the drill, then reset and repeat.\n\nLog each timed drill or set distance as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/swim-kick-drill/62bc26ad78d3f319259d6c766b0d4ad2fc4923812e7e229ff6325ce007ae42be.mp4",
-      thumbnailKey: "exercise-thumbnails/swim-kick-drill/49ca420e7921756f866768aad7523fb9d135d32323fc39e05bff4721f7f78cc2.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/swim-kick-drill/62bc26ad78d3f319259d6c766b0d4ad2fc4923812e7e229ff6325ce007ae42be.mp4"
     ),
     WorkoutExercise(
       id: "swim-pull-drill", name: "Swim Pull Drill",
@@ -5548,8 +5200,7 @@ extension ProgramCatalog {
       instructions: "Set a pull buoy between your thighs, strap on the hand paddles, and push off with your legs quiet and your body long.\nEnter one hand about shoulder-width apart, moving forward and slightly down, with the palm flat.\nLower the paddle into the catch beneath and ahead of the shoulder, allowing the elbow to bend as the stroke develops.\nPress the paddle and forearm backward as one surface, accelerating as your hand passes under you.\nFinish the stroke just past the hip, thinking back and up rather than pulling straight through.\nRecover the arm forward while the other side repeats the same sequence, keeping the legs still.\n\nLog each timed drill or set distance as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/swim-pull-drill/409f3850196ea13fb669bcf71fd782a2e97eb2b6bc474eaf24d966c062e25808.mp4",
-      thumbnailKey: "exercise-thumbnails/swim-pull-drill/87a36e5793cb9e099e5be9f57a0270cb1b5853688fb6395e8c19301a85ab73ff.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/swim-pull-drill/409f3850196ea13fb669bcf71fd782a2e97eb2b6bc474eaf24d966c062e25808.mp4"
     ),
     WorkoutExercise(
       id: "swim-sprint-intervals", name: "Swim Sprint Intervals",
@@ -5557,8 +5208,7 @@ extension ProgramCatalog {
       instructions: "Warm up with easy swimming and a few build efforts before the first sprint repeat.\nStart each repeat from the wall and accelerate to full speed within the first few strokes.\nHold a high stroke rate while still pressing the hand and forearm straight backward on every stroke.\nKeep the head steady and breathe as little as the distance allows without losing form.\nFinish the repeat at full effort into the wall rather than easing off over the last meters.\nTake the full prescribed rest, then repeat for the planned number of sprints.\n\nLog each sprint as one rep.",
       stoppingGuidance: "Slow down or stop if your form breaks down or you feel unwell. Keep the effort sustainable for the planned time or distance.",
       warmupGuidance: "Start at an easy pace for the first few minutes, then build gradually to your working effort.",
-      restSeconds: 120, videoKey: "exercise-videos/swim-sprint-intervals/a0c0223c05f788a9aa4ee50301fd7955a2c31312482d83b4c2affce3060b83d5.mp4",
-      thumbnailKey: "exercise-thumbnails/swim-sprint-intervals/87deb85cb2c37194698fc5b5f2c9182d353a077e44eb05ac178b9e1a3100d16a.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/swim-sprint-intervals/a0c0223c05f788a9aa4ee50301fd7955a2c31312482d83b4c2affce3060b83d5.mp4"
     ),
     WorkoutExercise(
       id: "tate-press", name: "Tate Press",
@@ -5566,8 +5216,7 @@ extension ProgramCatalog {
       instructions: "Sit on a flat bench with a dumbbell in each hand and lie back, keeping the weights close to your chest.\nRaise the dumbbells over your chest with a pronated grip, keeping the weights separated and your elbows bent.\nBrace your abdominals and keep your ribcage down against the bench.\nBend the elbows and let them flare out to the sides, lowering the dumbbell ends toward your chest.\nStop with the dumbbells above your upper chest, then extend your elbows partway to press the dumbbells back up.\nSqueeze the triceps at the top and repeat for your target reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/tate-press/1b46fbd191386f584c39155382e587ab877390a809933fcf04b9a85e65c17f39.mp4",
-      thumbnailKey: "exercise-thumbnails/tate-press/97cb1800a942fa61d3cb64ecd4fa8b89088fe84a443d339cb109a36fa10ebfc7.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/tate-press/1b46fbd191386f584c39155382e587ab877390a809933fcf04b9a85e65c17f39.mp4"
     ),
     WorkoutExercise(
       id: "tibialis-raise", name: "Tibialis Raise",
@@ -5575,8 +5224,7 @@ extension ProgramCatalog {
       instructions: "Stand with your back against a wall and your heels flat on the floor.\nWalk your feet a step forward so your body leans back slightly against the wall.\nBrace lightly and keep your knees straight and your heels pinned to the floor.\nLift your toes and forefeet toward your shins as far as they will travel.\nPause at the top where the front of the shin is fully contracted.\nLower the toes back to the floor slowly under control and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/tibialis-raise/abbf93d580e94a6886be5998e3f7cc52fbcf884799755501203ca3f91a931a74.mp4",
-      thumbnailKey: "exercise-thumbnails/tibialis-raise/70645722768c37a62b842571e0fcf586851756fbec075d077a0c42dd099187d0.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/tibialis-raise/abbf93d580e94a6886be5998e3f7cc52fbcf884799755501203ca3f91a931a74.mp4"
     ),
     WorkoutExercise(
       id: "toes-to-bar", name: "Toes-to-Bar",
@@ -5584,8 +5232,7 @@ extension ProgramCatalog {
       instructions: "Grip a pull-up bar slightly wider than shoulder width and hang with the arms straight.\nPull your shoulder blades down and back into an active hang and point your toes.\nPush your palms into the bar so your head travels slightly behind your arms.\nBrace hard and raise your legs in front of you, bending your knees and keeping the ribs down.\nFinish by driving the toes up to touch the bar between your hands.\nLower the legs under control to the hang without letting the body swing.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/toes-to-bar/7ae6d3f80b7ae105053d6d30f170410f83d05b280ba54b7716bc4bc7944def82.mp4",
-      thumbnailKey: "exercise-thumbnails/toes-to-bar/318de296c806e2860d9dc6f016a99fffaa3250dcb99a4b1e742a6749cc6fabd6.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/toes-to-bar/7ae6d3f80b7ae105053d6d30f170410f83d05b280ba54b7716bc4bc7944def82.mp4"
     ),
     WorkoutExercise(
       id: "towel-slide-leg-curl", name: "Towel Slide Leg Curl",
@@ -5593,8 +5240,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back with a folded towel under each heel on a smooth floor.\nBend your knees slightly and rest your arms on the floor beside you.\nPress through your heels and lift your hips until your body forms a line.\nSlide both heels in toward your glutes while keeping the hips high.\nPush the heels back out slowly until the legs are almost straight.\nHold the hips up throughout and repeat for the prescribed reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/towel-slide-leg-curl/4adb2157e59423ca685db20310760c11797433b492499536fe0a03da90b0dd7f.mp4",
-      thumbnailKey: "exercise-thumbnails/towel-slide-leg-curl/f23439024427067200436d9c10e9d322b1902b7ca9f915a81b6c21c8b4b8bb6d.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/towel-slide-leg-curl/4adb2157e59423ca685db20310760c11797433b492499536fe0a03da90b0dd7f.mp4"
     ),
     WorkoutExercise(
       id: "trap-bar-deadlift", name: "Trap Bar Deadlift",
@@ -5602,8 +5248,7 @@ extension ProgramCatalog {
       instructions: "Step inside the trap bar with the handles at your sides, feet about hip width apart.\nSend your hips back and bend your knees while keeping a neutral spine until you can grip the handles.\nTake a neutral grip with your armpits directly over the handles and your shins near vertical.\nPull the slack out of the bar, brace your trunk, and squeeze your lats.\nDrive through the whole foot and extend your knees and hips together until you stand tall.\nReverse the hinge and return the bar to the floor under control.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 180, videoKey: "exercise-videos/trap-bar-deadlift/5872dcb6c4e8a5fafdd1f8dd66c97c0dfac8b6ba44097fb5bc3d4d5a260ae778.mp4",
-      thumbnailKey: "exercise-thumbnails/trap-bar-deadlift/309fc18eb5e5b01342e6ecd01217097f594cbad854f2f3d7479113391bcb695b.jpg"
+      restSeconds: 180, videoKey: "exercise-videos/trap-bar-deadlift/5872dcb6c4e8a5fafdd1f8dd66c97c0dfac8b6ba44097fb5bc3d4d5a260ae778.mp4"
     ),
     WorkoutExercise(
       id: "tuck-jump", name: "Tuck Jump",
@@ -5611,8 +5256,7 @@ extension ProgramCatalog {
       instructions: "Stand with the feet about hip-width apart and the arms extended forward.\nBrace the trunk and keep the chest up before the first jump.\nDip quickly by sitting the hips back and bending the knees.\nDrive through both feet and keep the arms extended forward as you jump straight up.\nLift both knees toward your torso at the peak, keeping your chest lifted.\nExtend your legs toward the floor and land softly on the balls of your feet with bent knees.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "Warm up thoroughly before jumping: a few minutes of easy movement, then two or three submaximal practice reps. Do not do plyometrics when already fatigued.",
-      restSeconds: 120, videoKey: "exercise-videos/tuck-jump/1b70f007262da9ed3e1b3cc02c1bfc66724fb1079aff38b33312b79922377ba9.mp4",
-      thumbnailKey: "exercise-thumbnails/tuck-jump/95bad59baad83245b8fd711b20d2b1f1b155ee8a34cf9a7fb005a4771ddd6d39.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/tuck-jump/1b70f007262da9ed3e1b3cc02c1bfc66724fb1079aff38b33312b79922377ba9.mp4"
     ),
     WorkoutExercise(
       id: "two-arm-kettlebell-military-press", name: "Double Kettlebell Military Press",
@@ -5620,8 +5264,7 @@ extension ProgramCatalog {
       instructions: "Clean two kettlebells to the front rack, feet about hip-width apart.\nBrace the midsection, squeeze the glutes, and keep the ribs stacked over the pelvis.\nRest each bell on the forearm with the wrists stacked and elbows close.\nPress both kettlebells overhead until the elbows lock and the biceps sit by the ears.\nPause with the shoulders packed, not shrugged up toward the head.\nLower both bells back to the rack under control, then reset the brace.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/two-arm-kettlebell-military-press/5c34fe7f38809ae8d072d43531cb02ccefff9b6c91f37d2cee3c9f0e8ab7dc92.mp4",
-      thumbnailKey: "exercise-thumbnails/two-arm-kettlebell-military-press/a9c2b9a6ddd0b86678ca0e7876409406bb8e4132daa4020d9d23421a82ceb386.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/two-arm-kettlebell-military-press/5c34fe7f38809ae8d072d43531cb02ccefff9b6c91f37d2cee3c9f0e8ab7dc92.mp4"
     ),
     WorkoutExercise(
       id: "v-up", name: "V-Up",
@@ -5629,8 +5272,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back with your arms extended overhead and your legs straight.\nPoint your toes, brace your abdominals and lift your head and feet just off the floor.\nExhale and curl your shoulders up as you raise your legs, bending your knees as you lift.\nReach your hands toward your shins at the top so the body forms a V.\nInhale and lower your torso and legs together under control.\nStop with your head and feet just above the floor to keep tension, then start the next rep.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/v-up/d4cebebaa18020cefe752c51c528646b151c61bf76c46b6590f2925b0b3be83d.mp4",
-      thumbnailKey: "exercise-thumbnails/v-up/78eb184d15fed7b5a4337561d32dcd456cb5e4d0f46bfc6533e18c7b24e333cd.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/v-up/d4cebebaa18020cefe752c51c528646b151c61bf76c46b6590f2925b0b3be83d.mp4"
     ),
     WorkoutExercise(
       id: "walking-knee-hug", name: "Walking Knee Hug",
@@ -5638,8 +5280,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with the arms hanging at the sides and the eyes forward.\nStep forward onto one foot and lift the opposite knee toward the chest.\nWrap both hands around the shin or just below the knee and pull it in gently.\nKeep the stance leg long and the torso upright; do not collapse into a slouch.\nHold the hug for a brief pause, then release and step forward.\nRepeat on the other side and keep walking as you alternate.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/walking-knee-hug/2c1659628c046c0dcca9e1af800a44be1ec9f6aef380b3d5bbdd2e9fd5a894ae.mp4",
-      thumbnailKey: "exercise-thumbnails/walking-knee-hug/36455ab81d57a27ae727cb182992bc8e64e481b29fe05c84769ceba195cedf0c.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/walking-knee-hug/2c1659628c046c0dcca9e1af800a44be1ec9f6aef380b3d5bbdd2e9fd5a894ae.mp4"
     ),
     WorkoutExercise(
       id: "walking-lunge", name: "Walking Lunge",
@@ -5647,8 +5288,7 @@ extension ProgramCatalog {
       instructions: "Stand tall with feet hip-width apart, arms relaxed at your sides or hands on your hips.\nTake a long step forward with the working foot and plant it flat on the floor.\nLower your hips straight down until both knees bend to about 90 degrees.\nDrive through the heel of your front foot to push back up to standing.\nBring your back leg through and step it forward into the next lunge on the other side.\nContinue alternating sides, walking forward across the floor for the full set.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/walking-lunge/6bb128046f08534fe0c061817d7e314f22dfcf63a0e0d8d29aae4f6b5c3ab027.mp4",
-      thumbnailKey: "exercise-thumbnails/walking-lunge/8f7a877b0f813fc4a93ee674d92e4545d104c4a1d8ea3dbaf2c4d5c716bd8694.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/walking-lunge/6bb128046f08534fe0c061817d7e314f22dfcf63a0e0d8d29aae4f6b5c3ab027.mp4"
     ),
     WorkoutExercise(
       id: "walking-lunge-with-twist", name: "Walking Lunge With Twist",
@@ -5656,8 +5296,7 @@ extension ProgramCatalog {
       instructions: "Stand tall facing the travel direction with the feet together and the arms at the sides.\nStep forward into a long lunge until the front thigh is near parallel and the back knee is low.\nKeep the front foot flat and the front knee stacked over the mid-foot.\nRotate the torso toward the front leg, letting both arms travel with the ribs.\nUnwind to face forward, push through the front foot to rise, then bring the back foot up beside the front foot.\nRepeat on the other leg and keep walking as you alternate.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/walking-lunge-with-twist/36dad3e33abf00ee2619d83f985acc6ba0a974f43a6a5c8e007f2d7e7b048942.mp4",
-      thumbnailKey: "exercise-thumbnails/walking-lunge-with-twist/47c9ab6e5226a26c096dc89b5f3c190092b9586bb1bfe3db4736c4416e0d2da4.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/walking-lunge-with-twist/36dad3e33abf00ee2619d83f985acc6ba0a974f43a6a5c8e007f2d7e7b048942.mp4"
     ),
     WorkoutExercise(
       id: "wall-ball", name: "Wall Ball",
@@ -5665,8 +5304,7 @@ extension ProgramCatalog {
       instructions: "Stand about two feet from the wall with your feet shoulder-width apart and toes slightly turned out.\nHold the ball at chest height with the elbows tucked under it and your chest tall.\nSquat down until your thighs are at least parallel, keeping the heels flat and the torso upright.\nDrive up hard through the legs and use that momentum to launch the ball at the wall target.\nExtend the arms fully at the top of the throw so the release comes from the whole body.\nCatch the ball on the rebound and absorb it by dropping straight into the next squat.",
       stoppingGuidance: "End the set when speed, height, or landing control drops. Explosive work should stay well short of failure.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/wall-ball/06b5dde29cdcea9c5bf905f4875efa2ac1a47cccf00255b386a478b3f599044d.mp4",
-      thumbnailKey: "exercise-thumbnails/wall-ball/9b843ce79ef244608d8de175eeb61f96aff52c3cb3225e68bc9b4d88d332d999.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/wall-ball/06b5dde29cdcea9c5bf905f4875efa2ac1a47cccf00255b386a478b3f599044d.mp4"
     ),
     WorkoutExercise(
       id: "wall-shoulder-opener", name: "Wall Shoulder Opener",
@@ -5674,8 +5312,7 @@ extension ProgramCatalog {
       instructions: "Stand beside a wall, feet planted, spine tall.\nReach one arm straight out at shoulder height and plant that palm flat on the wall.\nKeep the elbow locked and the planted shoulder down, not shrugged.\nRotate the chest away from the planted hand until the front of that shoulder and chest open.\nKeep the free arm relaxed at the ribs and the feet still.\nHold, then switch arms.\n\nHold for 20 to 30 seconds per side. Log each side as one rep.",
       stoppingGuidance: "Ease off if you feel pain or pinching. Hold a mild, comfortable stretch rather than forcing range.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/wall-shoulder-opener/577df27b74c90e90f5a284e770d3238d1f584d8d386077ae49888566db2e44da.mp4",
-      thumbnailKey: "exercise-thumbnails/wall-shoulder-opener/43e65825801fb69935316e2936de3d2f7d19f45afb96f784f2e9351d7f8d7b1f.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/wall-shoulder-opener/577df27b74c90e90f5a284e770d3238d1f584d8d386077ae49888566db2e44da.mp4"
     ),
     WorkoutExercise(
       id: "wall-sit", name: "Wall Sit",
@@ -5683,8 +5320,7 @@ extension ProgramCatalog {
       instructions: "Stand with your back flat against a smooth wall and your feet about two feet out from the wall.\nSlide down the wall by bending the knees until your thighs are parallel to the floor.\nSet your feet roughly shoulder-width apart with your knees stacked over your ankles.\nPress your lower back firmly into the wall and rest your arms relaxed at your sides or out in front.\nHold the position with steady breathing as the quads burn, keeping the knees in line with the toes.\nStay in the hold for 30 to 60 seconds, then slowly slide back up the wall to stand.\n\nKeep your back flat and hold for 30 to 60 seconds. Log the hold as one rep.",
       stoppingGuidance: "End the hold when you can no longer maintain the position with control.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/wall-sit/933c6353a08032a4ede0d63cec331d9c14c24bf226c70e846da0ff3712c37a07.mp4",
-      thumbnailKey: "exercise-thumbnails/wall-sit/ba1aad892f959b37fbb13238eacd42b36b5398190c6300864a62dd74fb9084d8.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/wall-sit/933c6353a08032a4ede0d63cec331d9c14c24bf226c70e846da0ff3712c37a07.mp4"
     ),
     WorkoutExercise(
       id: "weighted-dead-bug", name: "Weighted Dead Bug",
@@ -5692,8 +5328,7 @@ extension ProgramCatalog {
       instructions: "Lie on your back holding a light dumbbell in each hand, arms straight toward the ceiling.\nLift both feet so the hips and knees are bent to 90 degrees and the shins are level.\nPress the lower back into the floor and brace the abdominals.\nExhale and lower one dumbbell overhead while extending the opposite leg toward the floor.\nStop just short of the floor while the lumbar spine stays flat, then return both limbs.\nRepeat on the other diagonal, keeping both feet off the ground between reps.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/weighted-dead-bug/cbcd5a92e60c3fdbd27c4d77d594346e1b17f7add90727aa773bfcb5b1e7018d.mp4",
-      thumbnailKey: "exercise-thumbnails/weighted-dead-bug/332b92c26c07e0bc2d03dc2748900aba154a27543c3730ae62d2d45b635f41a7.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/weighted-dead-bug/cbcd5a92e60c3fdbd27c4d77d594346e1b17f7add90727aa773bfcb5b1e7018d.mp4"
     ),
     WorkoutExercise(
       id: "weighted-parallel-bar-leg-raise", name: "Weighted Parallel-Bar Leg Raise",
@@ -5701,8 +5336,7 @@ extension ProgramCatalog {
       instructions: "Lock the elbows on a pair of parallel bars and lift the feet off the floor.\nClamp a dumbbell vertically between the arches of your feet, with one head above your insteps and the other below your soles.\nBrace the trunk and keep the shoulders packed down, not shrugged.\nKeep the knees straight and raise both legs together until the feet approach head height.\nPause without swinging or letting the pelvis tuck behind the bars.\nLower the legs under control until they hang, then reset the brace.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "No dedicated warm-up is usually needed. If this is your first exercise, do a few easy reps or a short practice hold first.",
-      restSeconds: 90, videoKey: "exercise-videos/weighted-parallel-bar-leg-raise/6453d459f2f06461d4c8f9b109403365be22b8b4f1ff813ef8833f897c3ec04a.mp4",
-      thumbnailKey: "exercise-thumbnails/weighted-parallel-bar-leg-raise/b079153cc088c51c481f535d7bca6613bd8244a2f84d1a50fcd8f62d22c3472d.jpg"
+      restSeconds: 90, videoKey: "exercise-videos/weighted-parallel-bar-leg-raise/6453d459f2f06461d4c8f9b109403365be22b8b4f1ff813ef8833f897c3ec04a.mp4"
     ),
     WorkoutExercise(
       id: "weighted-pull-up", name: "Weighted Pull-Up",
@@ -5710,8 +5344,7 @@ extension ProgramCatalog {
       instructions: "Load a dip belt with the prescribed weight and fasten it around your waist.\nTake an overhand grip on the bar slightly wider than your shoulders and hang with straight arms.\nBrace your abs and squeeze your glutes so the load stops swinging.\nDepress your shoulder blades, then drive your elbows down until your chin clears the bar.\nPause at the top with the lats fully shortened and the neck neutral.\nLower under control to near full arm extension and repeat.\n\nLog the added weight.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/weighted-pull-up/3753aaa5cc74cd448c3741b338677013ad0ab0965d5bc1dbdf3e38a027ae559f.mp4",
-      thumbnailKey: "exercise-thumbnails/weighted-pull-up/cfd8c3ff371787b2fed5342d86e3fc56326ffaab20e807135bea065060ad2e6d.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/weighted-pull-up/3753aaa5cc74cd448c3741b338677013ad0ab0965d5bc1dbdf3e38a027ae559f.mp4"
     ),
     WorkoutExercise(
       id: "wide-grip-pull-up", name: "Wide-Grip Pull-Up",
@@ -5719,8 +5352,7 @@ extension ProgramCatalog {
       instructions: "Set an overhand grip on the bar noticeably wider than your shoulders.\nStart suspended from the bar with your hands wide and both elbows visibly bent.\nBrace your abs and squeeze your glutes to stop the legs swinging.\nDepress your shoulder blades, then drive your elbows down toward the floor.\nPull until your chin clears the bar and the lats are fully shortened.\nLower under control until your feet touch down with your elbows still bent, then pull again.\n\nLog zero added weight for bodyweight reps.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/wide-grip-pull-up/dd04ebe1d6b593e6b67f887c51f73111b3f76eead48521a16bf2c19882ecea98.mp4",
-      thumbnailKey: "exercise-thumbnails/wide-grip-pull-up/3a8167e83e421532a51f34b3a3862d7d37e11ca8f86a6b18f709895000b39f6d.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/wide-grip-pull-up/dd04ebe1d6b593e6b67f887c51f73111b3f76eead48521a16bf2c19882ecea98.mp4"
     ),
     WorkoutExercise(
       id: "wide-grip-seated-cable-row", name: "Wide-Grip Seated Cable Row",
@@ -5728,8 +5360,7 @@ extension ProgramCatalog {
       instructions: "Attach a wide bar to a seated row station and set the load.\nSit with your feet on the plate, knees slightly bent, and take an overhand grip outside shoulder width.\nSit tall, brace your abs and pull your shoulder blades down away from your ears.\nRow the bar to your upper abdomen with the elbows traveling out and back.\nSqueeze the shoulder blades together for a beat with the torso still.\nExtend the arms slowly to a full stretch without rounding your back and repeat.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/wide-grip-seated-cable-row/c14592aded8b095376409749b808d8b808002f38ebfc1c3a0e2fa301b1ed24f1.mp4",
-      thumbnailKey: "exercise-thumbnails/wide-grip-seated-cable-row/dde7ebc2ad8d63f6970febfe4b112bbe298773a89ff7a2b1721f88273d27c72a.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/wide-grip-seated-cable-row/c14592aded8b095376409749b808d8b808002f38ebfc1c3a0e2fa301b1ed24f1.mp4"
     ),
     WorkoutExercise(
       id: "wide-incline-push-up", name: "Wide Incline Push-Up",
@@ -5737,8 +5368,7 @@ extension ProgramCatalog {
       instructions: "Place the hands on a bench outside shoulder width, fingers pointing forward.\nWalk the feet back until the body is a straight line from head to heels.\nBrace the trunk and squeeze the glutes so the hips do not sag.\nLower the chest toward the bench by unlocking the elbows.\nStop when the chest is close to the pad, arms in an arrow rather than a T.\nPress the bench away until the elbows straighten, then repeat.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/wide-incline-push-up/5b33cd3c2427caf505025b5997b7008e9561e9768e37e00395614fa1ec108501.mp4",
-      thumbnailKey: "exercise-thumbnails/wide-incline-push-up/d9afec966a26cd976ba08ff397154a4f7b585c8b287f81f09702ef50d5bffcd7.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/wide-incline-push-up/5b33cd3c2427caf505025b5997b7008e9561e9768e37e00395614fa1ec108501.mp4"
     ),
     WorkoutExercise(
       id: "wide-push-up", name: "Wide Push-Up",
@@ -5746,8 +5376,7 @@ extension ProgramCatalog {
       instructions: "Get on all fours with the hands set wider than the shoulders and the toes tucked.\nStraighten both legs into a high plank so the body makes one line from head to heels.\nLook at the floor, lock the elbows, and brace the trunk before you lower.\nBend the elbows and let the chest drop while the shoulder blades slide on the ribcage.\nStop when the upper arms sit about even with the floor or the chest is close to the ground.\nPush the floor away until the elbows straighten and the chest returns to the start.\n\nLog zero added weight.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "Warm up with a few easy reps or an easier variation before your first working set. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/wide-push-up/9f2bbf9eeeea69595c3949af4a817cc686409f43c5901a8a9dce648244debb55.mp4",
-      thumbnailKey: "exercise-thumbnails/wide-push-up/21fdf1c08a4c681cba3b8d3fb93d642dcc3855d0c38cdd172377829a54319271.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/wide-push-up/9f2bbf9eeeea69595c3949af4a817cc686409f43c5901a8a9dce648244debb55.mp4"
     ),
     WorkoutExercise(
       id: "worlds-greatest-stretch", name: "World's Greatest Stretch",
@@ -5755,8 +5384,7 @@ extension ProgramCatalog {
       instructions: "Start in a deep lunge with your front foot outside the supporting hand.\nBrace your opposite hand on the floor inside the front foot, keeping the front foot planted and the same-side arm free.\nKeep the rear leg extended and the supporting arm straight.\nBend the free arm and bring its elbow down inside the front leg within a comfortable range.\nRotate the chest toward the front leg and extend that arm upward.\nReturn the hand toward the floor, repeat smoothly, and then change sides.",
       stoppingGuidance: "Stop if you feel pain or pinching. Aim for smooth, controlled range rather than maximum effort.",
       warmupGuidance: "No warm-up is needed. Start gently and increase the range as the movement loosens up.",
-      restSeconds: 60, videoKey: "exercise-videos/worlds-greatest-stretch/09aaa0b89ff2894daa1d4caef56c69058178e98e9000d52ac78bf3f253ce6a03.mp4",
-      thumbnailKey: "exercise-thumbnails/worlds-greatest-stretch/4e9c8cfa0ff2b946841cdbfeb5c88c20fd0072b9c1f6181df6fa800018eefe44.jpg"
+      restSeconds: 60, videoKey: "exercise-videos/worlds-greatest-stretch/09aaa0b89ff2894daa1d4caef56c69058178e98e9000d52ac78bf3f253ce6a03.mp4"
     ),
     WorkoutExercise(
       id: "wrist-extensor-eccentric", name: "Wrist Extensor Eccentric",
@@ -5764,8 +5392,7 @@ extension ProgramCatalog {
       instructions: "Sit beside a low table and rest the working forearm on it, palm down, wrist past the edge.\nHold a light dumbbell in the working hand with the wrist starting in flexion.\nUse the free hand to lift the working wrist into extension.\nLet go with the free hand so only the working wrist holds the bell.\nLower the dumbbell slowly into wrist flexion, keeping the forearm glued to the table.\nReset with the free hand and repeat, then switch sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/wrist-extensor-eccentric/d0a23376d6a2efbb880c342a7a368423904c47dd965a76a3e8814192f4be8467.mp4",
-      thumbnailKey: "exercise-thumbnails/wrist-extensor-eccentric/4fc588b54dce2193c44f684c9db5109c486fe7ae3164c4f6a4baf8147b1337a8.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/wrist-extensor-eccentric/d0a23376d6a2efbb880c342a7a368423904c47dd965a76a3e8814192f4be8467.mp4"
     ),
     WorkoutExercise(
       id: "wrist-flexor-eccentric", name: "Wrist Flexor Eccentric",
@@ -5773,8 +5400,7 @@ extension ProgramCatalog {
       instructions: "Sit on a chair and rest the working forearm palm-up on the armrest, wrist just past the edge.\nHold a light dumbbell in the working hand.\nUse the free hand to curl the working wrist into flexion.\nLet go with the free hand so only the working wrist holds the bell.\nLower the dumbbell slowly into wrist extension, keeping the forearm glued to the support.\nReset with the free hand and repeat, then switch sides.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/wrist-flexor-eccentric/d03e7038f7af76ad55512104650b52ea8d2ed2832f87a33f32d23e1910dac8c7.mp4",
-      thumbnailKey: "exercise-thumbnails/wrist-flexor-eccentric/787093f363fefeea6e041204698248e72f5785064eed545bdd47d14d50f27fd0.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/wrist-flexor-eccentric/d03e7038f7af76ad55512104650b52ea8d2ed2832f87a33f32d23e1910dac8c7.mp4"
     ),
     WorkoutExercise(
       id: "z-press", name: "Z Press",
@@ -5782,8 +5408,7 @@ extension ProgramCatalog {
       instructions: "Sit on the floor with your legs straight out in front and your torso upright.\nHold a pair of dumbbells at shoulder height with a neutral grip (palms facing inward) and your elbows in front.\nBrace your abdominals, squeeze the glutes and tuck the chin slightly.\nPress overhead until the elbows lock and the ears line up with your biceps.\nPause at lockout with the trunk still vertical.\nLower back to shoulder height under control without letting the torso lean back.",
       stoppingGuidance: "Stop when you cannot complete another rep without losing position or changing your form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 150, videoKey: "exercise-videos/z-press/d303f47c84dc4f11d445e83b7ea149a9337f10810b24a71cfa050d1643908042.mp4",
-      thumbnailKey: "exercise-thumbnails/z-press/bec1b3237b02740e15da14d62cd8888ff237f831d6d924e1c23bbc5034b636d6.jpg"
+      restSeconds: 150, videoKey: "exercise-videos/z-press/d303f47c84dc4f11d445e83b7ea149a9337f10810b24a71cfa050d1643908042.mp4"
     ),
     WorkoutExercise(
       id: "zottman-curl", name: "Zottman Curl",
@@ -5791,8 +5416,7 @@ extension ProgramCatalog {
       instructions: "Stand upright with a dumbbell in each hand and your feet shoulder-width apart.\nLet your arms hang at your sides with your palms facing forward.\nCurl both dumbbells to your shoulders with your elbows pinned to your ribs.\nNear the top, rotate both forearms from the palms-up grip through neutral and partway toward an overhand grip.\nLower the dumbbells slowly and under control with your forearms turned partway toward an overhand grip.\nRotate back to palms up at the bottom and repeat.",
       stoppingGuidance: "Continue until you cannot complete another full rep through the planned range with controlled form.",
       warmupGuidance: "For the first heavy exercise in a workout, use warm-up sets at about 40–50% of your working weight for 6–8 reps, 65–70% for 3–5 reps, and 80–85% for 1–3 reps. Skip any stage that feels unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.",
-      restSeconds: 120, videoKey: "exercise-videos/zottman-curl/3304c8970352d6691daff677b5cb840bd480f03176d7eed1fcebb6991ef12d40.mp4",
-      thumbnailKey: "exercise-thumbnails/zottman-curl/bd91c553c2bd98952a1ab1a034f8caf2427831bc50428c94bd26caad5352b333.jpg"
+      restSeconds: 120, videoKey: "exercise-videos/zottman-curl/3304c8970352d6691daff677b5cb840bd480f03176d7eed1fcebb6991ef12d40.mp4"
     )
   ]
 }

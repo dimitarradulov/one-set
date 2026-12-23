@@ -16,30 +16,43 @@ workouts:
           minimum: 5
         exercise: conventional-deadlift
         position: 1
+      - key: slot-8ed3905efa0942a6b8fcb17d6bd5ca02
+        reps:
+          maximum: 10
+          minimum: 6
+        exercise: weighted-chin-up
+        position: 2
       - key: heavy-upper-mass-back-traps-neck-dumbbell-shrug
         reps:
           maximum: 12
           minimum: 8
         exercise: dumbbell-shrug
-        position: 2
+        position: 3
       - key: heavy-upper-mass-back-traps-neck-chest-supported-machine-row
         reps:
           maximum: 12
           minimum: 8
         exercise: chest-supported-machine-row
-        position: 3
+        position: 4
       - key: heavy-upper-mass-back-traps-neck-neck-extension
         reps:
           maximum: 20
           minimum: 12
         exercise: neck-extension
-        position: 4
+        position: 5
       - key: heavy-upper-mass-back-traps-neck-neck-flexion
         reps:
           maximum: 20
           minimum: 12
         exercise: neck-flexion
-        position: 5
+        position: 6
+      - key: slot-7e0d611964ad4b08bade314171d6f3ed
+        reps:
+          maximum: 12
+          minimum: 8
+        removed: true
+        exercise: 45-degree-back-extension
+        position: 6
   - key: heavy-upper-mass-shoulders-chest-arms
     name: Shoulders, Chest & Arms
     banner: shoulders
