@@ -156,32 +156,35 @@ Use **SF Symbols** as the default iOS icon system.
 
 ### Program identity icons
 
-Use a consistent family of custom pictograms with bold, simple shapes that reflect each program's training focus. They should suit OneSet's serious HIT coach, training partner, and logbook character. Avoid cartoon styling and detailed miniature illustrations; keep each icon recognizable at the small size used beside the program name.
+Use the **Hardcore Stencil Emblem** family: bold, high-contrast geometric symbols with stencil negative-space cuts and a focused amber accent inside a **44 pt chamfered octagon tile** (6 pt corner chamfer). They suit OneSet's serious HIT coach, training partner, and logbook character while remaining instantly distinguishable at small card sizes.
 
-The family may use different kinds of cues: training-structure marks for workout splits, anatomy for physique emphasis, and equipment for equipment-focused programs. Keep body silhouettes intact; avoid cuts or detached body sections. Keep drawing weight, proportions, and detail consistent across those cues. Use neutral icons normally and accent orange when selected; program identity comes from shape rather than a separate color for each program.
+- **Default state:** dark recessed tile (`#181818`) with a 1 pt `#3A3A3A` border, chalk `#E5E5E5` foreground, `#181818` stencil cutouts, and a single `color.accent` (`#D97706`) focal mark.
+- **Selected state:** inverted solid `color.accent` (`#D97706`) badge with a 1 pt `#F59E0B` border, dark `#141414` ink, and `#D97706` stencil cutouts.
 
-#### Approved program icon brief
+Program identity comes from distinct emblem shape rather than a separate color per program.
 
-Apply the set to the ten programs on Choose Your Program, within the existing icon tiles and card layout. Use the [program catalog](worker/catalog/) as the source for each program's identity.
+#### Approved program icon set
 
-| Program | Pictogram concept |
+Apply the set to the twelve programs in the [program catalog](worker/catalog/) on Choose Your Program, within the existing card layout.
+
+| Program | Stencil emblem concept |
 | --- | --- |
-| Full Body | Balanced standing whole-body figure |
-| Upper / Lower | Intact standing figure with a small paired up/down arrow mark |
-| Push / Pull / Legs | Intact figure in a grounded stance, framed by opposing push/pull arrows |
-| Bro Split | Intact standing figure with five small surrounding marks for muscle-group days |
-| Minimalist Full Body | Compact athletic figure with hands on hips, a substantial torso and legs, and few interior details |
-| V-Taper | Broad shoulders and lats tapering toward the waist |
-| Powerhouse | Dense torso and substantial legs in a strong stance |
-| Classic Physique | Symmetrical classic physique pose, including proportional legs |
-| Free-Weight Full Body | Barbell with clearly defined plates |
-| Machine Full Body | Machine weight stack with a selector pin |
+| Full Body | Power diamond with inner cutout and amber cross-bar |
+| Upper / Lower | Opposing upward/downward chevrons split by an amber horizon bar |
+| Push / Pull / Legs | Force triangle with stencil cuts and an amber core dot |
+| Bro Split | Four angled tally bars slashed by a fifth diagonal amber bar |
+| Minimalist Full Body | Forged single-set monolith pillar with vertical channel and amber lock-bar |
+| V-Taper | Winged V-shield with inner V-cutout and amber top wedge |
+| Powerhouse | Heavy anvil/yoke crest with chamber cutout and amber core block |
+| Classic Physique | Symmetrical double-column pedestal with flute cutouts and amber keystone |
+| Free-Weight Full Body | Olympic barbell tilted -24 degrees with amber outer plates and center cut |
+| Machine Full Body | Weight stack with plate-gap cutouts and amber selector pin |
+| HIT Upper / Lower Rotation | Opposing rotation chevrons framing a central amber pivot bar |
+| Heavy Upper Mass | Broad trap/yoke trapezoid with collar cutouts and amber shoulder bar |
 
-The icons identify programs beside their names; they do not replace the descriptions or indicate difficulty. Preserve the explicit selected label, checkmark, and border. Review the finished set at its displayed size, especially Full Body versus Minimalist Full Body and V-Taper versus Classic Physique; those pairs must remain visually distinct.
+The icons identify programs beside their names; they do not replace the descriptions or indicate difficulty. Preserve the explicit selected label, checkmark, and border.
 
-The implemented artwork lives in `ProgramIcon` as native SwiftUI vector paths keyed by stable program ID. Program cards render the artwork at 28 pt inside the existing 40 pt tile. Development routes `--ui-programs` and `--ui-programs-selected` show the default list and a selected Push / Pull / Legs card for visual verification.
-
-`--ui-programs-minimalist` opens a two-day preference with Minimalist Full Body selected and first in the list. Minimalist refers to training economy; its icon keeps an athletic body with a substantial torso and legs.
+The implemented artwork lives in `ProgramIcon` as native SwiftUI vector paths (`ChamferedRect` tile + three-layer `ScaledPathShape` stencil) keyed by stable program ID. Program cards render the artwork at 28 pt inside the 44 pt chamfered tile. Development routes `--ui-programs`, `--ui-programs-selected`, and `--ui-programs-minimalist` show the default list, a selected Push / Pull / Legs card, and a selected Minimalist Full Body card for visual verification.
 
 ---
 
