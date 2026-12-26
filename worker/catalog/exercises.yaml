@@ -6818,7 +6818,7 @@ exercises:
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Stop when you cannot complete another rep without losing position or changing your form.
   - key: plate-loaded-iso-lateral-row
-    name: Plate-Loaded Iso-Lateral Row
+    name: Plate-Loaded Independent-Arm Row
     video_key: exercise-videos/plate-loaded-iso-lateral-row/a88081f40dbd300eff32df9c657cd93a846f3c274bd6f760dbf97c6590585fbf.mp4
     default_reps:
       maximum: 12
@@ -7279,7 +7279,7 @@ exercises:
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
   - key: rkc-plank
-    name: RKC Plank
+    name: Hardstyle Plank
     video_key: exercise-videos/rkc-plank/18297e554ee2c04c252a29601b5adbed58e4c2dc1b74f96d8c3864f66a271428.mp4
     default_reps:
       maximum: 1
@@ -8354,7 +8354,7 @@ exercises:
       unnecessary. For later exercises, warm up only if needed. Do not take warm-up sets to failure.
     stopping_guidance: Continue until you cannot complete another full rep through the planned range with controlled form.
   - key: spiderman-stretch
-    name: Spiderman Stretch
+    name: Deep Lunge Mobility Stretch
     video_key: exercise-videos/spiderman-stretch/350aead1ae2eea9997b96fd51058d995c69b1a3df07aa012c6b574ed1a0f56d2.mp4
     default_reps:
       maximum: 12
