@@ -32,7 +32,7 @@ test('the authored programs generate the bundled catalog without losing prescrip
       'free-weight-full-body': 18,
       'machine-full-body': 22,
       'hit-upper-lower-rotation': 14,
-      'heavy-upper-mass': 11,
+      'heavy-upper-mass': 12,
     };
     const programFiles = (await readdir('catalog/programs')).filter(file => file.endsWith('.yaml')).sort();
     assert.equal(programFiles.length, Object.keys(expectedCounts).length);
