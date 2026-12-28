@@ -107,6 +107,8 @@ final class OnboardingModel {
       notifyOutsideSurfaces(of: oldValue)
     }
   }
+  var completedSessionSummary: CompletedSessionSummary?
+  func dismissCompletedSessionSummary() { completedSessionSummary = nil }
   var workoutDraftSaves = WorkoutDraftSaves()
   var isApplyingWorkoutEdit = false
   var workoutErrorPresented = false
@@ -733,6 +735,7 @@ extension OnboardingModel {
     showsSetupSpinner = false
     restoredCycleID = nil
     activeWorkoutSession = nil
+    completedSessionSummary = nil
     savedProgress = nil
     uploadingGeneration = nil
     preferenceUploadingGeneration = nil

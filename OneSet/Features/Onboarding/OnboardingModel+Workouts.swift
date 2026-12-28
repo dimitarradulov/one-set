@@ -178,6 +178,12 @@ extension OnboardingModel {
       let finishedSession = try workoutRepository.finish(sessionID: session.id, accountID: session.accountID, note: note,
         rememberSubstitutions: rememberSubstitutions)
       activeWorkoutSession = nil
+      let priorSessions = (try? workoutRepository.completedSessions(accountID: session.accountID)) ?? []
+      completedSessionSummary = CompletedSessionSummary.make(
+        session: finishedSession,
+        programName: programName(id: finishedSession.programID) ?? "Unavailable program",
+        priorSessions: priorSessions
+      )
       trackSessionCompleted(finishedSession)
       if path.last == .workoutRecording(session.id) { path.removeLast() }
       if programPath.last == .workoutRecording(session.id) { programPath.removeLast() }

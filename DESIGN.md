@@ -681,3 +681,33 @@ Before a screen is considered ready:
 This file defines OneSet's launch visual and interaction language. It does **not** add product scope. Nutrition, social features, charts, custom programs, extra working-set logging, and other deferred features should not create speculative components in the launch design system.
 
 When a new pattern is needed, first determine whether an existing component can represent the state clearly. Add a new component or token only when it solves a repeated product need rather than a one-off visual preference.
+
+---
+
+## 18. Completed session summary
+
+The post-workout summary uses the **Monolith** direction: a centered, borderless typographic composition on `color.background` (`#1A1A1A`) that keeps finishing a workout calm, strong, and free of card chrome.
+
+### Layout & content
+
+- **Header:** 52 pt circular checkmark badge (`color.accent.subtle` fill with subtle amber border), uppercase program name (`label`, `color.text.secondary`), and workout name (`display`, Bebas Neue).
+- **Center hero:** `TOTAL VOLUME` caption above a large tabular numeric total (`metric.hero`, Montserrat 60 pt with monospaced digits) paired with the session unit (`kg` or `lb`).
+- **Conditional PR pill:** Shown **only when `personalRecordCount > 0`**. Separated from total volume by a 64 × 1 pt `color.border` hairline and rendered as a capsule (`color.accent.subtle` fill, `color.accent` foreground, `trophy.fill` icon, `1 NEW PR` / `N NEW PRs`). Omitted completely when zero PRs are hit so total volume breathes alone.
+- **Metadata row:** Compact duration and completed exercise ratio (`42:15 · 6/6 exercises`).
+- **Actions:** Full-width amber `Share workout` primary button (52 pt) launching the native iOS Share Sheet, and a quiet `Done` text button (44 pt) returning to Program Overview.
+- **Notes excluded:** Session notes are never displayed on the completed session summary screen or on the share card.
+
+### Motion
+
+- Staggered fade-in and gentle 10 pt rise (ease-out, 300 ms) with a 500 ms ease-out numeric count-up for total volume (and PR count when > 0).
+- A light `.success` haptic fires when the PR count finishes revealing (`personalRecordCount > 0`).
+- Respects `accessibilityReduceMotion` by displaying final values immediately with no count-up, scale, or haptic motion.
+
+### 4:5 share card
+
+Both the completed session summary and History session detail share the same rendered 4:5 portrait PNG (`1080 × 1350`, rendered from a `360 × 450` pt SwiftUI view at `3x` scale via `ImageRenderer`). It carries the `OneSetBrandMark`, date, program name, workout name, total volume with unit, an amber PR badge when `personalRecordCount > 0` (omitted when zero), duration, and completed exercise count. Notes are never included.
+
+### Preview routes
+
+- `--ui-completed-session-prs` — opens the summary with 2 PRs (`Push A`, `4,820 kg`, `42:15`, `6/6`).
+- `--ui-completed-session-no-prs` — opens the summary with 0 PRs (`Lower B`, `6,140 kg`, `38:40`, `5/5`).

@@ -15,6 +15,8 @@ enum OneSetTypography {
   /// The large timer in a Live Activity, where the number is the whole point.
   static let metricLarge = custom("Montserrat-Medium", size: 36, relativeTo: .largeTitle, fallback: .default)
     .monospacedDigit()
+  static let metricHero = custom("Montserrat-Medium", size: 60, relativeTo: .largeTitle, fallback: .default)
+    .monospacedDigit()
   static let button = custom("Montserrat-Medium", size: 16, relativeTo: .body, fallback: .default)
 
   private static func custom(
