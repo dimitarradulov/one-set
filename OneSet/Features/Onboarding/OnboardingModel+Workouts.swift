@@ -1,6 +1,18 @@
 import Foundation
 
 extension OnboardingModel {
+  func handleActiveWorkoutSessionChange(from previous: WorkoutSession?) {
+    if previous?.id != activeWorkoutSession?.id {
+      workoutDraftSaves.cancel()
+      workoutDraftSaves = WorkoutDraftSaves()
+    }
+    notifyOutsideSurfaces(of: previous)
+  }
+
+  func dismissCompletedSessionSummary() { completedSessionSummary = nil }
+  func noteAccountDeleted() { accountDeletedNoticePending = true }
+  func dismissAccountDeletedNotice() { accountDeletedNoticePending = false }
+
   /// Feeds everything that mirrors the active session outside the screen: the rest alert and the
   /// Session Live Activity.
   func notifyOutsideSurfaces(of previous: WorkoutSession?) {

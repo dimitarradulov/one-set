@@ -99,16 +99,9 @@ final class OnboardingModel {
   let restAlerts: RestAlertsModel?
   let sessionLiveActivity: SessionLiveActivityModel?
   var activeWorkoutSession: WorkoutSession? {
-    didSet {
-      if oldValue?.id != activeWorkoutSession?.id {
-        workoutDraftSaves.cancel()
-        workoutDraftSaves = WorkoutDraftSaves()
-      }
-      notifyOutsideSurfaces(of: oldValue)
-    }
+    didSet { handleActiveWorkoutSessionChange(from: oldValue) }
   }
   var completedSessionSummary: CompletedSessionSummary?
-  func dismissCompletedSessionSummary() { completedSessionSummary = nil }
   var workoutDraftSaves = WorkoutDraftSaves()
   var isApplyingWorkoutEdit = false
   var workoutErrorPresented = false
@@ -140,9 +133,7 @@ final class OnboardingModel {
   @ObservationIgnored var exerciseThumbnails: (any ExerciseThumbnailStore)?
   @ObservationIgnored var analytics: any AnalyticsService = NoOpAnalyticsService()
   /// Set when the account was just deleted so Welcome confirms it once. In memory only; never survives a relaunch.
-  private(set) var accountDeletedNoticePending = false
-  func noteAccountDeleted() { accountDeletedNoticePending = true }
-  func dismissAccountDeletedNotice() { accountDeletedNoticePending = false }
+  var accountDeletedNoticePending = false
 
   init(
     catalog: ProgramCatalog,
