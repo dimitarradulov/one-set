@@ -69,6 +69,7 @@ struct WorkoutRecordingScreen: View {
         .frame(maxWidth: 720, alignment: .leading)
         .padding(20)
         .frame(maxWidth: .infinity, alignment: .top)
+        .animation(restLayoutAnimation, value: activeRestSlotID)
       }
       .safeAreaInset(edge: .top, spacing: 0) {
         TimelineView(.periodic(from: .now, by: 1)) { context in
@@ -143,12 +144,30 @@ struct WorkoutRecordingScreen: View {
     }
   }
 
+  private var activeRestSlotID: String? {
+    session.restDeadline == nil ? nil : session.restSlotID
+  }
+
+  private var restLayoutAnimation: Animation {
+    reduceMotion ? .easeOut(duration: 0.15) : .snappy(duration: 0.22, extraBounce: 0)
+  }
+
+  private var restCardTransition: AnyTransition {
+    reduceMotion
+      ? .opacity
+      : .asymmetric(
+        insertion: .opacity.combined(with: .scale(scale: 0.96, anchor: .top)),
+        removal: .opacity
+      )
+  }
+
   @ViewBuilder
   private func restCountdown(after exercise: WorkoutSession.Exercise, scrollProxy: ScrollViewProxy) -> some View {
     if exercise.slotID == session.restSlotID, let deadline = session.restDeadline {
       RestCountdownView(deadline: deadline, onAdjust: model.adjustWorkoutRest, onSkip: model.skipWorkoutRest)
         .accessibilityValue("After \(exercise.name)")
         .id("active-rest")
+        .transition(restCardTransition)
         .onAppear {
           withAnimation(reduceMotion ? nil : .easeOut(duration: 0.25)) {
             scrollProxy.scrollTo("active-rest")
@@ -252,10 +271,12 @@ struct WorkoutRecordingScreen: View {
                 systemImage: isComplete ? "arrow.uturn.backward" : (needsRetry ? "arrow.clockwise" : "checkmark"))
             .labelStyle(.iconOnly)
             .font(.system(size: 18, weight: .semibold))
+            .contentTransition(reduceMotion ? .opacity : .symbolEffect(.replace))
             .frame(width: 48, height: 48)
-            .background(isComplete ? OneSetColors.accentSubtle : OneSetColors.accent, in: RoundedRectangle(cornerRadius: 12))
             .foregroundStyle(isComplete ? OneSetColors.textPrimary : .white)
         }
+        .buttonStyle(SetCompletionButtonStyle(isComplete: isComplete))
+        .sensoryFeedback(.success, trigger: isComplete) { _, nowComplete in nowComplete }
         .accessibilityLabel(isComplete ? "Undo completion for \(exercise.name)" : "Complete set for \(exercise.name)")
         .accessibilityIdentifier("recording.set.toggle.\(exercise.slotID)")
       }
@@ -282,6 +303,7 @@ struct WorkoutRecordingScreen: View {
       }
     }
     .padding(.vertical, 14)
+    .animation(setCompletionAnimation, value: isComplete)
     .overlay(alignment: .bottom) { Rectangle().fill(OneSetColors.border).frame(height: 1) }
   }
 }
@@ -325,6 +347,7 @@ extension WorkoutRecordingScreen {
           Label("Set complete", systemImage: "checkmark.circle.fill")
             .font(OneSetTypography.caption)
             .foregroundStyle(OneSetColors.accent)
+            .transition(setCompleteBadgeTransition)
             .accessibilityIdentifier("recording.set.complete.\(exercise.slotID)")
         }
         Image(systemName: "chevron.right")
@@ -425,5 +448,30 @@ extension WorkoutRecordingScreen {
         failedCompletions.insert(slotID)
       }
     }
+  }
+
+  private var setCompletionAnimation: Animation {
+    reduceMotion ? .easeOut(duration: 0.15) : .snappy(duration: 0.2, extraBounce: 0)
+  }
+
+  private var setCompleteBadgeTransition: AnyTransition {
+    reduceMotion ? .opacity : .opacity.combined(with: .scale(scale: 0.95))
+  }
+}
+
+private struct SetCompletionButtonStyle: ButtonStyle {
+  let isComplete: Bool
+  @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+  func makeBody(configuration: Configuration) -> some View {
+    let shape = RoundedRectangle(cornerRadius: 12)
+    let fill = isComplete
+      ? (configuration.isPressed ? OneSetColors.surfaceRaised : OneSetColors.accentSubtle)
+      : (configuration.isPressed ? OneSetColors.accentPressed : OneSetColors.accent)
+    configuration.label
+      .background(fill, in: shape)
+      .contentShape(shape)
+      .scaleEffect(!reduceMotion && configuration.isPressed ? 0.95 : 1.0)
+      .animation(reduceMotion ? .easeOut(duration: 0.12) : .easeOut(duration: 0.14), value: configuration.isPressed)
   }
 }

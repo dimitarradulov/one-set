@@ -62,6 +62,11 @@ struct OnboardingFlowView: View {
     } message: {
       Text(model.workoutErrorMessage)
     }
+    .fullScreenCover(item: $model.completedSessionSummary) { summary in
+      CompletedSessionSummaryScreen(summary: summary) {
+        model.dismissCompletedSessionSummary()
+      }
+    }
     .preferredColorScheme(.dark)
   }
 

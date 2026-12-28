@@ -13,6 +13,7 @@
 		E00000000000000000000003 /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = E00000000000000000000002 /* RevenueCat */; };
 		E00000000000000000000005 /* RevenueCatUI in Frameworks */ = {isa = PBXBuildFile; productRef = E00000000000000000000004 /* RevenueCatUI */; };
 		F10000000000000000000010 /* OneSetLiveActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* OneSetLiveActivity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F20000000000000000000003 /* PostHog in Frameworks */ = {isa = PBXBuildFile; productRef = F20000000000000000000002 /* PostHog */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -55,10 +56,10 @@
 
 /* Begin PBXFileReference section */
 		A10000000000000000000005 /* OneSet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OneSet.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		F10000000000000000000001 /* OneSetLiveActivity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OneSetLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		B20000000000000000000001 /* OneSetUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OneSetUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		B4613AF230B1C3F000716E1F /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		C30000000000000000000001 /* OneSetTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OneSetTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F10000000000000000000001 /* OneSetLiveActivity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OneSetLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -74,10 +75,10 @@
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A10000000000000000000001 /* OneSet */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (A100000000000000000000FE /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = OneSet; sourceTree = "<group>"; };
-		F10000000000000000000002 /* OneSetLiveActivity */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = OneSetLiveActivity; sourceTree = "<group>"; };
-		F10000000000000000000003 /* OneSetShared */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = OneSetShared; sourceTree = "<group>"; };
 		B20000000000000000000002 /* OneSetUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = OneSetUITests; sourceTree = "<group>"; };
 		C30000000000000000000002 /* OneSetTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = OneSetTests; sourceTree = "<group>"; };
+		F10000000000000000000002 /* OneSetLiveActivity */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = OneSetLiveActivity; sourceTree = "<group>"; };
+		F10000000000000000000003 /* OneSetShared */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = OneSetShared; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -89,13 +90,7 @@
 				B488DEC2306FCC5700D6A32F /* ClerkKit in Frameworks */,
 				E00000000000000000000003 /* RevenueCat in Frameworks */,
 				E00000000000000000000005 /* RevenueCatUI in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		F10000000000000000000005 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				F20000000000000000000003 /* PostHog in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -107,6 +102,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		C30000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F10000000000000000000005 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -168,31 +170,11 @@
 				D00000000000000000000002 /* GRDB */,
 				E00000000000000000000002 /* RevenueCat */,
 				E00000000000000000000004 /* RevenueCatUI */,
+				F20000000000000000000002 /* PostHog */,
 			);
 			productName = OneSet;
 			productReference = A10000000000000000000005 /* OneSet.app */;
 			productType = "com.apple.product-type.application";
-		};
-		F10000000000000000000004 /* OneSetLiveActivity */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = F1000000000000000000000C /* Build configuration list for PBXNativeTarget "OneSetLiveActivity" */;
-			buildPhases = (
-				F10000000000000000000006 /* Sources */,
-				F10000000000000000000005 /* Frameworks */,
-				F10000000000000000000007 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				F10000000000000000000002 /* OneSetLiveActivity */,
-				F10000000000000000000003 /* OneSetShared */,
-			);
-			name = OneSetLiveActivity;
-			productName = OneSetLiveActivity;
-			productReference = F10000000000000000000001 /* OneSetLiveActivity.appex */;
-			productType = "com.apple.product-type.app-extension";
 		};
 		B20000000000000000000004 /* OneSetUITests */ = {
 			isa = PBXNativeTarget;
@@ -234,6 +216,27 @@
 			productReference = C30000000000000000000001 /* OneSetTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		F10000000000000000000004 /* OneSetLiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1000000000000000000000C /* Build configuration list for PBXNativeTarget "OneSetLiveActivity" */;
+			buildPhases = (
+				F10000000000000000000006 /* Sources */,
+				F10000000000000000000005 /* Frameworks */,
+				F10000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F10000000000000000000002 /* OneSetLiveActivity */,
+				F10000000000000000000003 /* OneSetShared */,
+			);
+			name = OneSetLiveActivity;
+			productName = OneSetLiveActivity;
+			productReference = F10000000000000000000001 /* OneSetLiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -246,12 +249,12 @@
 					A10000000000000000000006 = {
 						CreatedOnToolsVersion = 27.0;
 					};
-					F10000000000000000000004 = {
-						CreatedOnToolsVersion = 27.0;
-					};
 					B20000000000000000000004 = {
 						CreatedOnToolsVersion = 27.0;
 						TestTargetID = A10000000000000000000006;
+					};
+					F10000000000000000000004 = {
+						CreatedOnToolsVersion = 27.0;
 					};
 				};
 			};
@@ -269,6 +272,7 @@
 				B488DEC0306FCC5700D6A32F /* XCRemoteSwiftPackageReference "clerk-ios" */,
 				D00000000000000000000001 /* XCRemoteSwiftPackageReference "GRDB" */,
 				E00000000000000000000001 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */,
+				F20000000000000000000001 /* XCRemoteSwiftPackageReference "posthog-ios" */,
 			);
 			productRefGroup = A10000000000000000000004 /* Products */;
 			projectDirPath = "";
@@ -420,6 +424,8 @@
 				MARKETING_VERSION = 0.1.0;
 				ONESET_API_BASE_URL = "https://oneset-api-development.dimitarradulovv.workers.dev";
 				ONESET_MEDIA_BASE_URL = "https://media.oneset.dev";
+				POSTHOG_API_KEY = phc_DfUVfdByNtRMSzWpsqQkdUuBhNLJHTHW5wkWTie7yq7r;
+				POSTHOG_HOST = "https://eu.i.posthog.com";
 				PRODUCT_BUNDLE_IDENTIFIER = com.oneset.OneSet;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REVENUECAT_API_KEY = test_fNgkBgKSRaLqdbgcogaIUYIJJik;
@@ -443,14 +449,19 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = SR65MNSHRM;
+				EXCLUDED_SOURCE_FILE_NAMES = (
+					"exercise-video-preview.mp4",
+					"exercise-thumbnail-preview.jpg",
+				);
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Config/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = OneSet;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				MARKETING_VERSION = 0.1.0;
-				EXCLUDED_SOURCE_FILE_NAMES = "exercise-video-preview.mp4 exercise-thumbnail-preview.jpg";
 				ONESET_API_BASE_URL = "https://oneset-api.dimitarradulovv.workers.dev";
 				ONESET_MEDIA_BASE_URL = "https://media.oneset.dev";
+				POSTHOG_API_KEY = phc_DfUVfdByNtRMSzWpsqQkdUuBhNLJHTHW5wkWTie7yq7r;
+				POSTHOG_HOST = "https://eu.i.posthog.com";
 				PRODUCT_BUNDLE_IDENTIFIER = com.oneset.OneSet;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REVENUECAT_API_KEY = appl_KgaCusuuIBgzHxCbhVdFHpQLzwn;
@@ -531,7 +542,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = SR65MNSHRM;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = Config/LiveActivity-Info.plist;
+				INFOPLIST_FILE = "Config/LiveActivity-Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -557,7 +568,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = SR65MNSHRM;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = Config/LiveActivity-Info.plist;
+				INFOPLIST_FILE = "Config/LiveActivity-Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -649,6 +660,14 @@
 				minimumVersion = 5.103.2;
 			};
 		};
+		F20000000000000000000001 /* XCRemoteSwiftPackageReference "posthog-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/PostHog/posthog-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.7.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -671,6 +690,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = E00000000000000000000001 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
 			productName = RevenueCatUI;
+		};
+		F20000000000000000000002 /* PostHog */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F20000000000000000000001 /* XCRemoteSwiftPackageReference "posthog-ios" */;
+			productName = PostHog;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

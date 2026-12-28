@@ -99,14 +99,9 @@ final class OnboardingModel {
   let restAlerts: RestAlertsModel?
   let sessionLiveActivity: SessionLiveActivityModel?
   var activeWorkoutSession: WorkoutSession? {
-    didSet {
-      if oldValue?.id != activeWorkoutSession?.id {
-        workoutDraftSaves.cancel()
-        workoutDraftSaves = WorkoutDraftSaves()
-      }
-      notifyOutsideSurfaces(of: oldValue)
-    }
+    didSet { handleActiveWorkoutSessionChange(from: oldValue) }
   }
+  var completedSessionSummary: CompletedSessionSummary?
   var workoutDraftSaves = WorkoutDraftSaves()
   var isApplyingWorkoutEdit = false
   var workoutErrorPresented = false
@@ -136,11 +131,9 @@ final class OnboardingModel {
   @ObservationIgnored var accountDeletion: AccountDeletionServices?
   @ObservationIgnored var exerciseVideos: (any ExerciseVideoStore)?
   @ObservationIgnored var exerciseThumbnails: (any ExerciseThumbnailStore)?
+  @ObservationIgnored var analytics: any AnalyticsService = NoOpAnalyticsService()
   /// Set when the account was just deleted so Welcome confirms it once. In memory only; never survives a relaunch.
-  private(set) var accountDeletedNoticePending = false
-
-  func noteAccountDeleted() { accountDeletedNoticePending = true }
-  func dismissAccountDeletedNotice() { accountDeletedNoticePending = false }
+  var accountDeletedNoticePending = false
 
   init(
     catalog: ProgramCatalog,
@@ -262,6 +255,7 @@ extension OnboardingModel {
       let setup = try await setupService.lookup(for: user)
       guard !Task.isCancelled, generation == lookupGeneration,
             authentication.signedInUser?.id == user.id else { return }
+      var startedNewOnboarding = false
       if let setup {
         guard try await applyRestoredSetup(setup, user: user, generation: generation,
           authentication: authentication, discoveryStorageFailure: &discoveryStorageFailure) else { return }
@@ -276,14 +270,11 @@ extension OnboardingModel {
           weightUnit: .kilograms, trainingDays: 3, selectedProgramID: nil, nextStep: .preferences
         )
         try progressStore?.save(progress, accountID: user.id)
-        savedProgress = progress
-        weightUnit = .kilograms
-        trainingDays = 3
-        selectedProgramID = nil
-        restoredCycleID = nil
-        path = [.preferences]
+        savedProgress = progress; weightUnit = .kilograms; trainingDays = 3; selectedProgramID = nil; restoredCycleID = nil; path = [.preferences]
+        startedNewOnboarding = true
       }
       resolvedAccountID = user.id
+      if startedNewOnboarding { trackOnboardingStarted() }
       releaseReofferedCycleOperations()
       activeWorkoutSession = try workoutRepository?.activeSession(accountID: user.id)
       if let activeWorkoutSession {
@@ -735,6 +726,7 @@ extension OnboardingModel {
     showsSetupSpinner = false
     restoredCycleID = nil
     activeWorkoutSession = nil
+    completedSessionSummary = nil
     savedProgress = nil
     uploadingGeneration = nil
     preferenceUploadingGeneration = nil
@@ -826,6 +818,7 @@ extension OnboardingModel {
 
   func showPrograms() {
     guard saveProgress(nextStep: .programs, programID: selectedProgramID) else { return }
+    trackOnboardingStepCompleted(.preferences)
     path.append(.programs)
   }
 
@@ -833,6 +826,7 @@ extension OnboardingModel {
     guard catalog.offeredPrograms.contains(where: { $0.id == id }) else { return }
     guard path.last == .programDetail(id),
           saveProgress(nextStep: .trial, programID: id) else { return }
+    trackOnboardingStepCompleted(.programSelection)
     selectedProgramID = id
     programSelectionMessage = nil
     if path.last == .programDetail(id) {

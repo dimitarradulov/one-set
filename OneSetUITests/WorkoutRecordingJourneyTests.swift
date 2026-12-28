@@ -55,6 +55,13 @@ final class WorkoutRecordingJourneyTests: OneSetUITestCase {
       app.buttons["recording.finish"].tap()
       XCTAssertTrue(app.buttons["finish.confirm"].waitForExistence(timeout: 3))
       app.buttons["finish.confirm"].tap()
+      XCTAssertTrue(app.buttons["completedSummary.done"].waitForExistence(timeout: 3))
+      XCTAssertTrue(app.otherElements["completedSummary.totalVolume"].exists || app.staticTexts["completedSummary.totalVolume"].exists)
+      if day == 1 {
+        XCTAssertFalse(app.staticTexts["completedSummary.prCount"].exists)
+        XCTAssertFalse(app.otherElements["completedSummary.prCount"].exists)
+      }
+      app.buttons["completedSummary.done"].tap()
       XCTAssertTrue(app.staticTexts["overview.title"].waitForExistence(timeout: 3))
     }
 

@@ -62,12 +62,13 @@ struct OneSetApp: App {
     model.accountDeletion = dependencies.accountDeletion
     model.exerciseVideos = dependencies.exerciseVideos
     model.exerciseThumbnails = dependencies.exerciseThumbnails
+    model.analytics = dependencies.analytics
     #if DEBUG
     if arguments.contains("--ui-welcome-account-deleted") { model.noteAccountDeleted() }
     #endif
     let accounts = dependencies.subscriptionAccess as? any SubscriptionAccountSelecting
     subscriptionAccounts = accounts
-    Self.connect(model, to: accounts)
+    Self.connect(model, to: accounts, analytics: dependencies.analytics)
     if let accounts { model.accountSelectionProvider = { accounts.selection } }
     _onboarding = State(initialValue: model)
     _subscriptionSettings = State(initialValue: Self.subscriptionSettings(for: dependencies))
@@ -100,12 +101,22 @@ struct OneSetApp: App {
     return SessionLiveActivityModel(center: SystemLiveActivityCenter())
   }
 
-  /// Tells the account owner about account changes and confirmed sign-outs, and lets it finish a
-  /// purchase before an explicit sign-out changes identity.
-  private static func connect(_ model: OnboardingModel, to accounts: (any SubscriptionAccountSelecting)?) {
-    model.onResolvedAccountChange = { accounts?.selectAccount($0) }
+  /// Tells the account owner and analytics about account changes and confirmed sign-outs, and
+  /// lets the account owner finish a purchase before an explicit sign-out changes identity.
+  private static func connect(
+    _ model: OnboardingModel,
+    to accounts: (any SubscriptionAccountSelecting)?,
+    analytics: any AnalyticsService
+  ) {
+    model.onResolvedAccountChange = { accountID in
+      accounts?.selectAccount(accountID)
+      if let accountID { analytics.identify(accountID: accountID) }
+    }
     model.beforeSignOut = { await accounts?.waitUntilNoInteractiveOperation() }
-    model.onConfirmedSignOut = { accounts?.removeSavedAccessAfterSignOut(accountID: $0) }
+    model.onConfirmedSignOut = { accountID in
+      accounts?.removeSavedAccessAfterSignOut(accountID: accountID)
+      analytics.reset()
+    }
   }
 
   private static func subscriptionSettings(for dependencies: AppDependencies) -> SubscriptionSettingsModel {
@@ -138,10 +149,11 @@ struct OneSetApp: App {
       onboarding.accountDeletion = dependencies.accountDeletion
       onboarding.exerciseVideos = dependencies.exerciseVideos
       onboarding.exerciseThumbnails = dependencies.exerciseThumbnails
+      onboarding.analytics = dependencies.analytics
       authentication = AuthenticationModel(service: dependencies.authentication)
       subscriptionSettings = Self.subscriptionSettings(for: dependencies)
       let accounts = dependencies.subscriptionAccess as? any SubscriptionAccountSelecting
-      Self.connect(onboarding, to: accounts)
+      Self.connect(onboarding, to: accounts, analytics: dependencies.analytics)
       isDevelopmentSession = true
     }
     flow.onDevelopmentSignOut = {
@@ -166,10 +178,11 @@ struct OneSetApp: App {
       onboarding.accountDeletion = dependencies.accountDeletion
       onboarding.exerciseVideos = dependencies.exerciseVideos
       onboarding.exerciseThumbnails = dependencies.exerciseThumbnails
+      onboarding.analytics = dependencies.analytics
       authentication = AuthenticationModel(service: dependencies.authentication)
       subscriptionSettings = Self.subscriptionSettings(for: dependencies)
       let accounts = dependencies.subscriptionAccess as? any SubscriptionAccountSelecting
-      Self.connect(onboarding, to: accounts)
+      Self.connect(onboarding, to: accounts, analytics: dependencies.analytics)
       isDevelopmentSession = false
     }
     #endif
@@ -200,6 +213,7 @@ struct OneSetApp: App {
       .onChange(of: authentication.signedInUser?.id) { _, accountID in
         // Clerk lost or changed identity: drop the old account's access right away.
         if accountID != subscriptionAccounts?.selection?.accountID { subscriptionAccounts?.selectAccount(nil) }
+        if accountID == nil { onboarding.analytics.reset() }
       }
       .onChange(of: scenePhase) { _, phase in
         if phase == .active {

@@ -51,11 +51,41 @@ struct CompletedSetupTabsView: View {
     }
     #if DEBUG
     .task {
+      let arguments = ProcessInfo.processInfo.arguments
       let recordingRoutes = ["--ui-main-workout-recording", "--ui-main-workout-superset", "--ui-warmup-sheet", "--ui-finish-review",
                              "--ui-account-deletion-active-workout"]
-      if ProcessInfo.processInfo.arguments.contains(where: recordingRoutes.contains),
+      if arguments.contains(where: recordingRoutes.contains),
          model.activeWorkoutSession == nil, let accountID = authentication.signedInUser?.id {
         await model.startWorkout(programID: "machine-full-body", workoutID: "machine-full-body-workout-a", accountID: accountID)
+      }
+      if model.completedSessionSummary == nil {
+        if arguments.contains("--ui-completed-session-prs") {
+          model.completedSessionSummary = CompletedSessionSummary(
+            id: UUID(uuidString: "cccccccc-cccc-4ccc-8ccc-cccccccccccc")!,
+            workoutName: "Push A",
+            programName: "Push / Pull / Legs",
+            completedAt: .now,
+            durationSeconds: 42 * 60 + 15,
+            completedExerciseCount: 6,
+            totalExerciseCount: 6,
+            totalVolume: 4_820,
+            weightUnit: .kilograms,
+            personalRecordCount: 2
+          )
+        } else if arguments.contains("--ui-completed-session-no-prs") {
+          model.completedSessionSummary = CompletedSessionSummary(
+            id: UUID(uuidString: "dddddddd-dddd-4ddd-8ddd-dddddddddddd")!,
+            workoutName: "Lower B",
+            programName: "Upper / Lower",
+            completedAt: .now,
+            durationSeconds: 38 * 60 + 40,
+            completedExerciseCount: 5,
+            totalExerciseCount: 5,
+            totalVolume: 6_140,
+            weightUnit: .kilograms,
+            personalRecordCount: 0
+          )
+        }
       }
     }
     #endif

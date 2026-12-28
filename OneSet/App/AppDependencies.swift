@@ -16,6 +16,7 @@ struct AppDependencies {
   let accountDeletion: AccountDeletionServices
   let exerciseVideos: any ExerciseVideoStore
   let exerciseThumbnails: any ExerciseThumbnailStore
+  let analytics: any AnalyticsService
 
   /// RevenueCat's paywall for the live service. Previews and UI tests use the fake host.
   var paywallHost: any PaywallHost {
@@ -75,7 +76,8 @@ struct AppDependencies {
           fileURL: storage.directory.appending(path: "Development/pending-operations.json"))
       ),
       exerciseVideos: Self.exerciseVideoStore(storage: storage, arguments: arguments, environment: environment),
-      exerciseThumbnails: Self.exerciseThumbnailStore(storage: storage, arguments: arguments, environment: environment)
+      exerciseThumbnails: Self.exerciseThumbnailStore(storage: storage, arguments: arguments, environment: environment),
+      analytics: NoOpAnalyticsService()
     )
   }
   #endif
@@ -135,7 +137,8 @@ struct AppDependencies {
         pendingSubscriptionOperations: pendingSubscriptionOperations
       ),
       exerciseVideos: Self.exerciseVideoStore(storage: storage, arguments: arguments, environment: environment),
-      exerciseThumbnails: Self.exerciseThumbnailStore(storage: storage, arguments: arguments, environment: environment)
+      exerciseThumbnails: Self.exerciseThumbnailStore(storage: storage, arguments: arguments, environment: environment),
+      analytics: Self.analyticsService(environment: environment)
     )
   }
 
@@ -161,6 +164,14 @@ struct AppDependencies {
     )
   }
   #endif
+
+  /// PostHog for the live app. UI tests stay isolated with a no-op service.
+  private static func analyticsService(environment: [String: String]) -> any AnalyticsService {
+    #if DEBUG
+    if environment["ONESET_UI_TEST_ID"] != nil { return NoOpAnalyticsService() }
+    #endif
+    return PostHogAnalyticsService(configuration: AppLaunchConfiguration.postHogConfiguration())
+  }
 
   /// RevenueCat for the live app. Previews and UI tests keep the fakes and never touch it.
   private static func subscriptionAccess(

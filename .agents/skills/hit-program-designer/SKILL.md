@@ -67,7 +67,7 @@ Ask for design approval. Iterate until the user explicitly approves. Only a clea
 
 ## 4. Author
 
-1. **Branch:** start from an up-to-date `main` with `git fetch origin && git status`. If the checkout has unrelated uncommitted changes, create a sibling worktree per [AGENTS.md](../../../AGENTS.md#task-completion-and-git-workflow). Otherwise create `claude/program-<key>` from `origin/main`. Dashboard publications commit to `main`, so starting behind it makes the preview show unrelated changes.
+1. **Branch:** start from an up-to-date `main` with `git fetch origin && git status`. If the checkout has unrelated uncommitted changes, stop and ask the user how to proceed (only use a worktree if they explicitly ask). Otherwise create `claude/program-<key>` from `origin/main`. Dashboard publications commit to `main`, so starting behind it makes the preview show unrelated changes.
 2. **Program file:** create `worker/catalog/programs/<NN>-<key>.yaml`.
    - Mirror the structure of [11-hit-upper-lower-rotation.yaml](../../../worker/catalog/programs/11-hit-upper-lower-rotation.yaml).
    - Workout keys are `<program-key>-<workout-slug>`.

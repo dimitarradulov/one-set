@@ -50,7 +50,12 @@ struct HistoryScreen: View {
               programName: model.programName(for: session),
               displayWeight: { entry in model.formattedWeight(entry, in: session) },
               completedCount: model.completedExerciseCount(for: session),
-              duration: model.duration(for: session)
+              duration: model.duration(for: session),
+              shareSummary: CompletedSessionSummary.make(
+                session: session,
+                programName: model.programName(for: session),
+                priorSessions: model.sessions
+              )
             )
           } else {
             ContentUnavailableView("Session unavailable", systemImage: "clock.arrow.circlepath")
@@ -245,6 +250,8 @@ struct HistorySessionDetailScreen: View {
   let displayWeight: (WorkoutSession.SetEntry) -> String?
   let completedCount: Int
   let duration: String
+  var shareSummary: CompletedSessionSummary? = nil
+  @State private var shareAsset: (shareImage: CompletedSessionShareImage, preview: Image)?
 
   var body: some View {
     List {
@@ -292,6 +299,27 @@ struct HistorySessionDetailScreen: View {
     .background(OneSetColors.background)
     .navigationTitle(session.workoutName)
     .navigationBarTitleDisplayMode(.inline)
+    .toolbar {
+      if let shareSummary, let shareAsset {
+        ToolbarItem(placement: .topBarTrailing) {
+          ShareLink(
+            item: shareAsset.shareImage,
+            preview: SharePreview(shareSummary.shareTitle, image: shareAsset.preview)
+          ) {
+            Image(systemName: "square.and.arrow.up")
+          }
+          .accessibilityLabel("Share workout")
+          .accessibilityIdentifier("history.detail.share")
+        }
+      }
+    }
+    .task(id: shareSummary?.id) {
+      guard let shareSummary else {
+        shareAsset = nil
+        return
+      }
+      shareAsset = CompletedSessionShareImage.render(summary: shareSummary)
+    }
     .accessibilityIdentifier("history.detail")
   }
 

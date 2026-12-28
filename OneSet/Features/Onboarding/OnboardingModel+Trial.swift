@@ -22,6 +22,7 @@ extension OnboardingModel {
       do {
         try storeCompleted(setup, needsUpload: true, accountID: accountID)
         apply(setup)
+        trackOnboardingCompleted(setup: setup)
         uploadMessage = "Setup saved on this device. Waiting to upload."
         return true
       } catch {

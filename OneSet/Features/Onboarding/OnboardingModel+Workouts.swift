@@ -1,6 +1,18 @@
 import Foundation
 
 extension OnboardingModel {
+  func handleActiveWorkoutSessionChange(from previous: WorkoutSession?) {
+    if previous?.id != activeWorkoutSession?.id {
+      workoutDraftSaves.cancel()
+      workoutDraftSaves = WorkoutDraftSaves()
+    }
+    notifyOutsideSurfaces(of: previous)
+  }
+
+  func dismissCompletedSessionSummary() { completedSessionSummary = nil }
+  func noteAccountDeleted() { accountDeletedNoticePending = true }
+  func dismissAccountDeletedNotice() { accountDeletedNoticePending = false }
+
   /// Feeds everything that mirrors the active session outside the screen: the rest alert and the
   /// Session Live Activity.
   func notifyOutsideSurfaces(of previous: WorkoutSession?) {
@@ -175,9 +187,16 @@ extension OnboardingModel {
                            using authentication: AuthenticationModel? = nil) -> Bool {
     guard let session = activeWorkoutSession, let workoutRepository else { return false }
     do {
-      _ = try workoutRepository.finish(sessionID: session.id, accountID: session.accountID, note: note,
+      let finishedSession = try workoutRepository.finish(sessionID: session.id, accountID: session.accountID, note: note,
         rememberSubstitutions: rememberSubstitutions)
       activeWorkoutSession = nil
+      let priorSessions = (try? workoutRepository.completedSessions(accountID: session.accountID)) ?? []
+      completedSessionSummary = CompletedSessionSummary.make(
+        session: finishedSession,
+        programName: programName(id: finishedSession.programID) ?? "Unavailable program",
+        priorSessions: priorSessions
+      )
+      trackSessionCompleted(finishedSession)
       if path.last == .workoutRecording(session.id) { path.removeLast() }
       if programPath.last == .workoutRecording(session.id) { programPath.removeLast() }
       if let last = path.last, case .workoutPreview = last { path.removeLast() }
